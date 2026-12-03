@@ -1,7 +1,6 @@
 player_display_name,team_abbr,player_position,targets,avg_separation,avg_yac_above_expectation,avg_intended_air_yards,jersey
 KC Concepcion,CLE,WR,71,3.367,1.753,8.666,1
 Kalif Raymond,CHI,WR,50,3.768,0.125,7.048,14
-Chimere Dike,TEN,WR,32,3.459,0.182,7.683,17
 Jakobi Meyers,JAX,WR,61,3.135,0.187,12.105,3
 Chris Godwin Jr.,TB,WR,49,3.744,0.558,4.282,14
 Emeka Egbuka,TB,WR,68,2.94,0.293,10.476,2
@@ -17,7 +16,6 @@ Josh Downs,KC,WR,71,2.948,0.561,9.782,12
 Ryan Flournoy,DAL,WR,55,3.044,1.384,8.019,19
 Amon-Ra St. Brown,DET,WR,107,2.842,0.764,8.996,14
 Deebo Samuel Sr.,SF,WR,35,4.458,4.968,1.714,19
-Isaac TeSlaa,DET,WR,32,3.23,-0.241,12.491,18
 Khalil Shakir,BUF,WR,60,3.994,1.45,5.819,10
 Stefon Diggs,WAS,WR,72,2.778,0.066,8.01,3
 Jalen Coker,CAR,WR,67,2.84,1.117,11.16,18
@@ -34,7 +32,6 @@ CeeDee Lamb,DAL,WR,143,2.876,0.933,11.081,88
 Gunnar Helm,TEN,TE,37,3.602,-0.254,5.716,84
 DeVonta Smith,PHI,WR,67,2.296,-0.223,13.401,6
 Jameson Williams,DET,WR,66,2.991,0.73,14.787,1
-Kayshon Boutte,HOU,WR,31,2.06,0.724,14.447,14
 Laquon Treadwell,IND,WR,36,2.668,0.716,12.232,13
 Dalton Kincaid,BUF,TE,43,3.286,1.43,8.545,86
 Rashod Bateman,BAL,WR,43,2.507,-0.248,13.895,7
@@ -46,12 +43,9 @@ DJ Moore,BUF,WR,54,2.935,-0.235,14.327,2
 T.J. Hockenson,MIN,TE,57,3.254,-0.955,6.898,87
 Puka Nacua,LA,WR,93,3.209,1.093,8.028,12
 Drake London,ATL,WR,90,2.965,2.27,10.394,5
-Roman Wilson,PIT,WR,32,2.374,0.082,15.088,14
-Dohnte Meyers,CIN,WR,31,3.982,0.657,6.492,81
 Antonio Williams,WAS,WR,56,3.316,0.829,10.089,14
 George Pickens,DAL,WR,99,2.354,0.272,13.42,3
 Rome Odunze,CHI,WR,64,2.446,0.728,15.33,15
-Dontayvion Wicks,PHI,WR,32,3.002,1.144,13.256,13
 Tyler Warren,IND,TE,70,3.305,-0.161,5.179,84
 Courtland Sutton,DEN,WR,56,2.78,-0.119,12.08,14
 Parker Washington,JAX,WR,81,2.209,1.598,13.408,11
@@ -62,7 +56,6 @@ Chig Okonkwo,WAS,TE,51,3.266,-0.186,6.976,85
 Matthew Golden,GB,WR,106,2.723,0.797,14.418,0
 Denzel Boston,CLE,WR,63,2.319,1.965,14.867,12
 Germie Bernard,PIT,WR,57,3.449,1.496,6.392,17
-Brian Thomas Jr.,JAX,WR,31,2.729,-1.32,15.532,7
 Evan Engram,DEN,TE,40,3.703,-0.137,6.157,1
 Chris Olave,NO,WR,113,2.686,-0.199,13.518,12
 Harold Fannin Jr.,CLE,TE,69,4.571,2.379,5.657,44
@@ -80,15 +73,12 @@ Colston Loveland,CHI,TE,61,3.236,0.161,6.144,84
 Darius Cooper,PHI,WR,39,2.627,0.672,13.579,80
 Mack Hollins,NE,WR,35,2.776,0.409,13.619,13
 Michael Wilson,ARI,WR,88,2.663,-0.365,11.115,14
-Kevin Coleman Jr.,MIA,WR,32,1.792,0.803,13.672,21
 Ted Hurst III,TB,WR,38,2.226,-0.328,14.422,17
 Pat Freiermuth,PIT,TE,44,2.897,0.811,7.391,88
 Cade Otton,TB,TE,49,3.564,0.247,6.591,88
-Treylon Burks,WAS,WR,30,2.589,0.233,16.5,13
 Brock Bowers,LV,TE,72,2.52,0.981,10.017,89
 Darnell Washington,PIT,TE,34,3.161,2.982,5.161,80
 Kendrick Bourne,ARI,WR,38,2.632,1.649,5.737,17
-Konata Mumpfield,LA,WR,32,2.592,1.711,13.344,4
 AJ Barner,SEA,TE,47,3.836,0.368,3.123,88
 Justin Jefferson,MIN,WR,86,2.771,-0.039,9.963,18
 Jaxon Smith-Njigba,SEA,WR,117,2.752,1.316,10.638,11
@@ -104,10 +94,8 @@ Elic Ayomanor,TEN,WR,43,3.2,1.16,10.526,5
 Trey McBride,ARI,TE,122,2.577,0.078,6.069,85
 Tommy Tremble,CAR,TE,38,3.0,1.683,4.573,82
 Caleb Douglas,MIA,WR,54,2.841,2.389,13.619,7
-Oronde Gadsden II,LAC,TE,31,3.55,-0.632,7.763,86
 Tetairoa McMillan,CAR,WR,93,2.775,-0.809,11.075,4
 Isaiah Likely,NYG,TE,85,3.022,1.258,7.339,9
-Josh Cameron,JAX,WR,30,2.473,3.424,9.586,19
 Tucker Kraft,GB,TE,61,3.266,0.321,5.633,85
 Mike Evans,SF,WR,54,1.904,0.484,14.207,5
 Nico Collins,HOU,WR,68,1.969,0.299,13.026,12
@@ -120,5 +108,4 @@ Chris Bell,MIA,WR,36,2.029,2.107,11.898,18
 Hunter Henry,NE,TE,45,4.04,0.583,5.759,85
 Garrett Wilson,NYJ,WR,87,2.741,0.21,11.439,5
 Mason Taylor,NYJ,TE,34,2.864,-0.629,8.36,85
-Eli Raridon,NE,TE,30,3.105,0.17,8.101,82
 DK Metcalf,PIT,WR,78,2.338,0.286,12.826,4
