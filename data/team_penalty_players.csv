@@ -6,48 +6,48 @@ ARI,OL,Isaiah Adams,00-0039808,74,OL,4,25,False Start x3; Offensive Holding x1,3
 ARI,DB,Max Melton,00-0039807,16,CB,3,82,Defensive Pass Interference x2; Defensive Holding x1,1 9
 ARI,OL,Paris Johnson Jr.,00-0038540,70,OL,3,30,Face Mask x1; False Start x1; Offensive Holding x1,1 3
 ARI,FRONT,Josh Sweat,00-0034381,10,LB,3,16,Encroachment x1; Roughing the Passer x1; Defensive Offside x1,2 3 4
+ARI,FRONT,Darius Robinson,00-0039854,56,DL,3,15,Neutral Zone Infraction x2; Defensive Offside x1,9 10 13
 ARI,FRONT,L.J. Collier,00-0035636,91,DL,2,30,Face Mask x1; Unnecessary Roughness x1,4 8
 ARI,DB,Kei'Trel Clark,00-0038984,13,CB,2,30,Unnecessary Roughness x1; Defensive Pass Interference x1,2 6
 ARI,FRONT,Mack Wilson,00-0035144,1,LB,2,20,Unnecessary Roughness x1; Illegal Use of Hands x1,5 6
+ARI,WR,Elijah Higgins,00-0039041,84,TE,2,20,Offensive Holding x2,3 13
 ARI,ST,Karson Sharar,00-0041093,43,LB,2,20,Unnecessary Roughness x1; Neutral Zone Infraction x1,2 7
+ARI,ST,Kitan Crawford,00-0040230,36,S,2,19,Offensive Holding x2,9 13
 ARI,WR,Trey McBride,00-0037744,85,TE,2,18,Offensive Pass Interference x1; Face Mask x1,3 7
 ARI,ST,Kalen King,00-0039239,35,CB,2,16,Block in the back x1; Illegal Blindside Block x1,5 7
 ARI,WR,Michael Wilson,00-0038559,14,WR,2,15,Block in the back x1; False Start x1,5 8
 ARI,OL,Hayden Conner,00-0040219,58,OL,2,15,Offensive Holding x1; False Start x1,7 8
 ARI,OL,Elijah Wilkinson,00-0033676,65,OL,2,10,False Start x2,1 3
 ARI,FRONT,Roy Lopez,00-0036568,51,DL,2,10,Defensive Holding x1; Neutral Zone Infraction x1,5 10
-ARI,FRONT,Darius Robinson,00-0039854,56,DL,2,10,Defensive Offside x1; Neutral Zone Infraction x1,9 10
+ARI,OL,Josh Fryar,00-0040382,78,OL,2,10,False Start x2,10 13
 ARI,OL,Jayden Williams,00-0041113,66,OL,2,10,False Start x2,6 11
 ARI,ST,Simi Fehoko,00-0036646,80,WR,1,15,Face Mask x1,3
 ARI,ST,Darius Robinson,00-0039854,56,DL,1,15,Unnecessary Roughness x1,3
 ARI,QB,Gardner Minshew,00-0035289,15,QB,1,10,Intentional Grounding x1,9
 ARI,ST,Garrett Williams,00-0039007,21,CB,1,10,Block in the back x1,8
 ARI,ST,Elijah Higgins,00-0039041,84,TE,1,10,Block in the back x1,9
-ARI,WR,Elijah Higgins,00-0039041,84,TE,1,10,Offensive Holding x1,3
-ARI,ST,Kitan Crawford,00-0040230,36,S,1,10,Offensive Holding x1,9
 ARI,DB,Wydett Williams Jr.,00-0041370,31,S,1,10,Block in the back x1,4
 ARI,FRONT,Zaven Collins,00-0036933,25,LB,1,5,Defensive Holding x1,4
 ARI,FRONT,Jack Gibbens,00-0037596,50,LB,1,5,Defensive Pass Interference x1,3
 ARI,OL,Jon Gaines II,00-0038571,71,OL,1,5,False Start x1,5
 ARI,ST,Dante Stills,00-0038623,55,DL,1,5,Defensive Holding x1,4
 ARI,ST,Max Melton,00-0039807,16,CB,1,5,Illegal Touch Kick x1,8
-ARI,OL,Josh Fryar,00-0040382,78,OL,1,5,False Start x1,10
 ARI,FRONT,Walter Nolen,00-0040706,97,DL,1,5,Illegal Use of Hands x1,6
 ARI,WR,Hunter Long,00-0037004,89,TE,1,4,False Start x1,1
 ARI,FRONT,Andrew Billings,00-0033066,95,DL,1,3,Encroachment x1,9
 ARI,ST,Wydett Williams Jr.,00-0041370,31,S,1,3,Block in the back x1,2
 ARI,ST,Chad Ryland,00-0038567,38,K/P/LS,1,0,Kickoff Out of Bounds x1,1
+ATL,OL,Jawaan Taylor,00-0035237,71,OL,7,50,False Start x4; Offensive Holding x3,3 7 9 10 13
+ATL,FRONT,Maason Smith,00-0039889,92,DL,7,34,Encroachment x3; Neutral Zone Infraction x3; Defensive Offside x1,4 5 8 12 13
 ATL,OL,Jake Matthews,00-0031279,70,OL,6,46,Offensive Holding x3; False Start x2; Face Mask x1,1 2 5 10
-ATL,OL,Jawaan Taylor,00-0035237,71,OL,6,45,Offensive Holding x3; False Start x3,3 7 9 10
-ATL,FRONT,Maason Smith,00-0039889,92,DL,6,30,Neutral Zone Infraction x3; Encroachment x2; Defensive Offside x1,4 5 8 12
 ATL,DB,A.J. Terrell,00-0036285,24,CB,4,56,Defensive Holding x2; Defensive Pass Interference x2,1 9 12
 ATL,FRONT,LaCale London,00-0036204,94,DL,4,33,Neutral Zone Infraction x1; Roughing the Passer x1; Encroachment x1; Unnecessary Roughness x1,5 6 12
 ATL,ST,Mike Ford,00-0034639,28,CB,4,19,Offensive Holding x2; Player Out of Bounds on Kick x1; Defensive Offside x1,5 6 9 10
+ATL,OL,Chris Lindstrom,00-0035630,63,OL,3,30,Offensive Holding x3,1 10 13
+ATL,ST,Sydney Brown,00-0039002,29,S,3,29,Block in the back x1; Unnecessary Roughness x1; Offensive Holding x1,1 5 13
 ATL,OL,Matthew Bergeron,00-0039048,65,OL,3,25,Offensive Holding x2; False Start x1,1 9
 ATL,DB,Mike Hughes,00-0034843,21,CB,2,40,Defensive Pass Interference x2,3 12
 ATL,ST,Josh Woods,00-0034801,42,LB,2,20,Offensive Holding x2,1 3
-ATL,OL,Chris Lindstrom,00-0035630,63,OL,2,20,Offensive Holding x2,1 10
-ATL,ST,Sydney Brown,00-0039002,29,S,2,19,Block in the back x1; Unnecessary Roughness x1,1 5
 ATL,WR,Kyle Pitts,00-0036970,8,TE,2,15,False Start x1; Offensive Holding x1,2 9
 ATL,RB,Bijan Robinson,00-0038542,7,RB,2,15,Offensive Holding x1; False Start x1,6 8
 ATL,FRONT,Brandon Dorlus,00-0039859,54,DL,2,15,Neutral Zone Infraction x1; Roughing the Passer x1,4 10
@@ -116,20 +116,21 @@ BAL,FRONT,Zion Young,00-0041494,9,LB,1,5,Defensive Offside x1,10
 BAL,DB,Keyon Martin,00-0040636,38,CB,1,4,Defensive Pass Interference x1,6
 BAL,DB,Jaylinn Hawkins,00-0036302,21,S,1,1,Defensive Holding x1,2
 BAL,ST,Tyler Loop,00-0040074,33,K/P/LS,1,0,Kickoff Out of Bounds x1,8
-BUF,OL,Alec Anderson,00-0037428,70,OL,6,50,Offensive Holding x4; False Start x2,1 3 5 10 11
+BUF,OL,Alec Anderson,00-0037428,70,OL,7,60,Offensive Holding x5; False Start x2,1 3 5 10 11 13
+BUF,DB,Davison Igbinosun,00-0041391,21,CB,7,44,Defensive Holding x3; Defensive Pass Interference x3; Illegal Contact x1,1 2 5 6 11 13
 BUF,OL,Dion Dawkins,00-0033904,73,OL,6,44,False Start x3; Offensive Holding x2; Illegal Use of Hands x1,3 4 8 11 12
 BUF,WR,Jackson Hawes,00-0040194,85,TE,6,40,False Start x4; Offensive Pass Interference x1; Offensive Holding x1,5 6 8 10
-BUF,DB,Davison Igbinosun,00-0041391,21,CB,6,39,Defensive Holding x3; Defensive Pass Interference x3,1 2 5 6 11
+BUF,FRONT,Ed Oliver,00-0035230,91,DL,4,40,Roughing the Passer x2; Neutral Zone Infraction x2,8 10 13
+BUF,DB,Christian Benford,00-0037288,47,CB,4,39,Defensive Pass Interference x3; Defensive Holding x1,1 2 3 13
 BUF,WR,Dawson Knox,00-0035689,88,TE,4,35,Offensive Holding x3; False Start x1,2 3 10 12
 BUF,OL,O'Cyrus Torrence,00-0038548,64,OL,4,30,Offensive Holding x2; Ineligible Downfield Pass x1; False Start x1,1 6 8 11
 BUF,ST,Sam Franklin Jr.,00-0036037,28,S,3,39,Illegal Blindside Block x1; Offensive Holding x1; Face Mask x1,1 2 4
 BUF,DB,C.J. Gardner-Johnson,00-0035253,22,S,3,34,Defensive Offside x1; Unnecessary Roughness x1; Disqualification x1,3 5 6
-BUF,DB,Christian Benford,00-0037288,47,CB,3,32,Defensive Pass Interference x2; Defensive Holding x1,1 2 3
 BUF,OL,Tylan Grable,00-0039882,68,OL,3,20,False Start x2; Offensive Holding x1,5 9
 BUF,OL,Spencer Brown,00-0036976,79,OL,3,15,False Start x3,3 9
 BUF,FRONT,Terrel Bernard,00-0037254,8,LB,2,33,Low Block x1; Defensive Pass Interference x1,8 9
 BUF,DB,Dee Alford,00-0037034,23,CB,2,27,Defensive Holding x1; Defensive Pass Interference x1,1 6
-BUF,FRONT,Ed Oliver,00-0035230,91,DL,2,20,Roughing the Passer x1; Neutral Zone Infraction x1,8 10
+BUF,WR,Dalton Kincaid,00-0038933,86,TE,2,15,Offensive Pass Interference x1; False Start x1,12 13
 BUF,WR,Skyler Bell,00-0041443,13,WR,2,15,Offensive Holding x1; Illegal Shift x1,5 6
 BUF,DB,Damar Hamlin,00-0036888,3,S,2,10,Defensive Holding x2,1 9
 BUF,FRONT,Deone Walker,00-0040710,96,DL,2,8,Defensive Holding x1; Encroachment x1,1 8
@@ -140,7 +141,6 @@ BUF,FRONT,Greg Rousseau,00-0036914,15,LB,1,15,Roughing the Passer x1,3
 BUF,RB,James Cook,00-0037248,4,RB,1,15,Chop Block x1,8
 BUF,QB,Josh Allen,00-0034857,17,QB,1,13,Intentional Grounding x1,9
 BUF,FRONT,Landon Jackson,00-0040132,94,DL,1,13,Tripping x1,2
-BUF,WR,Dalton Kincaid,00-0038933,86,TE,1,10,Offensive Pass Interference x1,12
 BUF,ST,Joe Andreessen,00-0039763,44,LB,1,10,Offensive Holding x1,1
 BUF,ST,Javon Solomon,00-0039879,56,LB,1,10,Offensive Holding x1,11
 BUF,ST,Keleki Latu,00-0040363,83,TE,1,10,Offensive Holding x1,5
@@ -152,26 +152,28 @@ BUF,ST,Lloyd Cushenberry III,00-0036391,53,OL,1,5,False Start x1,9
 BUF,ST,Dorian Williams,00-0038557,42,LB,1,5,False Start x1,9
 BUF,DB,Jordan Hancock,00-0040192,37,CB,1,5,Defensive Offside x1,11
 BUF,FRONT,TJ Parker,00-0041036,99,LB,1,5,Defensive Offside x1,8
+BUF,ST,TJ Parker,00-0041036,99,LB,1,5,Illegal Formation x1,13
 BUF,ST,Tyler Bass,00-0036162,16,K/P/LS,1,0,Kickoff Short of Landing Zone x1,4
+CAR,OL,Monroe Freeling,00-0041034,57,OL,8,51,False Start x5; Offensive Holding x2; Illegal Formation x1,1 3 8 9 12 13
 CAR,OL,Rasheed Walker,00-0037196,63,OL,8,40,False Start x7; Ineligible Downfield Pass x1,1 2 3 6 8 10
 CAR,OL,Robert Hunt,00-0036325,50,OL,7,45,False Start x3; Ineligible Downfield Pass x2; Offensive Holding x1; Illegal Use of Hands x1,1 2 4 6 12
-CAR,OL,Monroe Freeling,00-0041034,57,OL,6,41,False Start x4; Offensive Holding x2,1 3 8 9 12
 CAR,DB,Will Lee III,00-0041063,24,CB,5,76,Defensive Pass Interference x4; Defensive Holding x1,3 6 8 11
 CAR,DB,Corey Thornton,00-0040296,31,CB,4,57,Defensive Pass Interference x3; Illegal Use of Hands x1,9 10
 CAR,ST,Feleipe Franks,00-0036825,81,TE,4,45,Offensive Holding x1; Illegal Blindside Block x1; Illegal Formation x1; Unnecessary Roughness x1,4 6 10
 CAR,WR,Tommy Tremble,00-0037005,82,TE,4,44,Offensive Holding x3; Taunting x1,2 6 7
 CAR,DB,Marco Wilson,00-0036884,35,CB,4,43,Defensive Pass Interference x2; Unnecessary Roughness x1; Taunting x1,8 9
 CAR,OL,Luke Fortner,00-0037814,77,OL,4,35,Offensive Holding x3; False Start x1,2 4 6 10
+CAR,ST,Thomas Incoom,00-0038791,48,LB,4,35,Illegal Formation x2; Offensive Holding x1; Unnecessary Roughness x1,3 6 12 13
 CAR,FRONT,Derrick Brown,00-0036220,95,DL,4,30,Roughing the Passer x1; Defensive Offside x1; Neutral Zone Infraction x1; Unnecessary Roughness x1,1 10 11
 CAR,FRONT,Jaelan Phillips,00-0036934,5,LB,3,35,Encroachment x1; Horse Collar Tackle x1; Illegal Blindside Block x1,10 12
 CAR,FRONT,Trevis Gipson,00-0036305,52,LB,3,25,Neutral Zone Infraction x2; Roughing the Passer x1,1 4 10
-CAR,ST,Thomas Incoom,00-0038791,48,LB,3,20,Illegal Formation x2; Offensive Holding x1,3 6 12
 CAR,FRONT,Devin Lloyd,00-0037244,55,LB,2,30,Unnecessary Roughness x2,10 11
 CAR,DB,Akayleb Evans,00-0038101,29,CB,2,26,Defensive Pass Interference x2,4 7
 CAR,ST,Mitchell Evans,00-0040187,84,TE,2,25,Unnecessary Roughness x1; Block in the back x1,1 12
 CAR,QB,Bryce Young,00-0039150,9,QB,2,20,Intentional Grounding x2,3 6
 CAR,FRONT,Princely Umanmielen,00-0040136,3,LB,2,20,Roughing the Passer x1; Defensive Offside x1,6 9
 CAR,WR,Darren Waller,00-0031610,88,TE,2,19,Offensive Pass Interference x2,1 10
+CAR,FRONT,Lee Hunter,00-0041478,92,DL,2,10,Defensive Offside x1; Defensive Holding x1,11 13
 CAR,ST,Ryan Fitzgerald,00-0040279,10,K/P/LS,2,0,Kickoff Out of Bounds x2,9 10
 CAR,DB,Mike Jackson,00-0035277,2,CB,1,17,Defensive Pass Interference x1,3
 CAR,FRONT,Tyrel Dodson,00-0035352,33,LB,1,15,Face Mask x1,10
@@ -183,22 +185,25 @@ CAR,ST,Robert Rochell,00-0036904,38,CB,1,10,Offensive Holding x1,4
 CAR,WR,Jalen Coker,00-0039491,18,WR,1,10,Offensive Pass Interference x1,1
 CAR,ST,Lathan Ransom,00-0040159,22,S,1,10,Offensive Holding x1,9
 CAR,WR,Mitchell Evans,00-0040187,84,TE,1,10,Offensive Holding x1,7
+CAR,ST,Bam Martin-Scott,00-0040289,54,LB,1,10,Offensive Holding x1,13
 CAR,ST,Chau Smith-Wade,00-0039380,26,CB,1,9,Offensive Holding x1,12
 CAR,OL,Stone Forsythe,00-0036653,73,OL,1,5,Illegal Formation x1,4
 CAR,DB,Tre'von Moehrig,00-0036962,7,S,1,5,Neutral Zone Infraction x1,10
+CAR,WR,John Metchie III,00-0037614,13,WR,1,5,Illegal Motion x1,13
+CAR,ST,Brycen Tremayne,00-0038840,87,WR,1,5,Illegal Shift x1,13
 CAR,OL,Torricelli Simpkins III,00-0040541,65,OL,1,5,False Start x1,11
-CAR,FRONT,Lee Hunter,00-0041478,92,DL,1,5,Defensive Offside x1,11
 CHI,DB,Jaylon Johnson,00-0036292,1,CB,5,44,Defensive Pass Interference x3; Defensive Holding x2,6 7 8 9 12
+CHI,OL,Theo Benedet,00-0039459,79,OL,5,40,Offensive Holding x3; False Start x2,4 5 6 13
 CHI,OL,Garrett Bradbury,00-0035588,67,OL,5,39,Offensive Holding x3; False Start x2,1 2 7
+CHI,ST,Cairo Santos,00-0031203,8,K/P/LS,5,0,Kickoff Short of Landing Zone x5,1 3 9 13
 CHI,OL,Darnell Wright,00-0038932,58,OL,4,20,False Start x2; Offensive Holding x1; Illegal Bat x1,5 6 7 12
-CHI,ST,Cairo Santos,00-0031203,8,K/P/LS,4,0,Kickoff Short of Landing Zone x4,1 3 9
+CHI,FRONT,Austin Booker,00-0039840,94,DL,3,45,Roughing the Passer x1; Face Mask x1; Horse Collar Tackle x1,8 9 13
+CHI,ST,D'Marco Jackson,00-0037271,48,LB,3,35,Offensive Holding x2; Unnecessary Roughness x1,8 9 13
 CHI,WR,Zavion Thomas,00-0041051,13,WR,3,35,Offensive Holding x2; Unnecessary Roughness x1,7 9
 CHI,WR,Colston Loveland,00-0040126,84,TE,3,30,Offensive Holding x2; Offensive Pass Interference x1,1 6
-CHI,OL,Theo Benedet,00-0039459,79,OL,3,25,Offensive Holding x2; False Start x1,4 5 6
 CHI,DB,Malik Muhammad,00-0041060,24,CB,2,43,Defensive Pass Interference x1; Face Mask x1,6 12
-CHI,FRONT,Austin Booker,00-0039840,94,DL,2,30,Roughing the Passer x1; Face Mask x1,8 9
 CHI,ST,Jahdae Walker,00-0040277,9,WR,2,30,Roughing the Kicker x1; Disqualification x1,6
-CHI,ST,D'Marco Jackson,00-0037271,48,LB,2,20,Offensive Holding x2,8 9
+CHI,ST,Cam Lewis,00-0035357,21,S,2,24,Offensive Holding x1; Illegal Blindside Block x1,9 13
 CHI,QB,Caleb Williams,00-0039918,18,QB,2,18,Intentional Grounding x1; Illegal Forward Handoff x1,2 7
 CHI,WR,Rome Odunze,00-0039919,15,WR,2,14,Offensive Holding x1; False Start x1,1 3
 CHI,DB,Tyrique Stevenson,00-0039071,29,CB,2,10,Defensive Holding x2,2 8
@@ -208,7 +213,6 @@ CHI,FRONT,Dayo Odeyingbo,00-0036480,55,DL,2,3,Roughing the Passer x1; Illegal Us
 CHI,DB,Cam Lewis,00-0035357,21,S,1,21,Defensive Pass Interference x1,3
 CHI,FRONT,Grady Jarrett,00-0031583,50,DL,1,15,Face Mask x1,8
 CHI,ST,Jonah Jackson,00-0036258,73,OL,1,15,Unnecessary Roughness x1,3
-CHI,ST,Cam Lewis,00-0035357,21,S,1,10,Offensive Holding x1,9
 CHI,OL,Braxton Jones,00-0037081,70,OL,1,10,Offensive Holding x1,2
 CHI,ST,Daniel Hardy,00-0037843,92,DL,1,10,Offensive Holding x1,6
 CHI,OL,Ozzy Trapilo,00-0040740,75,OL,1,10,Offensive Holding x1,6
@@ -217,6 +221,7 @@ CHI,ST,Skyler Thomas,00-0041175,38,S,1,10,Block in the back x1,1
 CHI,WR,Stephen Carlson,00-0035039,88,TE,1,9,Offensive Holding x1,9
 CHI,ST,Sam Roush,00-0041558,87,TE,1,8,Offensive Holding x1,4
 CHI,ST,Elijah Hicks,00-0037096,22,S,1,6,Block in the back x1,4
+CHI,OL,Joe Thuney,00-0032391,62,OL,1,5,False Start x1,13
 CHI,WR,Kalif Raymond,00-0032464,14,WR,1,5,False Start x1,11
 CHI,FRONT,Devin Bush,00-0035525,12,LB,1,5,Neutral Zone Infraction x1,7
 CHI,FRONT,Jeffery Simmons,00-0035643,99,DL,1,5,Defensive Offside x1,12
@@ -229,30 +234,32 @@ CHI,DB,Kyler Gordon,00-0038111,6,CB,1,5,Defensive Holding x1,8
 CHI,DB,Clark Phillips III,00-0038568,20,CB,1,5,Defensive Holding x1,8
 CIN,OL,Dylan Fairchild,00-0040140,63,OL,8,75,Offensive Holding x4; False Start x2; Illegal Use of Hands x1; Unnecessary Roughness x1,2 4 8 11 12
 CIN,DB,Daxton Hill,00-0037743,23,CB,6,60,Defensive Holding x2; Unnecessary Roughness x2; Defensive Pass Interference x2,2 5 9 11 12
+CIN,OL,Orlando Brown,00-0034752,75,OL,5,40,Offensive Holding x3; False Start x2,2 4 12 13
+CIN,OL,Ted Karras,00-0032445,64,OL,5,35,False Start x3; Offensive Holding x2,2 3 9 13
 CIN,DB,DJ Turner II,00-0038549,0,CB,4,51,Defensive Pass Interference x3; Face Mask x1,2 4 9
-CIN,OL,Orlando Brown,00-0034752,75,OL,4,30,False Start x2; Offensive Holding x2,2 4 12
+CIN,ST,Joe Giles-Harris,00-0035363,43,LB,3,35,Offensive Holding x2; Face Mask x1,8 10 13
+CIN,OL,Amarius Mims,00-0039925,71,OL,3,25,Illegal Formation x1; False Start x1; Unnecessary Roughness x1,3 13
 CIN,DB,Tacario Davis,00-0041464,20,CB,3,22,Defensive Pass Interference x1; Illegal Contact x1; Defensive Holding x1,1 2 3
-CIN,OL,Ted Karras,00-0032445,64,OL,3,15,False Start x3,2 3 9
 CIN,FRONT,Myles Murphy,00-0038546,99,DL,3,14,Neutral Zone Infraction x1; Face Mask x1; Defensive Offside x1,2 4 11
 CIN,FRONT,Boye Mafe,00-0038133,53,DL,2,30,Face Mask x1; Low Block x1,4 7
-CIN,ST,Joe Giles-Harris,00-0035363,43,LB,2,25,Face Mask x1; Offensive Holding x1,8 10
 CIN,ST,Cedric Johnson,00-0039752,52,DL,2,25,Offensive Holding x1; Roughing the Kicker x1,2 3
 CIN,FRONT,Barrett Carter,00-0040157,49,LB,2,24,Defensive Holding x1; Defensive Pass Interference x1,2 12
 CIN,DB,Josh Newton,00-0039375,28,CB,2,23,Defensive Pass Interference x2,8 12
 CIN,FRONT,Tedarrell Slaton,00-0036642,98,DL,2,20,Defensive Offside x1; Unnecessary Roughness x1,1 10
 CIN,ST,PJ Jules,00-0039632,37,S,2,20,Offensive Holding x2,4 8
+CIN,FRONT,Kris Jenkins,00-0039908,90,DL,2,20,Roughing the Passer x1; Defensive Offside x1,10 13
 CIN,FRONT,Jonathan Allen,00-0033523,93,DL,2,10,Defensive Offside x2,1
 CIN,WR,Ja'Marr Chase,00-0036900,1,WR,2,10,False Start x2,2 8
-CIN,OL,Amarius Mims,00-0039925,71,OL,2,10,Illegal Formation x1; False Start x1,3
 CIN,DB,Bryan Cook,00-0037193,6,S,2,9,Defensive Pass Interference x1; Defensive Offside x1,8 9
 CIN,DB,Jordan Battle,00-0038560,27,S,1,15,Taunting x1,10
 CIN,ST,Erick All,00-0039814,83,TE,1,15,Unnecessary Roughness x1,5
-CIN,FRONT,Kris Jenkins,00-0039908,90,DL,1,15,Roughing the Passer x1,10
 CIN,ST,Kyle Dugger,00-0036231,29,S,1,10,Block in the back x1,1
+CIN,QB,Joe Burrow,00-0036442,9,QB,1,10,Intentional Grounding x1,13
 CIN,ST,Russ Yeast,00-0037844,22,S,1,10,Offensive Holding x1,10
 CIN,ST,D.J. Ivey,00-0038642,38,CB,1,10,Offensive Holding x1,4
 CIN,ST,Swayze Bozeman,00-0039313,47,LB,1,10,Block in the back x1,11
 CIN,ST,Jack Kiser,00-0040723,45,LB,1,10,Offensive Holding x1,9
+CIN,WR,Mike Gesicki,00-0034829,88,TE,1,8,Offensive Pass Interference x1,13
 CIN,ST,Dexter Lawrence,00-0035683,97,DL,1,6,Unnecessary Roughness x1,5
 CIN,FRONT,B.J. Hill,00-0034800,92,DL,1,5,Defensive Offside x1,1
 CIN,ST,Dalton Risner,00-0035702,66,OL,1,5,False Start x1,2
@@ -268,19 +275,20 @@ CLE,OL,Zion Johnson,00-0037818,77,OL,7,52,Offensive Holding x4; False Start x2; 
 CLE,FRONT,Jared Verse,00-0039852,8,DL,6,26,Neutral Zone Infraction x4; Encroachment x1; Defensive Offside x1,1 4 7 9 12
 CLE,FRONT,Maliek Collins,00-0033131,96,DL,4,40,Roughing the Passer x2; Encroachment x1; Defensive Offside x1,2 4 5 6
 CLE,FRONT,Sam Williams,00-0037665,54,DL,4,23,Neutral Zone Infraction x2; Roughing the Passer x1; Illegal Use of Hands x1,1 3 4 9
+CLE,DB,Myles Harden,00-0039417,26,CB,3,45,Defensive Pass Interference x2; Defensive Holding x1,4 10 13
+CLE,RB,Quinshon Judkins,00-0040784,10,RB,3,40,Offensive Holding x1; Taunting x1; Chop Block x1,7 8 13
+CLE,WR,Blake Whiteheart,00-0038710,86,TE,3,25,Offensive Holding x2; False Start x1,1 2 13
+CLE,DB,Denzel Ward,00-0034856,21,CB,3,15,Illegal Contact x2; Defensive Holding x1,2 4 13
 CLE,WR,KC Concepcion,00-0041547,1,WR,3,15,False Start x3,4 8 12
-CLE,DB,Myles Harden,00-0039417,26,CB,2,42,Defensive Holding x1; Defensive Pass Interference x1,4 10
 CLE,ST,Sam Williams,00-0037665,54,DL,2,30,Face Mask x1; Taunting x1,2 8
-CLE,RB,Quinshon Judkins,00-0040784,10,RB,2,25,Offensive Holding x1; Taunting x1,7 8
 CLE,ST,Winston Reid,00-0039515,59,LB,2,20,Offensive Holding x2,4
 CLE,FRONT,Mike Hall Jr.,00-0039895,51,DL,2,20,Roughing the Passer x1; Neutral Zone Infraction x1,3 4
 CLE,OL,Spencer Fano,00-0041030,55,OL,2,20,Offensive Holding x2,3 8
 CLE,ST,Toriano Pride Jr.,00-0041115,35,CB,2,18,Block in the back x2,3 10
-CLE,WR,Blake Whiteheart,00-0038710,86,TE,2,15,False Start x1; Offensive Holding x1,1 2
 CLE,ST,Emmanuel McNeil-Warren,00-0041471,28,S,2,15,Offensive Holding x1; Illegal Formation x1,1 9
 CLE,ST,Daniel Thomas,00-0036306,24,S,2,11,Illegal Blindside Block x1; Illegal Touch Kick x1,7 9
-CLE,DB,Denzel Ward,00-0034856,21,CB,2,10,Defensive Holding x1; Illegal Contact x1,2 4
 CLE,WR,Jerry Jeudy,00-0036407,3,WR,2,10,False Start x2,6 9
+CLE,WR,Harold Fannin Jr.,00-0040663,44,TE,2,6,False Start x2,12 13
 CLE,FRONT,Quincy Williams,00-0035680,5,LB,1,15,Unnecessary Roughness x1,8
 CLE,ST,Nathaniel Watson,00-0039406,40,LB,1,10,Offensive Holding x1,1
 CLE,ST,Carsen Ryan,00-0041131,48,TE,1,10,Offensive Holding x1,3
@@ -293,34 +301,35 @@ CLE,OL,Luke Wypler,00-0038609,56,OL,1,5,False Start x1,4
 CLE,OL,Dawand Jones,00-0039014,79,OL,1,5,Illegal Formation x1,5
 CLE,WR,Malachi Corley,00-0039920,11,WR,1,5,Illegal Shift x1,3
 CLE,ST,Easton Mascarenas-Arnold,00-0040261,42,LB,1,5,Illegal Formation x1,9
-CLE,WR,Harold Fannin Jr.,00-0040663,44,TE,1,5,False Start x1,12
 CLE,FRONT,Mason Graham,00-0040685,94,DL,1,5,Neutral Zone Infraction x1,1
 CLE,ST,Justin Jefferson,00-0041075,17,LB,1,5,Illegal Formation x1,12
 CLE,DB,Mekhi Blackmon,00-0038565,29,CB,1,4,Defensive Holding x1,3
 CLE,ST,Myles Harden,00-0039417,26,CB,1,4,Offensive Holding x1,4
+CLE,WR,Isaiah Bond,00-0040782,0,WR,1,1,False Start x1,13
+DAL,DB,Joey Porter Jr.,00-0039167,25,CB,7,75,Defensive Holding x3; Illegal Use of Hands x1; Defensive Pass Interference x1; Face Mask x1; Illegal Contact x1,6 8 10 11 12 13
 DAL,DB,DaRon Bland,00-0037275,26,CB,6,75,Defensive Pass Interference x4; Defensive Holding x2,2 3 5 6 8 9
-DAL,DB,Joey Porter Jr.,00-0039167,25,CB,6,72,Defensive Holding x2; Illegal Use of Hands x1; Defensive Pass Interference x1; Face Mask x1; Illegal Contact x1,6 8 10 11 12
 DAL,WR,CeeDee Lamb,00-0036358,88,WR,5,45,Offensive Pass Interference x4; False Start x1,9 12
+DAL,FRONT,Quinnen Williams,00-0035718,92,DL,5,22,Defensive Offside x3; Neutral Zone Infraction x2,1 7 8 13
 DAL,ST,Brandon Aubrey,00-0037692,17,K/P/LS,5,0,Kickoff Short of Landing Zone x3; Kickoff Out of Bounds x2,2 3 8 9
+DAL,DB,Caleb Downs,00-0040865,13,S,4,51,Defensive Pass Interference x2; Defensive Holding x2,7 10 11 13
 DAL,WR,George Pickens,00-0037247,3,WR,4,45,Offensive Holding x1; Taunting x1; Unsportsmanlike Conduct x1; Illegal Forward Pass x1,2 10 11 12
 DAL,OL,Tyler Booker,00-0040007,52,OL,4,40,Offensive Holding x2; Ineligible Downfield Pass x1; Unnecessary Roughness x1,5 6 8
 DAL,OL,Terence Steele,00-0036036,78,OL,4,35,Offensive Holding x2; Illegal Use of Hands x1; False Start x1,1 3 11 12
 DAL,WR,Brevyn Spann-Ford,00-0039530,89,TE,4,33,Offensive Holding x3; False Start x1,9 10 12
-DAL,FRONT,Quinnen Williams,00-0035718,92,DL,4,20,Defensive Offside x2; Neutral Zone Infraction x2,1 7 8
 DAL,DB,Markquese Bell,00-0037561,14,S,3,56,Defensive Pass Interference x3,3 12
-DAL,DB,Caleb Downs,00-0040865,13,S,3,46,Defensive Pass Interference x2; Defensive Holding x1,7 10 11
 DAL,RB,Javonte Williams,00-0036997,33,RB,3,35,Offensive Holding x2; Taunting x1,1 6 12
+DAL,FRONT,Rashan Gary,00-0034967,7,LB,3,25,Neutral Zone Infraction x1; Roughing the Passer x1; Defensive Offside x1,5 8 13
+DAL,FRONT,Otito Ogbonnia,00-0037270,91,DL,3,25,Defensive Offside x2; Face Mask x1,5 8 13
 DAL,FRONT,Donovan Ezeiruaku,00-0040725,6,LB,3,25,Face Mask x1; Neutral Zone Infraction x1; Defensive Offside x1,1 4 11
+DAL,FRONT,Kenny Clark,00-0033120,97,DL,3,15,Neutral Zone Infraction x2; Defensive Offside x1,6 11 13
 DAL,OL,Tyler Guyton,00-0039341,60,OL,3,15,False Start x2; Ineligible Downfield Pass x1,4 6 9
 DAL,ST,Derion Kendrick,00-0037842,15,CB,2,25,Offensive Holding x1; Taunting x1,11
-DAL,FRONT,Rashan Gary,00-0034967,7,LB,2,20,Neutral Zone Infraction x1; Roughing the Passer x1,5 8
-DAL,FRONT,Otito Ogbonnia,00-0037270,91,DL,2,20,Face Mask x1; Defensive Offside x1,5 8
 DAL,FRONT,DeMarvion Overshown,00-0038556,0,LB,2,20,Unnecessary Roughness x1; Defensive Offside x1,1 11
 DAL,ST,Justin Barron,00-0040043,45,LB,2,20,Offensive Holding x2,7
 DAL,WR,Luke Schoonmaker,00-0038547,86,TE,2,15,Offensive Holding x1; False Start x1,1 3
 DAL,OL,Cooper Beebe,00-0039348,56,OL,2,15,Offensive Holding x1; False Start x1,11 12
+DAL,ST,Shavon Revel Jr.,00-0040008,28,CB,2,15,Offensive Holding x1; Running Into the Kicker x1,6 13
 DAL,DB,Shavon Revel Jr.,00-0040008,28,CB,2,12,Illegal Contact x1; Defensive Pass Interference x1,5
-DAL,FRONT,Kenny Clark,00-0033120,97,DL,2,10,Neutral Zone Infraction x2,6 11
 DAL,FRONT,Dee Winters,00-0038625,53,LB,1,15,Unnecessary Roughness x1,9
 DAL,QB,Dak Prescott,00-0033077,4,QB,1,14,Intentional Grounding x1,4
 DAL,DB,Malik Hooker,00-0033877,24,S,1,14,Defensive Pass Interference x1,12
@@ -330,7 +339,6 @@ DAL,OL,Tyler Smith,00-0037243,73,OL,1,10,Offensive Holding x1,9
 DAL,OL,TJ Bass,00-0038731,66,OL,1,10,Offensive Holding x1,4
 DAL,ST,Marist Liufau,00-0039352,35,LB,1,10,Offensive Holding x1,9
 DAL,WR,Ryan Flournoy,00-0039410,19,WR,1,10,Offensive Holding x1,6
-DAL,ST,Shavon Revel Jr.,00-0040008,28,CB,1,10,Offensive Holding x1,6
 DAL,ST,Shemar James,00-0040011,50,LB,1,10,Offensive Holding x1,5
 DAL,WR,Camden Brown,00-0040930,80,WR,1,10,Offensive Pass Interference x1,9
 DAL,DB,Reddy Steward,00-0039465,27,CB,1,8,Unnecessary Roughness x1,4
@@ -340,10 +348,11 @@ DAL,FRONT,James Houston,00-0037310,41,LB,1,5,Defensive Offside x1,10
 DAL,FRONT,Jaishawn Barham,00-0040872,55,LB,1,5,Neutral Zone Infraction x1,1
 DAL,FRONT,Malachi Lawrence,00-0041537,57,LB,1,5,Defensive Offside x1,4
 DAL,FRONT,LT Overton,00-0040880,99,DL,1,4,Roughing the Passer x1,7
-DEN,OL,Garett Bolles,00-0033538,72,OL,5,30,Offensive Holding x2; False Start x2; Illegal Formation x1,3 4 6
+DAL,FRONT,Jonathan Bullard,00-0033093,90,DL,1,0,Defensive Offside x1,13
+DEN,OL,Garett Bolles,00-0033538,72,OL,6,35,False Start x3; Offensive Holding x2; Illegal Formation x1,3 4 6 13
+DEN,DB,Riley Moss,00-0038552,21,CB,4,60,Defensive Pass Interference x3; Illegal Contact x1,2 3 7 13
 DEN,OL,Mike McGlinchey,00-0034847,69,OL,4,25,False Start x2; Illegal Formation x1; Offensive Holding x1,2 4 5 12
 DEN,DB,Jahdae Barron,00-0040720,23,CB,4,11,Defensive Pass Interference x4,6 7 9
-DEN,DB,Riley Moss,00-0038552,21,CB,3,44,Defensive Pass Interference x2; Illegal Contact x1,2 3 7
 DEN,WR,Courtland Sutton,00-0034348,14,WR,3,30,Offensive Pass Interference x3,5 8 12
 DEN,WR,Pat Bryant,00-0040134,13,WR,3,30,Offensive Holding x3,1 2
 DEN,FRONT,Alex Singleton,00-0031898,49,LB,3,20,Unnecessary Roughness x3,1 2 9
@@ -373,18 +382,21 @@ DEN,WR,Jaylen Waddle,00-0036613,17,WR,1,5,False Start x1,2
 DEN,ST,Mitchell Fraboni,00-0036943,48,K/P/LS,1,5,False Start x1,3
 DEN,DB,Ja'Quan McMillian,00-0037384,29,CB,1,5,Defensive Holding x1,9
 DEN,FRONT,Dondrea Tillman,00-0037799,92,LB,1,5,Illegal Use of Hands x1,9
+DEN,WR,Nate Adkins,00-0038783,45,TE,1,5,Illegal Motion x1,13
 DEN,WR,Marvin Mims Jr.,00-0038976,19,WR,1,5,Illegal Motion x1,4
+DEN,FRONT,Que Robinson,00-0040168,51,LB,1,5,Defensive Offside x1,13
+DEN,FRONT,Tyler Onyedim,00-0041552,98,DL,1,5,Illegal Use of Hands x1,13
 DEN,ST,Wil Lutz,00-0032569,3,K/P/LS,1,0,Kickoff Out of Bounds x1,6
 DET,OL,Blake Miller,00-0041439,76,OL,7,40,False Start x5; Ineligible Downfield Pass x1; Offensive Holding x1,3 4 5 9 10
 DET,OL,Penei Sewell,00-0036880,58,OL,6,39,False Start x4; Offensive Holding x2,1 3 7 8
 DET,OL,Juice Scruggs,00-0038936,70,OL,5,24,False Start x4; Offensive Holding x1,2 4 12
 DET,DB,D.J. Reed,00-0034384,4,CB,4,59,Defensive Pass Interference x2; Defensive Holding x1; Face Mask x1,2 3 8 12
 DET,DB,Rock Ya-Sin,00-0035637,23,CB,4,36,Illegal Contact x2; Defensive Pass Interference x1; Defensive Offside x1,1 2 12
+DET,DB,Brian Branch,00-0039141,32,S,4,31,Defensive Offside x2; Defensive Pass Interference x1; Defensive Holding x1,9 11 13
+DET,OL,Christian Mahogany,00-0039408,73,OL,4,29,False Start x3; Taunting x1,7 12 13
 DET,OL,Tate Ratledge,00-0040728,69,OL,4,29,Offensive Holding x2; False Start x2,1 4 10 11
+DET,OL,Larry Borom,00-0036905,79,OL,4,25,False Start x3; Offensive Holding x1,2 13
 DET,ST,Malcolm Rodriguez,00-0037289,44,LB,3,27,Offensive Holding x1; Illegal Formation x1; Illegal Blindside Block x1,7 11
-DET,DB,Brian Branch,00-0039141,32,S,3,26,Defensive Offside x2; Defensive Pass Interference x1,9 11
-DET,OL,Christian Mahogany,00-0039408,73,OL,3,25,False Start x2; Taunting x1,7 12
-DET,OL,Larry Borom,00-0036905,79,OL,3,20,False Start x2; Offensive Holding x1,2
 DET,ST,Jake Bates,00-0039172,39,K/P/LS,3,0,Kickoff Short of Landing Zone x2; Kickoff Out of Bounds x1,1 9 10
 DET,FRONT,Derrick Barnes,00-0036964,55,LB,2,23,Unnecessary Roughness x1; Defensive Pass Interference x1,7 9
 DET,DB,Roger McCreary,00-0038125,21,CB,2,22,Defensive Holding x1; Defensive Pass Interference x1,2 4
@@ -399,11 +411,13 @@ DET,DB,Kerby Joseph,00-0037667,31,S,1,15,Defensive Pass Interference x1,11
 DET,DB,Nick Whiteside,00-0038841,38,CB,1,15,Defensive Pass Interference x1,10
 DET,FRONT,Tyler Lacy,00-0038940,93,DL,1,15,Face Mask x1,2
 DET,FRONT,Anthony Lucas,00-0041458,61,DL,1,15,Taunting x1,12
+DET,ST,D.J. Reed,00-0034384,4,CB,1,10,Block in the back x1,13
 DET,OL,Ben Bartch,00-0036272,78,OL,1,10,Offensive Holding x1,1
 DET,ST,Trevor Nowaske,00-0038660,53,LB,1,10,Offensive Holding x1,3
 DET,ST,Christian Izien,00-0038820,5,S,1,10,Offensive Holding x1,9
 DET,ST,Nick Whiteside,00-0038841,38,CB,1,10,Offensive Holding x1,11
 DET,OL,Miles Frazier,00-0040193,71,OL,1,10,Offensive Holding x1,9
+DET,DB,Andre Cisco,00-0036941,28,S,1,9,Defensive Pass Interference x1,13
 DET,WR,Tyler Conklin,00-0034270,83,TE,1,5,False Start x1,11
 DET,ST,Amen Ogbongbemiga,00-0036716,57,LB,1,5,Illegal Formation x1,5
 DET,FRONT,Malcolm Rodriguez,00-0037289,44,LB,1,5,Defensive Offside x1,9
@@ -416,55 +430,57 @@ GB,DB,Javon Bullard,00-0039867,7,S,5,41,Unnecessary Roughness x1; Illegal Contac
 GB,OL,Anthony Belton,00-0040726,71,OL,5,40,Offensive Holding x3; False Start x1; Ineligible Downfield Pass x1,2 4 6 7 8
 GB,FRONT,Karl Brooks,00-0038398,94,DL,4,39,Neutral Zone Infraction x2; Roughing the Passer x2,2 6 7
 GB,QB,Jordan Love,00-0036264,10,QB,4,36,False Start x2; Intentional Grounding x2,1 7 8 9
+GB,OL,Jordan Morgan,00-0039904,77,OL,4,20,False Start x4,1 2 5 13
 GB,DB,Brandon Cisse,00-0041470,2,CB,3,50,Defensive Pass Interference x2; Illegal Contact x1,3 7 12
 GB,FRONT,Brenton Cox Jr.,00-0038463,57,LB,3,35,Roughing the Passer x2; Neutral Zone Infraction x1,1 3 7
 GB,FRONT,Devonte Wyatt,00-0037075,95,DL,3,32,Neutral Zone Infraction x1; Unnecessary Roughness x1; Roughing the Passer x1,6 7 12
 GB,FRONT,Lukas Van Ness,00-0039112,90,LB,3,26,Roughing the Passer x2; Neutral Zone Infraction x1,2 6
 GB,WR,Christian Watson,00-0038124,9,WR,3,24,Offensive Holding x2; Offensive Pass Interference x1,2 3 4
 GB,WR,Tucker Kraft,00-0038996,85,TE,3,19,False Start x2; Offensive Holding x1,2 4 10
-GB,OL,Jordan Morgan,00-0039904,77,OL,3,15,False Start x3,1 2 5
 GB,DB,Keisean Nixon,00-0035133,25,CB,2,38,Defensive Pass Interference x2,2 4
+GB,DB,Xavier McKinney,00-0036388,29,S,2,24,Defensive Holding x1; Defensive Pass Interference x1,1 13
 GB,DB,Evan Williams,00-0039813,33,S,2,22,Unnecessary Roughness x1; Roughing the Passer x1,1 6
 GB,OL,Laken Tomlinson,00-0032234,72,OL,2,20,Offensive Holding x1; Illegal Use of Hands x1,4
 GB,OL,Sean Rhyan,00-0037076,75,OL,2,20,Offensive Holding x2,1 6
+GB,ST,Ty'Ron Hopper,00-0039812,59,LB,2,20,Unnecessary Roughness x1; Illegal Formation x1,10 13
 GB,OL,Travis Glover,00-0039819,79,OL,2,15,Offensive Holding x1; Ineligible Downfield Pass x1,4 6
 GB,WR,J. Michael Sturdivant,00-0040948,87,WR,2,15,Illegal Substitution x1; Offensive Pass Interference x1,5
 GB,ST,Dani Dennis-Sutton,00-0040877,51,LB,2,13,Offensive Holding x1; Unnecessary Roughness x1,1 2
+GB,ST,Kamal Hadden,00-0039831,36,CB,2,12,Offensive Holding x1; Player Out of Bounds on Kick x1,2 13
 GB,OL,John Williams,00-0040023,73,OL,2,10,False Start x2,8 9
 GB,FRONT,Dani Dennis-Sutton,00-0040877,51,LB,2,9,Roughing the Passer x1; Defensive Offside x1,9 12
-GB,ST,Ty'Ron Hopper,00-0039812,59,LB,1,15,Unnecessary Roughness x1,10
 GB,WR,Matthew Golden,00-0040667,0,WR,1,15,Taunting x1,6
 GB,FRONT,Chris McClellan,00-0040869,55,DL,1,15,Roughing the Passer x1,1
 GB,ST,Chris McClellan,00-0040869,55,DL,1,14,Unnecessary Roughness x1,2
 GB,ST,Kristian Welch,00-0036157,54,LB,1,10,Offensive Holding x1,10
 GB,OL,Jacob Monk,00-0039817,62,OL,1,10,Offensive Holding x1,2
 GB,WR,Savion Williams,00-0040009,83,WR,1,10,Offensive Holding x1,8
-GB,ST,Kamal Hadden,00-0039831,36,CB,1,7,Offensive Holding x1,2
 GB,FRONT,Zaire Franklin,00-0034431,44,LB,1,5,Defensive Holding x1,5
 GB,RB,Josh Jacobs,00-0035700,8,RB,1,5,False Start x1,8
 GB,ST,Benjamin St-Juste,00-0036625,21,CB,1,5,Block in the back x1,10
 GB,FRONT,Jonathan Ford,00-0037094,96,DL,1,5,Encroachment x1,1
 GB,ST,Karl Brooks,00-0038398,94,DL,1,5,Illegal Formation x1,4
 GB,DB,Carrington Valentine,00-0038408,24,CB,1,5,Defensive Holding x1,10
+GB,FRONT,Mazi Smith,00-0038545,63,DL,1,5,Defensive Holding x1,13
 GB,OL,Donovan Jennings,00-0039272,67,OL,1,5,False Start x1,1
 GB,RB,MarShawn Lloyd,00-0039811,32,RB,1,5,False Start x1,4
 GB,FRONT,Ty'Ron Hopper,00-0039812,59,LB,1,5,Illegal Contact x1,6
+GB,ST,Kitan Oladapo,00-0039818,27,S,1,5,Ineligible Downfield Kick x1,13
 GB,ST,Barryn Sorrell,00-0040010,99,LB,1,5,Neutral Zone Infraction x1,12
 GB,RB,Kaleb Johnson,00-0040142,26,RB,1,5,False Start x1,12
 GB,OL,Jager Burton,00-0040884,52,OL,1,5,False Start x1,3
-GB,DB,Xavier McKinney,00-0036388,29,S,1,3,Defensive Holding x1,1
-HOU,OL,Aireontae Ersery,00-0040745,79,OL,9,54,False Start x6; Offensive Holding x2; Ineligible Downfield Pass x1,1 4 5 6 7 10 11
+HOU,OL,Aireontae Ersery,00-0040745,79,OL,10,59,False Start x7; Offensive Holding x2; Ineligible Downfield Pass x1,1 4 5 6 7 10 11 13
 HOU,DB,Kamari Lassiter,00-0039343,3,CB,8,95,Defensive Pass Interference x3; Defensive Holding x2; Illegal Contact x1; Unnecessary Roughness x1; Illegal Use of Hands x1,1 4 5 10 11
-HOU,OL,Trent Brown,00-0032071,77,OL,7,45,False Start x5; Offensive Holding x2,1 2 5 6 9
+HOU,OL,Trent Brown,00-0032071,77,OL,8,50,False Start x6; Offensive Holding x2,1 2 5 6 9 13
 HOU,FRONT,Jadeveon Clowney,00-0031364,90,DL,4,25,Defensive Offside x2; Neutral Zone Infraction x1; Roughing the Passer x1,4 5 6 12
 HOU,ST,Kamari Ramsey,00-0041466,27,S,3,25,Offensive Holding x3,6 7 10
+HOU,OL,Keylan Rutledge,00-0041532,66,OL,3,20,False Start x2; Offensive Holding x1,2 4 13
 HOU,RB,Woody Marks,00-0040583,4,RB,2,25,Offensive Holding x1; Tripping x1,4 6
 HOU,ST,Ja'Marcus Ingram,00-0037661,20,CB,2,20,False Start x1; Unnecessary Roughness x1,7
 HOU,ST,Tremon Smith,00-0034278,11,CB,2,15,Offensive Holding x1; Player Out of Bounds on Kick x1,10
 HOU,WR,Dalton Schultz,00-0034383,86,TE,2,15,Offensive Holding x1; False Start x1,7 11
 HOU,OL,Ed Ingram,00-0038131,69,OL,2,15,Offensive Holding x1; False Start x1,4 7
 HOU,FRONT,Will Anderson Jr.,00-0039108,51,DL,2,10,Encroachment x1; Neutral Zone Infraction x1,7 10
-HOU,OL,Keylan Rutledge,00-0041532,66,OL,2,10,False Start x2,2 4
 HOU,FRONT,Mario Edwards,00-0032265,97,DL,1,15,Roughing the Passer x1,1
 HOU,ST,Foster Moreau,00-0034981,87,TE,1,15,Lowering the Head to Make Forcible Contact x1,2
 HOU,RB,David Montgomery,00-0035685,32,RB,1,15,Chop Block x1,1
@@ -488,6 +504,7 @@ HOU,ST,Chad Muma,00-0037811,49,LB,1,9,Block in the back x1,11
 HOU,DB,M.J. Stewart,00-0034355,29,S,1,7,Face Mask x1,10
 HOU,ST,Aiden Fisher,00-0041449,59,LB,1,7,Illegal Blindside Block x1,4
 HOU,DB,Derek Stingley Jr.,00-0037237,24,CB,1,6,Defensive Holding x1,9
+HOU,WR,Foster Moreau,00-0034981,87,TE,1,5,False Start x1,13
 HOU,FRONT,Azeez Al-Shaair,00-0035166,0,LB,1,5,Defensive Holding x1,7
 HOU,ST,Tommy Togiai,00-0036883,72,DL,1,5,Illegal Formation x1,4
 HOU,FRONT,Logan Hall,00-0038127,96,DL,1,5,Illegal Use of Hands x1,4
@@ -533,23 +550,25 @@ IND,DB,Kapena Gushiken,00-0040928,34,CB,1,5,Defensive Pass Interference x1,9
 IND,ST,Kapena Gushiken,00-0040928,34,CB,1,2,Offensive Holding x1,5
 IND,ST,Rigoberto Sanchez,00-0033269,8,K/P/LS,1,0,Kickoff Short of Landing Zone x1,5
 IND,ST,Spencer Shrader,00-0039576,3,K/P/LS,1,0,Kickoff Out of Bounds x1,9
-JAX,OL,Emmanuel Pregnon,00-0041050,75,OL,13,97,False Start x6; Offensive Holding x6; Block in the back x1,3 4 5 6 8 9 12
+JAX,OL,Emmanuel Pregnon,00-0041050,75,OL,14,101,False Start x6; Offensive Holding x6; Block in the back x1; Ineligible Downfield Pass x1,3 4 5 6 8 9 12 13
 JAX,DB,Jarrian Jones,00-0039353,4,CB,5,54,Defensive Pass Interference x2; Defensive Holding x1; Face Mask x1; Illegal Use of Hands x1,3 4 5 6
 JAX,OL,Robert Hainsey,00-0036985,73,OL,4,30,False Start x2; Block in the back x1; Offensive Holding x1,1 2 4 5
 JAX,DB,Travis Hunter,00-0040718,12,WR,3,53,Defensive Pass Interference x3,2 5 6
 JAX,WR,Nate Boerkircher,00-0041503,87,TE,3,26,Offensive Holding x1; Chop Block x1; Offensive Pass Interference x1,1 3 4
 JAX,FRONT,Travon Walker,00-0037235,44,DL,3,25,Defensive Offside x2; Taunting x1,4 11
 JAX,WR,Brenton Strange,00-0038935,85,TE,3,25,Offensive Holding x2; False Start x1,1 5 6
+JAX,OL,Cole Van Lanen,00-0036655,70,OL,3,20,False Start x2; Illegal Use of Hands x1,3 11 13
 JAX,OL,Anton Harrison,00-0038934,77,OL,3,19,False Start x2; Offensive Holding x1,4 5
 JAX,OL,Walker Little,00-0036975,72,OL,3,15,False Start x3,5 8 11
 JAX,DB,Montaric Brown,00-0037313,1,CB,2,42,Defensive Pass Interference x1; Defensive Holding x1,11
 JAX,ST,Quintin Morris,00-0036590,80,TE,2,20,Offensive Holding x2,4 8
-JAX,OL,Cole Van Lanen,00-0036655,70,OL,2,15,Illegal Use of Hands x1; False Start x1,3 11
 JAX,OL,Jonah Monheim,00-0040227,60,OL,2,15,False Start x1; Offensive Holding x1,11 12
 JAX,QB,Trevor Lawrence,00-0036971,16,QB,2,10,Illegal Forward Pass x2,1 11
+JAX,OL,Daniel Faalele,00-0038118,68,OL,2,10,False Start x2,8 13
 JAX,WR,Parker Washington,00-0038606,11,WR,2,10,Illegal Shift x1; False Start x1,2 11
 JAX,FRONT,Bryan Thomas Jr.,00-0041218,57,DL,2,10,Illegal Use of Hands x1; Defensive Offside x1,8 12
 JAX,FRONT,Arik Armstead,00-0032164,91,DL,1,15,Roughing the Passer x1,4
+JAX,ST,Ezra Cleveland,00-0036327,76,OL,1,15,Unnecessary Roughness x1,13
 JAX,FRONT,Ventrell Miller,00-0038570,51,LB,1,15,Unnecessary Roughness x1,10
 JAX,DB,Antonio Johnson,00-0038596,6,S,1,15,Unnecessary Roughness x1,3
 JAX,FRONT,Ruke Orhorhoro,00-0039733,99,DL,1,15,Face Mask x1,8
@@ -561,25 +580,26 @@ JAX,WR,Brian Thomas Jr.,00-0039893,7,WR,1,10,Offensive Pass Interference x1,12
 JAX,OL,Wyatt Milum,00-0040146,64,OL,1,10,Offensive Holding x1,11
 JAX,ST,Jalen McLeod,00-0040209,35,LB,1,10,Offensive Holding x1,11
 JAX,DB,Jourdan Lewis,00-0033928,2,CB,1,9,Defensive Pass Interference x1,9
+JAX,FRONT,Davon Godchaux,00-0033860,94,DL,1,5,Defensive Offside x1,13
 JAX,FRONT,Matt Dickerson,00-0034657,93,DL,1,5,Neutral Zone Infraction x1,3
 JAX,ST,Jaylon Jones,00-0037106,36,CB,1,5,False Start x1,10
-JAX,OL,Daniel Faalele,00-0038118,68,OL,1,5,False Start x1,8
 JAX,WR,Tanner Koziol,00-0041084,88,TE,1,5,False Start x1,12
 KC,OL,Kingsley Suamataia,00-0039844,76,OL,5,53,Offensive Holding x4; Unnecessary Roughness x1,2 6 7 12
+KC,WR,Travis Kelce,00-0030506,87,TE,5,35,False Start x2; Block in the back x1; Illegal Shift x1; Offensive Pass Interference x1,6 7 8 12 13
 KC,DB,Kristian Fulton,00-0036416,8,CB,4,82,Defensive Pass Interference x4,2 6 8
+KC,DB,Nohl Williams,00-0040670,20,CB,4,57,Illegal Use of Hands x1; Unnecessary Roughness x1; Defensive Holding x1; Defensive Pass Interference x1,3 4 13
 KC,OL,Trey Smith,00-0036660,65,OL,4,45,Offensive Holding x2; Chop Block x1; Illegal Use of Hands x1,1 3 6 8
-KC,WR,Travis Kelce,00-0030506,87,TE,4,30,Block in the back x1; Illegal Shift x1; False Start x1; Offensive Pass Interference x1,6 7 8 12
+KC,OL,Kahlil Benson,00-0041019,70,OL,4,40,Offensive Holding x4,1 2 13
 KC,DB,L'Jarius Sneed,00-0036374,38,CB,4,26,Defensive Holding x2; Defensive Offside x1; Unnecessary Roughness x1,1 3 4 6
 KC,ST,Jadon Canady,00-0041497,22,CB,3,29,Offensive Holding x3,1 8 9
-KC,DB,Nohl Williams,00-0040670,20,CB,3,24,Illegal Use of Hands x1; Unnecessary Roughness x1; Defensive Holding x1,3 4
+KC,ST,Jaden Hicks,00-0039825,21,S,3,25,Offensive Holding x2; Block in the back x1,10 11 13
 KC,FRONT,Chris Jones,00-0032762,95,DL,3,23,Defensive Offside x2; Roughing the Passer x1,6 10 12
+KC,OL,Fred Johnson,00-0034951,74,OL,3,20,False Start x2; Offensive Holding x1,12 13
 KC,FRONT,R Mason Thomas,00-0041501,51,DL,3,13,Defensive Offside x3,3 8 10
 KC,OL,Creed Humphrey,00-0036623,52,OL,2,25,Block in the back x1; Tripping x1,3 10
 KC,ST,Jake Briningstool,00-0040081,88,TE,2,20,Block in the back x1; Offensive Holding x1,6 9
-KC,OL,Kahlil Benson,00-0041019,70,OL,2,20,Offensive Holding x2,1 2
 KC,DB,Alohi Gilman,00-0036380,17,S,2,17,Defensive Pass Interference x1; Unnecessary Roughness x1,8
 KC,ST,Jack Cochrane,00-0037208,43,LB,2,15,Offensive Holding x1; Ineligible Downfield Kick x1,1 12
-KC,ST,Jaden Hicks,00-0039825,21,S,2,15,Offensive Holding x1; Block in the back x1,10 11
 KC,OL,Jaylon Moore,00-0036557,77,OL,2,10,False Start x2,2 8
 KC,FRONT,George Karlaftis,00-0037192,56,DL,2,10,Neutral Zone Infraction x1; Illegal Use of Hands x1,2 3
 KC,DB,Chamarri Conner,00-0038982,27,S,1,18,Defensive Pass Interference x1,10
@@ -592,7 +612,6 @@ KC,OL,Hunter Nourzad,00-0039827,64,OL,1,10,Offensive Holding x1,12
 KC,ST,Jaydn Ott,00-0040959,34,RB,1,10,Offensive Holding x1,12
 KC,WR,Rashee Rice,00-0039067,4,WR,1,6,Offensive Holding x1,3
 KC,ST,Cyrus Allen,00-0040890,13,WR,1,6,Unnecessary Roughness x1,1
-KC,OL,Fred Johnson,00-0034951,74,OL,1,5,False Start x1,12
 KC,ST,Kristian Fulton,00-0036416,8,CB,1,5,Block in the back x1,8
 KC,ST,Nikko Remigio,00-0038519,81,WR,1,5,Invalid Fair Catch Signal x1,4
 KC,ST,Christian Roland-Wallace,00-0039324,30,S,1,5,Illegal Formation x1,2
@@ -604,14 +623,14 @@ KC,DB,Jaden Hicks,00-0039825,21,S,1,2,Roughing the Passer x1,2
 KC,ST,Melvin Smith Jr.,00-0040093,39,CB,1,0,Illegal Touch Kick x1,9
 LA,DB,Josh Wallace,00-0039772,30,CB,5,65,Defensive Pass Interference x3; Defensive Holding x1; Unnecessary Roughness x1,2 3 5 6 7
 LA,DB,Quentin Lake,00-0037841,37,S,5,47,Defensive Pass Interference x2; Face Mask x1; Illegal Use of Hands x1; Lowering the Head to Make Forcible Contact x1,3 5 7
+LA,FRONT,Myles Garrett,00-0033868,95,LB,5,25,Defensive Offside x4; Neutral Zone Infraction x1,9 10 13
+LA,DB,Emmanuel Forbes,00-0039151,1,CB,4,45,Defensive Pass Interference x2; Unnecessary Roughness x1; Illegal Contact x1,3 9 12 13
 LA,FRONT,Braden Fiske,00-0039734,55,DL,4,40,Defensive Offside x2; Face Mask x1; Roughing the Passer x1,2 5 8 9
 LA,OL,Warren McClendon Jr.,00-0039077,71,OL,4,30,Offensive Holding x2; False Start x2,1 3 5 6
 LA,OL,Alaric Jackson,00-0036603,77,OL,4,28,False Start x3; Chop Block x1,1 3 5 8
 LA,WR,Tyler Higbee,00-0033110,89,TE,4,25,False Start x3; Offensive Holding x1,5 8
 LA,ST,Joshua Karty,00-0039750,16,K/P/LS,4,0,Kickoff Short of Landing Zone x3; Kickoff Out of Bounds x1,8 10
-LA,DB,Emmanuel Forbes,00-0039151,1,CB,3,35,Defensive Pass Interference x1; Unnecessary Roughness x1; Illegal Contact x1,3 9 12
 LA,OL,Kevin Dotson,00-0036339,69,OL,3,20,False Start x2; Offensive Holding x1,1 5 7
-LA,FRONT,Myles Garrett,00-0033868,95,LB,3,15,Defensive Offside x2; Neutral Zone Infraction x1,9 10
 LA,DB,Trent McDuffie,00-0037191,22,CB,2,30,Defensive Pass Interference x1; Illegal Contact x1,4 5
 LA,OL,Steve Avila,00-0039058,73,OL,2,25,Offensive Holding x1; Face Mask x1,3 7
 LA,WR,Puka Nacua,00-0039075,12,WR,2,25,Offensive Pass Interference x1; Illegal Blindside Block x1,4
@@ -620,6 +639,7 @@ LA,WR,Konata Mumpfield,00-0040590,4,WR,2,20,Offensive Holding x1; Offensive Pass
 LA,WR,Colby Parkinson,00-0036244,84,TE,2,15,Offensive Holding x1; False Start x1,2 9
 LA,OL,Beaux Limmer,00-0039753,50,OL,2,15,False Start x1; Offensive Holding x1,9 12
 LA,WR,Davis Allen,00-0039074,87,TE,2,14,Offensive Holding x1; False Start x1,4 7
+LA,ST,Omar Speights,00-0039774,48,LB,2,10,False Start x2,8 13
 LA,FRONT,Josaiah Stewart,00-0040580,10,LB,2,6,Defensive Offside x2,5 9
 LA,FRONT,Nate Landman,00-0037587,53,LB,1,15,Unnecessary Roughness x1,4
 LA,ST,Tanner Ingle,00-0038366,34,S,1,15,Unnecessary Roughness x1,2
@@ -628,11 +648,11 @@ LA,ST,Emmanuel Forbes,00-0039151,1,CB,1,13,Unsportsmanlike Conduct x1,3
 LA,WR,Davante Adams,00-0031381,17,WR,1,10,Offensive Pass Interference x1,3
 LA,OL,Bill Murray,00-0036093,66,OL,1,10,Offensive Holding x1,12
 LA,ST,Jordan Whittington,00-0039751,88,WR,1,10,Offensive Holding x1,4
+LA,ST,Max Klare,00-0041510,86,TE,1,10,Offensive Holding x1,13
 LA,FRONT,Byron Young,00-0039137,0,LB,1,6,Defensive Offside x1,6
 LA,OL,Coleman Shelton,00-0034114,65,OL,1,5,False Start x1,6
 LA,ST,Trent McDuffie,00-0037191,22,CB,1,5,Defensive Offside x1,3
 LA,DB,Jaylen Watson,00-0037195,35,CB,1,5,Defensive Holding x1,8
-LA,ST,Omar Speights,00-0039774,48,LB,1,5,False Start x1,8
 LA,WR,CJ Daniels,00-0041399,6,WR,1,5,False Start x1,10
 LA,FRONT,Kobie Turner,00-0039138,91,DL,1,0,Encroachment x1,3
 LA,ST,Harrison Mevis,00-0039498,92,K/P/LS,1,0,Kickoff Out of Bounds x1,4
@@ -678,6 +698,7 @@ LAC,FRONT,Jamaree Caldwell,00-0040144,99,DL,1,5,Defensive Holding x1,4
 LAC,WR,Tre Harris,00-0040727,9,WR,1,5,False Start x1,4
 LAC,DB,Genesis Smith,00-0041064,22,S,1,5,Illegal Contact x1,6
 LAC,DB,Rodney Shelley,00-0041381,24,CB,1,5,Defensive Holding x1,3
+LAC,DB,Avery Smith,00-0041382,46,CB,1,5,Illegal Use of Hands x1,13
 LAC,OL,Jacob Spomer,00-0041383,60,OL,1,5,False Start x1,9
 LV,DB,Eric Stokes,00-0036901,5,CB,5,63,Defensive Pass Interference x4; Illegal Contact x1,5 9 11 12
 LV,DB,Hezekiah Masses,00-0040889,35,CB,5,46,Defensive Pass Interference x3; Illegal Use of Hands x1; Defensive Holding x1,1 2 5 6 8
@@ -716,23 +737,23 @@ LV,FRONT,Thomas Booker,00-0037262,99,DL,1,0,Neutral Zone Infraction x1,3
 MIA,OL,Austin Jackson,00-0036248,73,OL,7,51,Offensive Holding x3; False Start x2; Illegal Use of Hands x1; Ineligible Downfield Pass x1,1 2 3 9 12
 MIA,OL,Patrick Paul,00-0039899,52,OL,6,51,Offensive Holding x4; Illegal Formation x1; Unnecessary Roughness x1,1 4 8 12
 MIA,DB,Julius Brents,00-0039156,8,CB,6,41,Illegal Contact x2; Defensive Holding x2; Taunting x1; Defensive Pass Interference x1,1 2 4 7 11
-MIA,OL,Aaron Brewer,00-0036171,55,OL,4,40,Offensive Holding x4,1 2 9
+MIA,OL,Aaron Brewer,00-0036171,55,OL,5,55,Offensive Holding x4; Face Mask x1,1 2 9 13
+MIA,ST,Kyle Louis,00-0041527,19,LB,4,40,Offensive Holding x2; Fair Catch Interference x1; Player Out of Bounds on Kick x1,7 10 12 13
 MIA,ST,Julius Wood,00-0039532,25,S,4,35,Block in the back x2; Offensive Holding x2,4 8 9 10
-MIA,ST,Kyle Louis,00-0041527,19,LB,3,30,Offensive Holding x1; Fair Catch Interference x1; Player Out of Bounds on Kick x1,7 10 12
+MIA,DB,Chris Johnson,00-0041533,3,CB,3,53,Defensive Holding x1; Illegal Contact x1; Defensive Pass Interference x1,7 8 13
 MIA,FRONT,Chop Robinson,00-0039911,44,LB,3,25,Defensive Offside x2; Roughing the Passer x1,3 4 5
 MIA,WR,Will Kacmarek,00-0041524,89,TE,3,25,Offensive Holding x2; False Start x1,3 9
 MIA,OL,Kadyn Proctor,00-0041521,74,OL,3,20,False Start x2; Offensive Holding x1,1 2
 MIA,WR,Chris Bell,00-0041525,18,WR,3,10,False Start x2; Illegal Touch Pass x1,4 5
 MIA,ST,Riley Patterson,00-0036816,47,K/P/LS,2,15,Kickoff Short of Landing Zone x1; Kickoff Out of Bounds x1,5
+MIA,RB,DJ Herman,00-0041436,34,RB,2,15,Offensive Holding x1; False Start x1,12 13
 MIA,FRONT,Joshua Uche,00-0036159,9,LB,2,10,Defensive Offside x1; Illegal Use of Hands x1,5 7
-MIA,DB,Chris Johnson,00-0041533,3,CB,2,10,Defensive Holding x1; Illegal Contact x1,7 8
 MIA,FRONT,Malik Herring,00-0036682,90,DL,2,5,Defensive Offside x1; Unnecessary Roughness x1,4 7
 MIA,DB,Jason Marshall Jr.,00-0040178,4,CB,1,17,Defensive Pass Interference x1,9
 MIA,RB,Ollie Gordon II,00-0040198,0,RB,1,15,Unsportsmanlike Conduct x1,8
 MIA,ST,Kaytron Allen,00-0041096,30,RB,1,15,Unnecessary Roughness x1,11
 MIA,ST,Shaka Heyward,00-0038890,45,LB,1,10,Offensive Holding x1,5
 MIA,OL,Jonah Savaiinaea,00-0040742,71,OL,1,10,Offensive Holding x1,8
-MIA,RB,DJ Herman,00-0041436,34,RB,1,10,Offensive Holding x1,12
 MIA,ST,DJ Herman,00-0041436,34,RB,1,10,Offensive Holding x1,3
 MIA,WR,Seydou Traore,00-0041579,83,TE,1,10,Offensive Holding x1,9
 MIA,ST,Ryan Miller,00-0038824,84,WR,1,9,Block in the back x1,3
@@ -745,6 +766,7 @@ MIA,ST,Jackson Woodard,00-0040066,42,LB,1,5,Illegal Formation x1,11
 MIA,FRONT,Kenneth Grant,00-0040127,78,DL,1,5,Defensive Holding x1,12
 MIA,ST,Rodney McGraw,00-0041159,59,DL,1,5,Illegal Formation x1,4
 MIA,DB,Michael Taaffe,00-0041528,16,S,1,5,Illegal Contact x1,3
+MIA,FRONT,Kyle Louis,00-0041527,19,LB,1,2,Defensive Pass Interference x1,13
 MIA,ST,Bradley Pinion,00-0032065,48,K/P/LS,1,0,Kickoff Short of Landing Zone x1,9
 MIN,FRONT,Dallas Turner,00-0039924,15,LB,5,55,Roughing the Passer x1; Face Mask x1; Neutral Zone Infraction x1; Defensive Offside x1; Unsportsmanlike Conduct x1,2 3 4 9 10
 MIN,OL,Will Fries,00-0036483,76,OL,4,34,Offensive Holding x3; False Start x1,3 5 8 10
@@ -752,11 +774,11 @@ MIN,OL,Brian O'Neill,00-0034158,75,OL,4,20,False Start x4,1 4 8 9
 MIN,OL,Donovan Jackson,00-0040661,74,OL,3,30,Offensive Holding x2; Block in the back x1,3 4
 MIN,OL,Blake Brandel,00-0036347,64,OL,3,20,False Start x2; Offensive Holding x1,1 7 9
 MIN,OL,Ryan Van Demark,00-0037404,72,OL,3,20,Illegal Formation x2; Offensive Holding x1,5 12
+MIN,ST,Jake Golday,00-0041495,41,LB,3,20,Illegal Formation x2; Offensive Holding x1,7 8 13
 MIN,DB,Josh Metellus,00-0036348,44,S,2,20,Unnecessary Roughness x1; Defensive Holding x1,3 11
 MIN,WR,Josh Oliver,00-0035249,84,TE,2,16,False Start x1; Offensive Holding x1,2 3
 MIN,WR,Tai Felton,00-0040154,13,WR,2,10,Illegal Shift x1; Illegal Motion x1,10
 MIN,OL,Joe Huber,00-0040500,60,OL,2,10,False Start x2,4
-MIN,ST,Jake Golday,00-0041495,41,LB,2,10,Illegal Formation x2,7 8
 MIN,FRONT,Eric Wilson,00-0033336,55,LB,1,15,Roughing the Passer x1,10
 MIN,RB,DeeJay Dallas,00-0036425,31,RB,1,15,Face Mask x1,10
 MIN,ST,Jay Ward,00-0038578,24,S,1,15,Unnecessary Roughness x1,10
@@ -776,14 +798,15 @@ MIN,OL,Christian Darrisaw,00-0036616,71,OL,1,4,False Start x1,7
 NE,OL,Will Campbell,00-0040699,66,OL,6,45,False Start x3; Offensive Holding x2; Block in the back x1,1 4 7 10
 NE,OL,Morgan Moses,00-0031330,76,OL,6,44,False Start x3; Offensive Holding x3,1 2 3 5 7
 NE,DB,Kevin Byard,00-0033132,31,S,5,55,Defensive Pass Interference x3; Illegal Contact x1; Unnecessary Roughness x1,2 4 5 6 12
+NE,FRONT,Milton Williams,00-0036916,97,DL,5,21,Neutral Zone Infraction x3; Encroachment x2,1 3 7 12 13
+NE,FRONT,Cory Durden,00-0038653,94,DL,4,31,Encroachment x2; Defensive Holding x1; Roughing the Passer x1,4 7 9 13
 NE,FRONT,Gabe Jacas,00-0041569,50,LB,4,30,Neutral Zone Infraction x2; Roughing the Passer x1; Defensive Offside x1,3 7 8 9
-NE,FRONT,Milton Williams,00-0036916,97,DL,4,16,Encroachment x2; Neutral Zone Infraction x2,1 3 7 12
 NE,FRONT,Dre'Mont Jones,00-0035678,5,LB,3,25,Roughing the Passer x1; Defensive Offside x1; Neutral Zone Infraction x1,6 8 9
-NE,FRONT,Cory Durden,00-0038653,94,DL,3,16,Encroachment x2; Defensive Holding x1,4 7 9
 NE,WR,Eli Raridon,00-0041395,82,TE,3,14,False Start x3,7 8
 NE,ST,Mike Brown,00-0037493,33,S,2,25,Offensive Holding x1; Face Mask x1,5
 NE,ST,Namdi Obiazor,00-0041109,48,LB,2,22,Illegal Blindside Block x1; Offensive Holding x1,5 6
 NE,ST,Reggie Gilliam,00-0036187,44,RB,2,20,Block in the back x1; Illegal Use of Hands x1,10
+NE,DB,Marcus Jones,00-0037253,25,CB,2,20,Defensive Holding x1; Face Mask x1,4 13
 NE,DB,Karon Prunty,00-0041088,21,CB,2,19,Defensive Pass Interference x1; Face Mask x1,12
 NE,DB,Christian Gonzalez,00-0039147,0,CB,2,18,Defensive Pass Interference x2,9 12
 NE,WR,Tanner Arkin,00-0041314,84,TE,2,17,Offensive Holding x2,5 8
@@ -791,6 +814,7 @@ NE,OL,Ben Brown,00-0037413,77,OL,2,15,Offensive Holding x1; False Start x1,5
 NE,OL,Alijah Vera-Tucker,00-0036979,75,OL,2,11,Ineligible Downfield Pass x1; Offensive Holding x1,1 5
 NE,WR,Mack Hollins,00-0033555,13,WR,1,15,Taunting x1,3
 NE,FRONT,Christian Elliss,00-0036813,53,LB,1,15,Unnecessary Roughness x1,8
+NE,RB,Corey Kiner,00-0040556,9,RB,1,15,Chop Block x1,13
 NE,WR,Hunter Henry,00-0033090,85,TE,1,10,Offensive Holding x1,6
 NE,WR,Romeo Doubs,00-0037816,87,WR,1,10,Offensive Pass Interference x1,3
 NE,ST,Cameron Latu,00-0038564,36,TE,1,10,Block in the back x1,3
@@ -798,12 +822,12 @@ NE,OL,Walter Rouse,00-0039828,72,OL,1,10,Offensive Holding x1,7
 NE,QB,Drake Maye,00-0039851,10,QB,1,10,Intentional Grounding x1,5
 NE,WR,Kyle Williams,00-0040131,18,WR,1,10,Offensive Pass Interference x1,5
 NE,WR,Efton Chism III,00-0040563,86,WR,1,10,Offensive Pass Interference x1,10
+NE,ST,Channing Canada,00-0041316,29,CB,1,10,Block in the back x1,13
 NE,ST,Gabe Jacas,00-0041569,50,LB,1,10,Block in the back x1,1
 NE,ST,Efton Chism III,00-0040563,86,WR,1,6,Offensive Holding x1,2
 NE,OL,Matt Pryor,00-0034417,65,OL,1,5,False Start x1,7
 NE,FRONT,Robert Spillane,00-0034720,14,LB,1,5,Illegal Use of Hands x1,2
 NE,WR,A.J. Brown,00-0035676,1,WR,1,5,False Start x1,10
-NE,DB,Marcus Jones,00-0037253,25,CB,1,5,Defensive Holding x1,4
 NE,WR,Cameron Latu,00-0038564,36,TE,1,5,False Start x1,3
 NE,DB,Charles Woods,00-0039770,22,CB,1,5,Defensive Holding x1,7
 NE,ST,Darius Muasau,00-0039829,54,LB,1,5,Illegal Formation x1,7
@@ -811,14 +835,18 @@ NE,FRONT,Joshua Farmer,00-0040171,92,DL,1,5,Defensive Offside x1,8
 NE,FRONT,Elijah Ponder,00-0040574,91,LB,1,5,Neutral Zone Infraction x1,3
 NE,OL,Caleb Lomu,00-0041541,74,OL,1,5,False Start x1,9
 NE,DB,Carlton Davis III,00-0034778,7,CB,1,3,Face Mask x1,3
+NE,OL,Jared Wilson,00-0040147,55,OL,1,0,False Start x1,13
 NE,ST,Andy Borregales,00-0040200,8,K/P/LS,1,0,Kickoff Out of Bounds x1,10
 NO,DB,Kool-Aid McKinstry,00-0039860,1,CB,6,70,Defensive Holding x2; Illegal Contact x2; Defensive Pass Interference x2,4 9 10 11 12
+NO,OL,Kelvin Banks Jr.,00-0040125,71,OL,5,30,False Start x4; Offensive Holding x1,2 12 13
 NO,OL,Asim Richards,00-0038601,72,OL,4,29,False Start x2; Offensive Holding x2,4 6 7
 NO,DB,Quincy Riley,00-0040166,29,CB,3,24,Low Block x1; Illegal Contact x1; Defensive Holding x1,1 3 10
 NO,WR,Noah Fant,00-0035644,87,TE,3,20,False Start x2; Offensive Holding x1,2 5
-NO,OL,Kelvin Banks Jr.,00-0040125,71,OL,3,15,False Start x3,2 12
 NO,FRONT,Chase Young,00-0036321,99,LB,3,11,Neutral Zone Infraction x2; Defensive Offside x1,1 12
+NO,ST,Chris Rumph II,00-0036867,58,LB,2,25,Offensive Holding x1; Face Mask x1,11 13
+NO,FRONT,Anfernee Jennings,00-0036193,33,LB,2,20,Neutral Zone Infraction x1; Roughing the Passer x1,12 13
 NO,WR,Chris Olave,00-0037239,12,WR,2,20,Unsportsmanlike Conduct x1; False Start x1,2 5
+NO,ST,Tyree Wilson,00-0038541,98,LB,2,20,Face Mask x1; Illegal Use of Hands x1,1 13
 NO,DB,Martin Emerson,00-0037250,22,CB,2,18,Defensive Pass Interference x2,6 10
 NO,ST,Cal Adomitis,00-0037412,46,K/P/LS,2,16,Offensive Holding x1; False Start x1,4 5
 NO,OL,David Edwards,00-0035668,76,OL,2,15,False Start x1; Offensive Holding x1,5 9
@@ -827,18 +855,15 @@ NO,FRONT,Khristian Boyd,00-0039401,97,DL,2,10,Defensive Holding x2,4 11
 NO,ST,Daniel Carlson,00-0034161,10,K/P/LS,2,0,Kickoff Short of Landing Zone x2,3 6
 NO,ST,Charlie Smyth,00-0039229,39,K/P/LS,2,0,Kickoff Out of Bounds x2,11
 NO,FRONT,Pete Werner,00-0036927,20,LB,1,15,Unnecessary Roughness x1,12
-NO,ST,Tyree Wilson,00-0038541,98,LB,1,15,Face Mask x1,1
 NO,FRONT,Vernon Broughton,00-0040642,91,DL,1,15,Roughing the Passer x1,6
 NO,OL,Jeremiah Wright,00-0041065,65,OL,1,15,Unnecessary Roughness x1,7
 NO,QB,Tyler Shough,00-0040743,6,QB,1,13,Intentional Grounding x1,1
 NO,ST,Anfernee Jennings,00-0036193,33,LB,1,10,Offensive Holding x1,7
-NO,ST,Chris Rumph II,00-0036867,58,LB,1,10,Offensive Holding x1,11
 NO,OL,Taliese Fuaga,00-0039339,75,OL,1,10,Offensive Holding x1,4
 NO,RB,CJ Donaldson,00-0041326,43,RB,1,10,Offensive Holding x1,5
 NO,DB,Justin Reid,00-0034361,21,S,1,7,Unnecessary Roughness x1,3
 NO,FRONT,Carl Granderson,00-0035402,96,LB,1,5,Defensive Offside x1,9
 NO,WR,Juwan Johnson,00-0036040,83,TE,1,5,Illegal Shift x1,4
-NO,FRONT,Anfernee Jennings,00-0036193,33,LB,1,5,Neutral Zone Infraction x1,12
 NO,OL,Cesar Ruiz,00-0036408,51,OL,1,5,False Start x1,3
 NO,ST,Isaiah Stalbird,00-0039622,44,LB,1,5,Defensive Offside x1,7
 NO,ST,Jonas Sanker,00-0040643,7,S,1,5,Defensive Offside x1,9
@@ -848,15 +873,17 @@ NO,WR,Bryce Lance,00-0041067,18,WR,1,5,Offensive Offside x1,2
 NO,OL,Mason Murphy,00-0041173,74,OL,1,5,False Start x1,11
 NO,FRONT,Christen Miller,00-0041390,52,DL,1,5,Defensive Holding x1,1
 NO,FRONT,Danny Stutsman,00-0040155,28,LB,1,2,Roughing the Passer x1,3
-NYG,DB,Deonte Banks,00-0039000,2,CB,6,105,Defensive Pass Interference x4; Defensive Holding x1; Illegal Contact x1,4 5 9 10 12
-NYG,OL,Jermaine Eluemunor,00-0033290,72,OL,6,42,False Start x3; Offensive Holding x3,1 3 4 9 11
-NYG,DB,Andru Phillips,00-0039821,22,CB,5,57,Defensive Pass Interference x4; Defensive Holding x1,1 7
+NYG,DB,Deonte Banks,00-0039000,2,CB,7,120,Defensive Pass Interference x5; Defensive Holding x1; Illegal Contact x1,4 5 9 10 12 13
+NYG,OL,Jermaine Eluemunor,00-0033290,72,OL,7,47,False Start x4; Offensive Holding x3,1 3 4 9 11 13
+NYG,DB,Andru Phillips,00-0039821,22,CB,6,62,Defensive Pass Interference x4; Defensive Holding x2,1 7 13
 NYG,OL,Jon Runyan,00-0036246,76,OL,5,29,False Start x4; Offensive Holding x1,1 2 3 4
+NYG,WR,Isaiah Likely,00-0037838,9,TE,5,25,False Start x3; Illegal Shift x2,5 9 11 13
 NYG,ST,Elijah Campbell,00-0034248,28,S,4,45,Offensive Holding x1; Fair Catch Interference x1; Unnecessary Roughness x1; Illegal Formation x1,1 3 9 11
 NYG,OL,Francis Mauigoa,00-0041505,65,OL,4,26,False Start x2; Offensive Holding x2,2 9 11 12
-NYG,WR,Isaiah Likely,00-0037838,9,TE,4,20,False Start x3; Illegal Shift x1,5 9 11
+NYG,DB,Paulson Adebo,00-0036937,21,CB,2,40,Defensive Pass Interference x2,12 13
 NYG,DB,Greg Newsome II,00-0036996,20,CB,2,40,Defensive Pass Interference x1; Defensive Holding x1,1 4
 NYG,WR,Chris Manhertz,00-0031484,85,TE,2,15,Offensive Holding x1; False Start x1,4 10
+NYG,ST,Zaire Barnes,00-0038399,46,LB,2,15,Block in the back x1; False Start x1,6 13
 NYG,FRONT,Abdul Carter,00-0040677,3,LB,2,15,Unsportsmanlike Conduct x1; Neutral Zone Infraction x1,3 12
 NYG,OL,Marcus Mbow,00-0040181,71,OL,2,10,False Start x2,5 6
 NYG,FRONT,Shelby Harris,00-0031270,93,DL,1,15,Face Mask x1,3
@@ -868,11 +895,10 @@ NYG,FRONT,Darius Alexander,00-0040694,91,DL,1,15,Unnecessary Roughness x1,10
 NYG,RB,Cam Skattebo,00-0040715,44,RB,1,13,Unnecessary Roughness x1,7
 NYG,DB,Ar'Darius Washington,00-0036587,24,S,1,11,Defensive Pass Interference x1,7
 NYG,ST,Chris Manhertz,00-0031484,85,TE,1,10,Offensive Holding x1,6
-NYG,ST,Zaire Barnes,00-0038399,46,LB,1,10,Block in the back x1,6
+NYG,WR,Darnell Mooney,00-0036309,17,WR,1,10,Offensive Pass Interference x1,13
 NYG,ST,Nic Jones,00-0038986,31,CB,1,10,Offensive Holding x1,9
 NYG,OL,John Michael Schmitz,00-0039019,61,OL,1,10,Offensive Holding x1,3
 NYG,ST,Micah McFadden,00-0037259,41,LB,1,8,Block in the back x1,6
-NYG,DB,Paulson Adebo,00-0036937,21,CB,1,7,Defensive Pass Interference x1,12
 NYG,FRONT,Tremaine Edmunds,00-0034673,49,LB,1,6,Encroachment x1,3
 NYG,OL,Aaron Stinnie,00-0034668,64,OL,1,5,False Start x1,5
 NYG,OL,Andrew Thomas,00-0036386,78,OL,1,5,False Start x1,6
@@ -930,10 +956,12 @@ PHI,WR,Johnny Mundt,00-0033246,83,TE,3,30,Offensive Holding x3,2 4 6
 PHI,ST,Kelee Ringo,00-0039140,7,CB,3,30,Offensive Holding x1; Player Out of Bounds on Kick x1; Unsportsmanlike Conduct x1,3 4 9
 PHI,OL,Tyler Steen,00-0039001,56,OL,3,27,Offensive Holding x3,2 3 7
 PHI,FRONT,Jordan Davis,00-0037073,90,DL,2,27,Roughing the Passer x2,6 9
+PHI,DB,Andrew Mukuba,00-0040749,24,S,2,20,Defensive Holding x1; Unnecessary Roughness x1,3 13
 PHI,OL,Drew Kendall,00-0040587,66,OL,2,11,False Start x1; Offensive Holding x1,3 9
 PHI,WR,Dallas Goedert,00-0034351,88,TE,2,10,False Start x1; Illegal Shift x1,6 11
 PHI,FRONT,Jonathan Greenard,00-0036224,52,LB,2,10,Defensive Offside x2,4 8
 PHI,FRONT,Moro Ojomo,00-0038412,97,DL,2,7,Neutral Zone Infraction x1; Encroachment x1,3 6
+PHI,ST,Jake Elliott,00-0033787,4,K/P/LS,2,0,Kickoff Short of Landing Zone x2,12 13
 PHI,DB,Jonathan Jones,00-0032580,31,CB,1,13,Unnecessary Roughness x1,4
 PHI,QB,Jalen Hurts,00-0036389,1,QB,1,10,Intentional Grounding x1,3
 PHI,ST,Elijah Mitchell,00-0036567,49,RB,1,10,Offensive Holding x1,7
@@ -948,19 +976,20 @@ PHI,FRONT,Jalen Carter,00-0038386,98,DL,1,5,Encroachment x1,8
 PHI,WR,E.J. Jenkins,00-0038498,84,TE,1,5,False Start x1,3
 PHI,FRONT,Nolan Smith,00-0039013,3,LB,1,5,Neutral Zone Infraction x1,5
 PHI,QB,Joe Milton III,00-0039398,14,QB,1,5,False Start x1,9
-PHI,DB,Andrew Mukuba,00-0040749,24,S,1,5,Defensive Holding x1,3
+PHI,FRONT,Jeremiah Trotter Jr.,00-0039826,54,LB,1,5,Illegal Contact x1,13
 PHI,ST,Keyshawn James-Newby,00-0040908,50,LB,1,5,Running Into the Kicker x1,6
 PHI,WR,Darius Cooper,00-0040024,80,WR,1,3,Offensive Pass Interference x1,5
-PHI,ST,Jake Elliott,00-0033787,4,K/P/LS,1,0,Kickoff Short of Landing Zone x1,12
 PIT,WR,DK Metcalf,00-0035640,4,WR,8,76,Offensive Pass Interference x2; Offensive Holding x2; Taunting x1; Offensive Offside x1; Unnecessary Roughness x1; Disqualification x1,1 3 4 7 10 11
-PIT,WR,Michael Pittman,00-0036252,11,WR,4,20,False Start x3; Illegal Shift x1,1 3 4
+PIT,WR,Michael Pittman,00-0036252,11,WR,5,30,False Start x3; Illegal Shift x1; Offensive Pass Interference x1,1 3 4 13
+PIT,FRONT,Alex Highsmith,00-0036333,56,LB,4,29,Defensive Offside x3; Roughing the Passer x1,2 5 8 13
+PIT,OL,Troy Fautanu,00-0039871,76,OL,4,25,False Start x2; Ineligible Downfield Pass x1; Offensive Holding x1,3 5 10 13
 PIT,DB,Asante Samuel Jr.,00-0036617,22,CB,3,46,Unnecessary Roughness x1; Defensive Holding x1; Defensive Pass Interference x1,1 4 10
-PIT,OL,Troy Fautanu,00-0039871,76,OL,3,20,Ineligible Downfield Pass x1; Offensive Holding x1; False Start x1,3 5 10
-PIT,FRONT,Alex Highsmith,00-0036333,56,LB,3,14,Defensive Offside x3,2 5 8
+PIT,FRONT,T.J. Watt,00-0033886,90,LB,3,25,Defensive Offside x2; Roughing the Passer x1,4 11 13
 PIT,DB,Daylen Everette,00-0041393,23,CB,2,64,Defensive Pass Interference x2,4 6
 PIT,DB,Jalen Ramsey,00-0033055,5,CB,2,30,Taunting x1; Unsportsmanlike Conduct x1,2 12
 PIT,FRONT,Payton Wilson,00-0039741,41,LB,2,30,Face Mask x1; Unnecessary Roughness x1,2 7
-PIT,FRONT,T.J. Watt,00-0033886,90,LB,2,20,Defensive Offside x1; Roughing the Passer x1,4 11
+PIT,OL,Spencer Anderson,00-0038645,74,OL,2,20,Offensive Holding x2,2 13
+PIT,OL,Brock Hoffman,00-0037336,67,OL,2,18,Offensive Holding x2,5 13
 PIT,WR,Darnell Washington,00-0038558,80,TE,2,15,Offensive Holding x1; Illegal Shift x1,5 6
 PIT,OL,Zach Frazier,00-0039896,54,OL,2,15,Offensive Holding x1; False Start x1,5 11
 PIT,ST,Cole Holcomb,00-0035286,55,LB,1,15,Illegal Blindside Block x1,6
@@ -969,24 +998,26 @@ PIT,FRONT,Keeanu Benton,00-0039110,95,DL,1,15,Roughing the Passer x1,2
 PIT,OL,Mason McCormick,00-0039358,66,OL,1,15,Unnecessary Roughness x1,7
 PIT,ST,Mason McCormick,00-0039358,66,OL,1,15,Unnecessary Roughness x1,8
 PIT,ST,Travis Homer,00-0035594,21,RB,1,10,Offensive Holding x1,6
-PIT,OL,Brock Hoffman,00-0037336,67,OL,1,10,Offensive Holding x1,5
-PIT,OL,Spencer Anderson,00-0038645,74,OL,1,10,Offensive Holding x1,2
 PIT,ST,Jack Sawyer,00-0040160,33,LB,1,10,Offensive Holding x1,10
 PIT,ST,Doneiko Slaughter,00-0040341,40,CB,1,10,Block in the back x1,6
 PIT,ST,Robert Spears-Jennings,00-0041401,28,S,1,10,Offensive Holding x1,3
 PIT,WR,Brandon Smith,00-0036775,87,WR,1,9,Unnecessary Roughness x1,7
 PIT,OL,Dylan Cook,00-0037480,60,OL,1,8,Face Mask x1,1
 PIT,ST,Yahya Black,00-0040188,94,DL,1,7,Offensive Holding x1,8
+PIT,WR,Robert Tonyan,00-0033757,85,TE,1,5,Illegal Shift x1,13
 PIT,DB,Jamel Dean,00-0035699,35,CB,1,5,Illegal Contact x1,12
 PIT,FRONT,Patrick Queen,00-0036323,6,LB,1,5,Defensive Holding x1,4
 PIT,ST,Brandin Echols,00-0036504,26,CB,1,5,Player Out of Bounds on Kick x1,11
 PIT,WR,Ben Skowronek,00-0036862,15,WR,1,5,Illegal Shift x1,11
+PIT,ST,KJ Henry,00-0038581,57,DL,1,5,Offensive Holding x1,13
 PIT,FRONT,Jack Sawyer,00-0040160,33,LB,1,5,Defensive Offside x1,8
 PIT,FRONT,Yahya Black,00-0040188,94,DL,1,5,Defensive Holding x1,1
 PIT,FRONT,Derrick Harmon,00-0040678,99,DL,1,5,Defensive Holding x1,1
-PIT,ST,Riley Nowakowski,00-0041398,37,TE,1,5,Illegal Formation x1,5
+PIT,FRONT,Kevin Jobity Jr.,00-0041261,92,DL,1,5,Defensive Offside x1,13
+PIT,ST,Riley Nowakowski,00-0041398,37,RB,1,5,Illegal Formation x1,5
 PIT,OL,Max Iheanachor,00-0041482,71,OL,1,5,False Start x1,4
 PIT,ST,Sean Murphy-Bunting,00-0035239,27,CB,1,3,Offensive Holding x1,7
+PIT,ST,Chris Boswell,00-0031136,9,K/P/LS,1,0,Kickoff Short of Landing Zone x1,13
 SEA,WR,Jaxon Smith-Njigba,00-0038543,11,WR,5,39,Offensive Pass Interference x3; False Start x2,3 8 10 12
 SEA,OL,Josh Jones,00-0036363,74,OL,5,35,Offensive Holding x3; Ineligible Downfield Pass x1; False Start x1,4 10 12
 SEA,DB,Josh Jobe,00-0037137,29,CB,4,61,Defensive Pass Interference x4,1 3 5 9
@@ -999,10 +1030,12 @@ SEA,OL,Grey Zabel,00-0040639,76,OL,3,20,False Start x2; Offensive Holding x1,6 7
 SEA,OL,Anthony Bradford,00-0039020,75,OL,3,14,False Start x2; Offensive Offside x1,1 7
 SEA,FRONT,Derick Hall,00-0039047,58,LB,2,30,Unnecessary Roughness x1; Roughing the Passer x1,1 4
 SEA,ST,Avery Smith,00-0041382,27,CB,2,20,Offensive Holding x2,5 9
+SEA,FRONT,DeMarcus Lawrence,00-0031411,0,LB,2,19,Roughing the Passer x1; Neutral Zone Infraction x1,4 13
 SEA,WR,Eric Saubert,00-0033576,81,TE,2,15,False Start x1; Offensive Holding x1,1 9
 SEA,ST,Irvin Charles,00-0037156,85,WR,2,15,Unnecessary Roughness x1; Running Into the Kicker x1,8 12
+SEA,OL,Quenton Nelson,00-0034342,53,OL,2,10,False Start x2,8 13
+SEA,OL,Charles Cross,00-0037821,67,OL,2,10,False Start x2,12 13
 SEA,ST,Jason Myers,00-0031492,5,K/P/LS,2,0,Kickoff Short of Landing Zone x2,3 4
-SEA,FRONT,DeMarcus Lawrence,00-0031411,0,LB,1,15,Roughing the Passer x1,4
 SEA,FRONT,Ernest Jones,00-0036994,13,LB,1,15,Unnecessary Roughness x1,9
 SEA,ST,Chazz Surratt,00-0037003,44,LB,1,15,Roughing the Kicker x1,1
 SEA,RB,Brady Russell,00-0038488,38,RB,1,15,Unnecessary Roughness x1,4
@@ -1018,21 +1051,19 @@ SEA,ST,Patrick O'Connell,00-0038764,52,LB,1,10,Offensive Holding x1,6
 SEA,ST,Tyrice Knight,00-0039815,48,LB,1,10,Offensive Holding x1,6
 SEA,ST,Julian Neal,00-0040873,1,CB,1,10,Illegal Use of Hands x1,4
 SEA,DB,Rodney Thomas,00-0037323,24,S,1,8,Defensive Pass Interference x1,2
-SEA,OL,Quenton Nelson,00-0034342,53,OL,1,5,False Start x1,8
 SEA,FRONT,Uchenna Nwosu,00-0034350,7,LB,1,5,Defensive Offside x1,4
 SEA,WR,Rashid Shaheed,00-0037545,22,WR,1,5,False Start x1,12
-SEA,OL,Charles Cross,00-0037821,67,OL,1,5,False Start x1,12
 SF,DB,Deommodore Lenoir,00-0036563,2,CB,6,71,Defensive Pass Interference x3; Illegal Contact x1; Defensive Delay of Game x1; Defensive Holding x1,1 3 4 9 10 12
+SF,OL,Trent Williams,00-0027857,71,OL,5,40,Offensive Holding x3; False Start x2,2 5 6 7 13
 SF,ST,Siran Neal,00-0034391,33,S,4,55,Fair Catch Interference x2; Offensive Holding x1; Face Mask x1,2 6 10 12
 SF,QB,Brock Purdy,00-0037834,13,QB,4,55,Intentional Grounding x4,2 5 9 11
-SF,OL,Trent Williams,00-0027857,71,OL,4,35,Offensive Holding x3; False Start x1,2 5 6 7
+SF,FRONT,Dre Greenlaw,00-0034982,57,LB,4,47,Disqualification x1; Unnecessary Roughness x1; Defensive Pass Interference x1; Defensive Holding x1,5 12 13
 SF,FRONT,Osa Odighizuwa,00-0036942,92,DL,4,34,Roughing the Passer x2; Encroachment x1; Defensive Holding x1,6 7 10 12
 SF,OL,Connor Colby,00-0040245,75,OL,4,30,Offensive Holding x2; False Start x2,3 5 6 7
 SF,DB,Renardo Green,00-0039345,0,CB,3,26,Illegal Contact x2; Defensive Pass Interference x1,1 6 7
 SF,WR,Luke Farrell,00-0036887,89,TE,3,25,Offensive Holding x2; False Start x1,2 6 11
 SF,FRONT,Nick Bosa,00-0035717,97,DL,3,21,Defensive Offside x2; Roughing the Passer x1,10 11
 SF,WR,George Kittle,00-0033288,85,TE,3,20,False Start x2; Offensive Holding x1,2 3 10
-SF,FRONT,Dre Greenlaw,00-0034982,57,LB,2,30,Disqualification x1; Unnecessary Roughness x1,5 12
 SF,FRONT,Keion White,00-0039148,56,DL,2,19,Roughing the Passer x1; Defensive Offside x1,2 5
 SF,WR,Brandin Cooks,00-0031236,84,WR,2,15,Offensive Pass Interference x1; False Start x1,5 7
 SF,OL,Vederian Lowe,00-0037287,76,OL,2,15,Offensive Holding x1; False Start x1,2 11
@@ -1045,6 +1076,7 @@ SF,ST,Luke Farrell,00-0036887,89,TE,1,15,Face Mask x1,6
 SF,ST,Ji'Ayir Brown,00-0038554,27,S,1,15,Unnecessary Roughness x1,10
 SF,FRONT,C.J. West,00-0040711,90,DL,1,15,Unnecessary Roughness x1,12
 SF,DB,Ephesians Prysock,00-0041068,28,CB,1,14,Defensive Pass Interference x1,10
+SF,WR,Mike Evans,00-0031408,5,WR,1,10,Offensive Pass Interference x1,13
 SF,ST,Garret Wallow,00-0036844,49,LB,1,10,Offensive Holding x1,10
 SF,ST,Tatum Bethune,00-0039435,48,LB,1,7,Offensive Holding x1,11
 SF,DB,Malik Mustapha,00-0039360,6,S,1,6,Unnecessary Roughness x1,10
@@ -1054,32 +1086,34 @@ SF,WR,Deebo Samuel Sr.,00-0035719,19,WR,1,5,False Start x1,12
 SF,OL,Colton McKivitz,00-0036256,68,OL,1,5,False Start x1,3
 SF,DB,Ashtyn Davis,00-0036329,24,S,1,5,Illegal Contact x1,6
 SF,FRONT,Naquan Jones,00-0036695,50,DL,1,5,Neutral Zone Infraction x1,5
+SF,DB,Marques Sigle,00-0040185,36,S,1,5,Defensive Holding x1,13
 SF,FRONT,Sebastian Valdez,00-0040560,55,DL,1,5,Neutral Zone Infraction x1,9
 SF,FRONT,James Thompson Jr.,00-0041363,96,DL,1,5,Defensive Offside x1,7
 SF,FRONT,Gracen Halton,00-0041557,93,DL,1,4,Low Block x1,6
 TB,OL,Luke Goedeke,00-0037835,67,OL,9,57,False Start x6; Offensive Holding x3,3 5 6 8 9 11 12
 TB,OL,Graham Barton,00-0039905,62,OL,6,50,Offensive Holding x4; False Start x2,2 3 4 5 7
 TB,OL,Tristan Wirfs,00-0036406,78,OL,6,30,False Start x6,1 5 9 12
+TB,OL,Ben Bredeson,00-0036132,68,OL,5,45,Offensive Holding x4; False Start x1,2 5 13
 TB,OL,Cody Mauch,00-0039157,69,OL,5,35,False Start x2; Offensive Holding x2; Ineligible Downfield Pass x1,1 3 7 9 12
 TB,WR,Cade Otton,00-0038129,88,TE,5,25,False Start x5,1 5 7 9 11
-TB,OL,Ben Bredeson,00-0036132,68,OL,4,35,Offensive Holding x3; False Start x1,2 5
 TB,FRONT,Alex Anzalone,00-0033914,34,LB,4,30,Unnecessary Roughness x1; Defensive Offside x1; Defensive Holding x1; Defensive Pass Interference x1,2 3 4 12
-TB,FRONT,A'Shawn Robinson,00-0032889,91,DL,2,23,Roughing the Passer x1; Unnecessary Roughness x1,8 11
-TB,ST,Kevin Knowles,00-0040089,38,CB,2,21,Unnecessary Roughness x1; Offensive Holding x1,3 6
+TB,FRONT,A'Shawn Robinson,00-0032889,91,DL,3,28,Roughing the Passer x1; Unnecessary Roughness x1; Defensive Holding x1,8 11 13
+TB,ST,Kevin Knowles,00-0040089,38,CB,3,26,Unnecessary Roughness x1; Offensive Holding x1; Illegal Formation x1,3 6 13
 TB,FRONT,Calijah Kancey,00-0039063,94,DL,2,20,Illegal Use of Hands x1; Roughing the Passer x1,5 6
 TB,FRONT,Yaya Diaby,00-0039068,0,LB,2,20,Face Mask x1; Defensive Offside x1,2 12
 TB,RB,Bucky Irving,00-0039361,7,RB,2,19,Chop Block x1; Illegal Shift x1,3 7
 TB,DB,Jacob Parrish,00-0040143,25,CB,2,14,Defensive Pass Interference x2,4 6
 TB,ST,Elijah Simmons,00-0040384,92,DL,2,12,Illegal Formation x1; Unnecessary Roughness x1,7 12
+TB,FRONT,Vita Vea,00-0034773,50,DL,2,10,Unnecessary Roughness x1; Defensive Holding x1,11 13
 TB,FRONT,Josiah Trotter,00-0041502,45,LB,1,15,Face Mask x1,11
 TB,ST,Miles Killebrew,00-0032399,29,S,1,10,Offensive Holding x1,3
 TB,ST,Ko Kieft,00-0037311,41,TE,1,10,Offensive Holding x1,8
 TB,WR,Payne Durham,00-0039050,87,TE,1,10,Offensive Holding x1,3
 TB,ST,Bauer Sharp,00-0041094,84,TE,1,10,Offensive Holding x1,5
 TB,WR,Bauer Sharp,00-0041094,84,TE,1,10,Offensive Holding x1,9
-TB,FRONT,Vita Vea,00-0034773,50,DL,1,5,Unnecessary Roughness x1,11
 TB,FRONT,Anthony Nelson,00-0035254,98,LB,1,5,Defensive Holding x1,1
 TB,ST,Calijah Kancey,00-0039063,94,DL,1,5,Encroachment x1,2
+TB,WR,Emeka Egbuka,00-0040129,2,WR,1,5,False Start x1,13
 TB,ST,David Walker,00-0040158,51,LB,1,5,False Start x1,11
 TB,FRONT,Elijah Roberts,00-0040183,95,DL,1,5,Neutral Zone Infraction x1,1
 TB,FRONT,Elijah Simmons,00-0040384,92,DL,1,5,Encroachment x1,12
@@ -1089,11 +1123,12 @@ TB,ST,Josiah Trotter,00-0041502,45,LB,1,5,Illegal Formation x1,12
 TB,DB,Tykee Smith,00-0039846,23,S,1,4,Unnecessary Roughness x1,1
 TB,FRONT,David Walker,00-0040158,51,LB,1,4,Defensive Offside x1,5
 TB,DB,Zyon McCollum,00-0037268,27,CB,1,3,Defensive Pass Interference x1,5
-TEN,OL,JC Latham,00-0039731,55,OL,7,50,Offensive Holding x3; False Start x3; Illegal Formation x1,1 2 5 8 10
+TEN,OL,JC Latham,00-0039731,55,OL,9,60,False Start x5; Offensive Holding x3; Illegal Formation x1,1 2 5 8 10 13
 TEN,OL,Austin Schlottmann,00-0034112,51,OL,5,40,Offensive Holding x3; False Start x2,2 5 7 8
 TEN,FRONT,Jacob Martin,00-0034163,57,DL,4,20,Defensive Offside x4,2 3 6 10
 TEN,ST,Joey Slye,00-0035192,6,K/P/LS,4,0,Kickoff Short of Landing Zone x3; Kickoff Out of Bounds x1,1 2 6 10
 TEN,ST,James Williams,00-0039430,52,LB,3,35,Offensive Holding x2; Face Mask x1,3 5 8
+TEN,ST,Erick Hallett,00-0038620,41,CB,3,26,Offensive Holding x3,3 4 13
 TEN,OL,Dan Moore Jr.,00-0036869,75,OL,3,25,Offensive Holding x2; False Start x1,5
 TEN,ST,Micah Robinson,00-0040020,21,CB,3,24,Offensive Holding x2; Illegal Formation x1,3 4 11
 TEN,OL,Chandler Zavala,00-0038536,76,OL,3,20,False Start x2; Offensive Holding x1,10 11 12
@@ -1101,12 +1136,12 @@ TEN,FRONT,Jeffery Simmons,00-0035643,98,DL,3,15,Defensive Offside x3,3 7
 TEN,DB,Joshua Williams,00-0038043,25,CB,3,13,Illegal Contact x1; Defensive Pass Interference x1; Defensive Holding x1,6 8
 TEN,DB,Alontae Taylor,00-0038121,24,CB,2,38,Defensive Pass Interference x2,1 5
 TEN,OL,Atonio Mafi,00-0038586,70,OL,2,20,Offensive Holding x2,7 8
-TEN,ST,Erick Hallett,00-0038620,41,CB,2,16,Offensive Holding x2,3 4
 TEN,ST,Truman Jones,00-0038514,56,DL,2,15,Offensive Holding x1; Running Into the Kicker x1,6
 TEN,FRONT,Cedric Gray,00-0039858,33,LB,2,14,Illegal Use of Hands x1; Face Mask x1,2 11
 TEN,FRONT,John Franklin-Myers,00-0034805,91,DL,2,13,Roughing the Passer x1; Unnecessary Roughness x1,10 11
 TEN,OL,James Hudson,00-0036866,59,OL,2,10,False Start x2,8 11
 TEN,WR,Calvin Ridley,00-0034837,0,WR,1,15,Unnecessary Roughness x1,2
+TEN,ST,James Hudson,00-0036866,59,OL,1,15,Unnecessary Roughness x1,13
 TEN,FRONT,Jonah Laulu,00-0039423,99,DL,1,15,Roughing the Passer x1,11
 TEN,ST,Isaiah Oliver,00-0034357,28,S,1,10,Offensive Holding x1,6
 TEN,ST,Terrell Burgess,00-0036421,38,S,1,10,Offensive Holding x1,8
@@ -1120,25 +1155,26 @@ TEN,FRONT,Oluwafemi Oladejo,00-0040752,7,LB,1,5,Defensive Offside x1,4
 TEN,FRONT,Keldric Faulk,00-0041508,15,LB,1,5,Defensive Offside x1,11
 WAS,OL,Josh Conerly Jr.,00-0040686,72,OL,9,60,False Start x5; Offensive Holding x3; Ineligible Downfield Pass x1,1 2 3 6 8 11
 WAS,OL,Brandon Coleman,00-0039913,74,OL,8,45,False Start x6; Ineligible Downfield Pass x1; Offensive Holding x1,1 2 5 6 8 9 10
+WAS,WR,John Bates,00-0036628,87,TE,5,30,False Start x4; Offensive Holding x1,3 5 10 11 13
 WAS,ST,Tyler Owens,00-0039681,18,S,4,35,Block in the back x3; Player Out of Bounds on Kick x1,4 6 8 9
 WAS,OL,Chris Paul,00-0037092,75,OL,4,30,False Start x3; Face Mask x1,4 6 8 11
-WAS,WR,John Bates,00-0036628,87,TE,4,25,False Start x3; Offensive Holding x1,3 5 10 11
 WAS,FRONT,K'Lavon Chaisson,00-0036286,45,LB,3,45,Unnecessary Roughness x2; Roughing the Passer x1,3 8
+WAS,ST,Kain Medrano,00-0040216,56,LB,3,30,Offensive Holding x3,4 13
 WAS,DB,Amik Robertson,00-0036375,2,CB,3,26,Unnecessary Roughness x1; Defensive Pass Interference x1; Defensive Holding x1,4 5
 WAS,WR,Stefon Diggs,00-0031588,3,WR,2,24,Unsportsmanlike Conduct x1; Offensive Pass Interference x1,1 4
-WAS,ST,Kain Medrano,00-0040216,56,LB,2,20,Offensive Holding x2,4
 WAS,QB,Jayden Daniels,00-0039910,5,QB,2,17,Intentional Grounding x1; False Start x1,6 8
 WAS,OL,Sam Cosmi,00-0036618,76,OL,2,15,False Start x1; Offensive Holding x1,8 9
 WAS,DB,Jeremy Reaves,00-0034465,39,S,2,13,Unnecessary Roughness x1; Defensive Pass Interference x1,2 10
+WAS,FRONT,Charles Omenihu,00-0035279,90,DL,2,10,Defensive Offside x2,2 13
 WAS,FRONT,Dorance Armstrong,00-0034373,92,LB,1,15,Face Mask x1,5
 WAS,FRONT,Odafe Oweh,00-0036940,98,LB,1,15,Face Mask x1,5
+WAS,FRONT,Deatrich Wise,00-0033947,91,DL,1,14,Tripping x1,13
 WAS,ST,Percy Butler,00-0038100,35,S,1,13,Illegal Blindside Block x1,4
 WAS,RB,Jacory Croskey-Merritt,00-0040242,22,RB,1,10,Offensive Holding x1,1
 WAS,DB,Trey Amos,00-0040731,23,CB,1,10,Defensive Pass Interference x1,11
 WAS,OL,Lucas Patrick,00-0033082,63,OL,1,9,Offensive Holding x1,6
 WAS,WR,Terry McLaurin,00-0035659,17,WR,1,9,Offensive Pass Interference x1,2
 WAS,DB,Rasul Douglas,00-0033551,29,CB,1,5,Defensive Holding x1,5
-WAS,FRONT,Charles Omenihu,00-0035279,90,DL,1,5,Defensive Offside x1,2
 WAS,RB,Rachaad White,00-0037256,1,RB,1,5,False Start x1,5
 WAS,WR,Treylon Burks,00-0037742,13,WR,1,5,False Start x1,4
 WAS,DB,Mike Sainristil,00-0039898,0,CB,1,5,Defensive Holding x1,3

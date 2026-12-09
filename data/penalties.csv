@@ -1077,7 +1077,7 @@ game_id,week,team,side,type,yds,first_down,jersey,gsis_id,pos,name,grp
 2026_05_HOU_TEN,5,HOU,st,Delay of Game,5,False,,,,,ST
 2026_05_HOU_TEN,5,TEN,off,False Start,5,False,75,00-0036869,OL,Dan Moore Jr.,OL
 2026_05_IND_PIT,5,PIT,off,Offensive Holding,10,False,67,00-0037336,OL,Brock Hoffman,OL
-2026_05_IND_PIT,5,PIT,st,Illegal Formation,5,False,37,00-0041398,TE,Riley Nowakowski,ST
+2026_05_IND_PIT,5,PIT,st,Illegal Formation,5,False,37,00-0041398,RB,Riley Nowakowski,ST
 2026_05_IND_PIT,5,PIT,off,Offensive Holding,10,False,80,00-0038558,TE,Darnell Washington,WR
 2026_05_IND_PIT,5,IND,def,Defensive Offside,5,False,97,00-0039340,DL,Laiatu Latu,FRONT
 2026_05_IND_PIT,5,IND,def,Defensive Pass Interference,17,True,7,00-0034573,CB,Charvarius Ward,DB
@@ -2521,3 +2521,164 @@ game_id,week,team,side,type,yds,first_down,jersey,gsis_id,pos,name,grp
 2026_12_TEN_JAX,12,JAX,off,Block in the back,10,False,75,00-0041050,OL,Emmanuel Pregnon,OL
 2026_12_WAS_ARI,12,ARI,off,Offensive Holding,10,False,72,00-0035258,OL,Hjalte Froholdt,OL
 2026_12_WAS_ARI,12,ARI,off,False Start,5,False,74,00-0039808,OL,Isaiah Adams,OL
+2026_13_BUF_NE,13,BUF,off,False Start,5,False,86,00-0038933,TE,Dalton Kincaid,WR
+2026_13_BUF_NE,13,BUF,def,Neutral Zone Infraction,5,False,91,00-0035230,DL,Ed Oliver,FRONT
+2026_13_BUF_NE,13,NE,st,Block in the back,10,False,29,00-0041316,CB,Channing Canada,ST
+2026_13_BUF_NE,13,NE,off,Chop Block,15,False,9,00-0040556,RB,Corey Kiner,RB
+2026_13_BUF_NE,13,BUF,def,Roughing the Passer,15,True,91,00-0035230,DL,Ed Oliver,FRONT
+2026_13_BUF_NE,13,BUF,def,Defensive Pass Interference,7,True,47,00-0037288,CB,Christian Benford,DB
+2026_13_BUF_NE,13,BUF,off,Offensive Holding,10,False,70,00-0037428,OL,Alec Anderson,OL
+2026_13_BUF_NE,13,NE,def,Neutral Zone Infraction,5,True,97,00-0036916,DL,Milton Williams,FRONT
+2026_13_BUF_NE,13,NE,def,Roughing the Passer,15,True,94,00-0038653,DL,Cory Durden,FRONT
+2026_13_BUF_NE,13,BUF,def,Illegal Contact,5,True,21,00-0041391,CB,Davison Igbinosun,DB
+2026_13_BUF_NE,13,NE,def,Face Mask,15,True,25,00-0037253,CB,Marcus Jones,DB
+2026_13_BUF_NE,13,BUF,st,Illegal Formation,5,False,99,00-0041036,LB,TJ Parker,ST
+2026_13_BUF_NE,13,NE,def,Defensive Too Many Men on Field,3,False,,,,,TEAM
+2026_13_BUF_NE,13,NE,def,Defensive Too Many Men on Field,2,False,,,,,TEAM
+2026_13_BUF_NE,13,NE,off,False Start,0,False,55,00-0040147,OL,Jared Wilson,OL
+2026_13_CAR_MIN,13,MIN,st,Offensive Holding,10,False,41,00-0041495,LB,Jake Golday,ST
+2026_13_CAR_MIN,13,CAR,off,Illegal Motion,5,False,13,00-0037614,WR,John Metchie III,WR
+2026_13_CAR_MIN,13,CAR,st,Illegal Shift,5,False,87,00-0038840,WR,Brycen Tremayne,ST
+2026_13_CAR_MIN,13,CAR,def,Defensive Holding,5,True,92,00-0041478,DL,Lee Hunter,FRONT
+2026_13_CAR_MIN,13,CAR,off,Illegal Formation,5,False,57,00-0041034,OL,Monroe Freeling,OL
+2026_13_CAR_MIN,13,MIN,off,Delay of Game,5,False,,,,,TEAM
+2026_13_CAR_MIN,13,CAR,st,Unnecessary Roughness,15,False,48,00-0038791,LB,Thomas Incoom,ST
+2026_13_CAR_MIN,13,CAR,st,Offensive Holding,10,False,54,00-0040289,LB,Bam Martin-Scott,ST
+2026_13_CAR_MIN,13,CAR,off,False Start,5,False,57,00-0041034,OL,Monroe Freeling,OL
+2026_13_CIN_CLE,13,CLE,off,Offensive Holding,10,False,86,00-0038710,TE,Blake Whiteheart,WR
+2026_13_CIN_CLE,13,CIN,off,Intentional Grounding,10,False,9,00-0036442,QB,Joe Burrow,QB
+2026_13_CIN_CLE,13,CLE,off,False Start,1,False,0,00-0040782,WR,Isaiah Bond,WR
+2026_13_CIN_CLE,13,CIN,st,Offensive Holding,10,False,43,00-0035363,LB,Joe Giles-Harris,ST
+2026_13_CIN_CLE,13,CIN,off,Offensive Holding,10,False,64,00-0032445,OL,Ted Karras,OL
+2026_13_CIN_CLE,13,CIN,off,Offensive Pass Interference,8,False,88,00-0034829,TE,Mike Gesicki,WR
+2026_13_CIN_CLE,13,CIN,def,Defensive Offside,5,True,90,00-0039908,DL,Kris Jenkins,FRONT
+2026_13_CIN_CLE,13,CIN,off,Offensive Holding,10,False,75,00-0034752,OL,Orlando Brown,OL
+2026_13_CIN_CLE,13,CLE,def,Defensive Pass Interference,3,True,26,00-0039417,CB,Myles Harden,DB
+2026_13_CIN_CLE,13,CIN,st,Delay of Game,5,False,,,,,ST
+2026_13_CIN_CLE,13,CLE,off,Chop Block,15,False,10,00-0040784,RB,Quinshon Judkins,RB
+2026_13_CIN_CLE,13,CLE,off,False Start,1,False,44,00-0040663,TE,Harold Fannin Jr.,WR
+2026_13_CIN_CLE,13,CIN,off,Offensive Holding,10,False,64,00-0032445,OL,Ted Karras,OL
+2026_13_CIN_CLE,13,CLE,def,Illegal Contact,5,True,21,00-0034856,CB,Denzel Ward,DB
+2026_13_CIN_CLE,13,CIN,off,Unnecessary Roughness,15,False,71,00-0039925,OL,Amarius Mims,OL
+2026_13_DAL_SEA,13,DAL,def,Defensive Offside,5,True,91,00-0037270,DL,Otito Ogbonnia,FRONT
+2026_13_DAL_SEA,13,DAL,def,Defensive Offside,2,False,92,00-0035718,DL,Quinnen Williams,FRONT
+2026_13_DAL_SEA,13,DAL,st,Running Into the Kicker,5,False,28,00-0040008,CB,Shavon Revel Jr.,ST
+2026_13_DAL_SEA,13,DAL,def,Defensive Holding,5,True,13,00-0040865,S,Caleb Downs,DB
+2026_13_DAL_SEA,13,DAL,def,Defensive Offside,5,False,7,00-0034967,LB,Rashan Gary,FRONT
+2026_13_DAL_SEA,13,DAL,def,Defensive Offside,0,False,90,00-0033093,DL,Jonathan Bullard,FRONT
+2026_13_DAL_SEA,13,DAL,def,Defensive Offside,5,False,97,00-0033120,DL,Kenny Clark,FRONT
+2026_13_DAL_SEA,13,SEA,off,False Start,5,False,67,00-0037821,OL,Charles Cross,OL
+2026_13_DAL_SEA,13,DAL,def,Defensive Holding,3,True,25,00-0039167,CB,Joey Porter Jr.,DB
+2026_13_DAL_SEA,13,SEA,off,False Start,5,False,53,00-0034342,OL,Quenton Nelson,OL
+2026_13_DAL_SEA,13,SEA,def,Neutral Zone Infraction,4,False,0,00-0031411,LB,DeMarcus Lawrence,FRONT
+2026_13_DET_ATL,13,DET,st,Block in the back,10,False,4,00-0034384,CB,D.J. Reed,ST
+2026_13_DET_ATL,13,DET,off,False Start,5,False,79,00-0036905,OL,Larry Borom,OL
+2026_13_DET_ATL,13,ATL,def,Encroachment,4,False,92,00-0039889,DL,Maason Smith,FRONT
+2026_13_DET_ATL,13,ATL,off,False Start,5,False,71,00-0035237,OL,Jawaan Taylor,OL
+2026_13_DET_ATL,13,DET,off,False Start,4,False,73,00-0039408,OL,Christian Mahogany,OL
+2026_13_DET_ATL,13,DET,off,Delay of Game,5,False,,,,,TEAM
+2026_13_DET_ATL,13,ATL,off,Offensive Holding,10,False,63,00-0035630,OL,Chris Lindstrom,OL
+2026_13_DET_ATL,13,ATL,st,Offensive Holding,10,False,29,00-0039002,S,Sydney Brown,ST
+2026_13_DET_ATL,13,DET,def,Defensive Pass Interference,9,True,28,00-0036941,S,Andre Cisco,DB
+2026_13_DET_ATL,13,DET,def,Defensive Holding,5,True,32,00-0039141,S,Brian Branch,DB
+2026_13_GB_NO,13,NO,off,False Start,5,False,71,00-0040125,OL,Kelvin Banks Jr.,OL
+2026_13_GB_NO,13,GB,off,False Start,5,False,77,00-0039904,OL,Jordan Morgan,OL
+2026_13_GB_NO,13,NO,off,Offensive Holding,10,False,71,00-0040125,OL,Kelvin Banks Jr.,OL
+2026_13_GB_NO,13,NO,st,Illegal Use of Hands,5,False,98,00-0038541,LB,Tyree Wilson,ST
+2026_13_GB_NO,13,NO,off,Offensive Too Many Men on Field,5,False,,,,,TEAM
+2026_13_GB_NO,13,NO,st,Face Mask,15,False,58,00-0036867,LB,Chris Rumph II,ST
+2026_13_GB_NO,13,NO,def,Roughing the Passer,15,True,33,00-0036193,LB,Anfernee Jennings,FRONT
+2026_13_GB_NO,13,GB,st,Ineligible Downfield Kick,5,False,27,00-0039818,S,Kitan Oladapo,ST
+2026_13_GB_NO,13,GB,st,Illegal Formation,5,False,59,00-0039812,LB,Ty'Ron Hopper,ST
+2026_13_GB_NO,13,GB,st,Player Out of Bounds on Kick,5,False,36,00-0039831,CB,Kamal Hadden,ST
+2026_13_GB_NO,13,GB,def,Defensive Holding,5,True,63,00-0038545,DL,Mazi Smith,FRONT
+2026_13_GB_NO,13,GB,def,Defensive Pass Interference,21,True,29,00-0036388,S,Xavier McKinney,DB
+2026_13_HOU_PIT,13,PIT,off,False Start,5,False,76,00-0039871,OL,Troy Fautanu,OL
+2026_13_HOU_PIT,13,PIT,st,Offensive Holding,5,False,57,00-0038581,DL,KJ Henry,ST
+2026_13_HOU_PIT,13,PIT,off,Offensive Holding,8,False,67,00-0037336,OL,Brock Hoffman,OL
+2026_13_HOU_PIT,13,HOU,off,False Start,5,False,79,00-0040745,OL,Aireontae Ersery,OL
+2026_13_HOU_PIT,13,HOU,off,False Start,5,False,77,00-0032071,OL,Trent Brown,OL
+2026_13_HOU_PIT,13,PIT,def,Defensive Offside,5,True,92,00-0041261,DL,Kevin Jobity Jr.,FRONT
+2026_13_HOU_PIT,13,PIT,def,Defensive Offside,5,True,90,00-0033886,LB,T.J. Watt,FRONT
+2026_13_HOU_PIT,13,PIT,def,Roughing the Passer,15,True,56,00-0036333,LB,Alex Highsmith,FRONT
+2026_13_HOU_PIT,13,HOU,off,False Start,5,False,87,00-0034981,TE,Foster Moreau,WR
+2026_13_HOU_PIT,13,PIT,off,Illegal Shift,5,False,85,00-0033757,TE,Robert Tonyan,WR
+2026_13_HOU_PIT,13,PIT,st,Kickoff Short of Landing Zone,0,False,9,00-0031136,K/P/LS,Chris Boswell,ST
+2026_13_HOU_PIT,13,HOU,off,Offensive Holding,10,False,66,00-0041532,OL,Keylan Rutledge,OL
+2026_13_HOU_PIT,13,PIT,off,Offensive Holding,10,False,74,00-0038645,OL,Spencer Anderson,OL
+2026_13_HOU_PIT,13,PIT,off,Offensive Pass Interference,10,False,11,00-0036252,WR,Michael Pittman,WR
+2026_13_JAX_CHI,13,JAX,off,False Start,5,False,70,00-0036655,OL,Cole Van Lanen,OL
+2026_13_JAX_CHI,13,JAX,off,Ineligible Downfield Pass,4,False,75,00-0041050,OL,Emmanuel Pregnon,OL
+2026_13_JAX_CHI,13,JAX,st,Unnecessary Roughness,15,False,76,00-0036327,OL,Ezra Cleveland,ST
+2026_13_JAX_CHI,13,JAX,def,Defensive Offside,5,True,94,00-0033860,DL,Davon Godchaux,FRONT
+2026_13_JAX_CHI,13,CHI,st,Unnecessary Roughness,15,False,48,00-0037271,LB,D'Marco Jackson,ST
+2026_13_JAX_CHI,13,CHI,st,Illegal Blindside Block,14,False,21,00-0035357,S,Cam Lewis,ST
+2026_13_JAX_CHI,13,CHI,off,False Start,5,False,79,00-0039459,OL,Theo Benedet,OL
+2026_13_JAX_CHI,13,CHI,off,Offensive Holding,10,False,79,00-0039459,OL,Theo Benedet,OL
+2026_13_JAX_CHI,13,CHI,def,Horse Collar Tackle,15,True,94,00-0039840,DL,Austin Booker,FRONT
+2026_13_JAX_CHI,13,CHI,off,Delay of Game,5,False,,,,,TEAM
+2026_13_JAX_CHI,13,CHI,off,False Start,5,False,62,00-0032391,OL,Joe Thuney,OL
+2026_13_JAX_CHI,13,CHI,off,Delay of Game,5,False,,,,,TEAM
+2026_13_JAX_CHI,13,JAX,off,False Start,5,False,68,00-0038118,OL,Daniel Faalele,OL
+2026_13_JAX_CHI,13,CHI,st,Kickoff Short of Landing Zone,0,False,8,00-0031203,K/P/LS,Cairo Santos,ST
+2026_13_KC_LA,13,KC,off,Offensive Holding,10,False,70,00-0041019,OL,Kahlil Benson,OL
+2026_13_KC_LA,13,KC,off,False Start,5,False,87,00-0030506,TE,Travis Kelce,WR
+2026_13_KC_LA,13,LA,def,Defensive Offside,5,False,95,00-0033868,LB,Myles Garrett,FRONT
+2026_13_KC_LA,13,KC,def,Defensive Pass Interference,33,True,20,00-0040670,CB,Nohl Williams,DB
+2026_13_KC_LA,13,KC,off,Offensive Holding,10,False,70,00-0041019,OL,Kahlil Benson,OL
+2026_13_KC_LA,13,KC,st,Offensive Holding,10,False,21,00-0039825,S,Jaden Hicks,ST
+2026_13_KC_LA,13,KC,off,Offensive Holding,10,False,74,00-0034951,OL,Fred Johnson,OL
+2026_13_KC_LA,13,KC,off,False Start,5,False,74,00-0034951,OL,Fred Johnson,OL
+2026_13_KC_LA,13,LA,def,Defensive Pass Interference,10,True,1,00-0039151,CB,Emmanuel Forbes,DB
+2026_13_KC_LA,13,LA,def,Defensive Offside,5,False,95,00-0033868,LB,Myles Garrett,FRONT
+2026_13_KC_LA,13,LA,st,Offensive Holding,10,False,86,00-0041510,TE,Max Klare,ST
+2026_13_KC_LA,13,LA,st,False Start,5,False,48,00-0039774,LB,Omar Speights,ST
+2026_13_LAC_TB,13,TB,off,False Start,5,False,2,00-0040129,WR,Emeka Egbuka,WR
+2026_13_LAC_TB,13,TB,def,Defensive Holding,5,True,50,00-0034773,DL,Vita Vea,FRONT
+2026_13_LAC_TB,13,LAC,def,Illegal Use of Hands,5,True,46,00-0041382,CB,Avery Smith,DB
+2026_13_LAC_TB,13,TB,off,Offensive Holding,10,False,68,00-0036132,OL,Ben Bredeson,OL
+2026_13_LAC_TB,13,TB,st,Illegal Formation,5,False,38,00-0040089,CB,Kevin Knowles,ST
+2026_13_LAC_TB,13,TB,def,Defensive Holding,5,True,91,00-0032889,DL,A'Shawn Robinson,FRONT
+2026_13_MIA_DEN,13,DEN,off,False Start,5,False,72,00-0033538,OL,Garett Bolles,OL
+2026_13_MIA_DEN,13,MIA,off,False Start,5,False,34,00-0041436,RB,DJ Herman,RB
+2026_13_MIA_DEN,13,MIA,off,Delay of Game,5,False,,,,,TEAM
+2026_13_MIA_DEN,13,MIA,def,Defensive Too Many Men on Field,5,True,,,,,TEAM
+2026_13_MIA_DEN,13,DEN,def,Defensive Pass Interference,16,True,21,00-0038552,CB,Riley Moss,DB
+2026_13_MIA_DEN,13,MIA,st,Offensive Holding,10,False,19,00-0041527,LB,Kyle Louis,ST
+2026_13_MIA_DEN,13,MIA,def,Defensive Pass Interference,2,True,19,00-0041527,LB,Kyle Louis,FRONT
+2026_13_MIA_DEN,13,MIA,def,Defensive Pass Interference,43,True,3,00-0041533,CB,Chris Johnson,DB
+2026_13_MIA_DEN,13,DEN,def,Illegal Use of Hands,5,True,98,00-0041552,DL,Tyler Onyedim,FRONT
+2026_13_MIA_DEN,13,DEN,off,Illegal Motion,5,False,45,00-0038783,TE,Nate Adkins,WR
+2026_13_MIA_DEN,13,MIA,off,Face Mask,15,False,55,00-0036171,OL,Aaron Brewer,OL
+2026_13_MIA_DEN,13,DEN,off,Illegal Formation,5,False,,,,,TEAM
+2026_13_MIA_DEN,13,DEN,def,Defensive Offside,5,False,51,00-0040168,LB,Que Robinson,FRONT
+2026_13_PHI_ARI,13,PHI,st,Kickoff Short of Landing Zone,0,False,4,00-0033787,K/P/LS,Jake Elliott,ST
+2026_13_PHI_ARI,13,PHI,def,Illegal Contact,5,True,54,00-0039826,LB,Jeremiah Trotter Jr.,FRONT
+2026_13_PHI_ARI,13,ARI,off,Offensive Holding,10,False,84,00-0039041,TE,Elijah Higgins,WR
+2026_13_PHI_ARI,13,ARI,off,False Start,5,False,78,00-0040382,OL,Josh Fryar,OL
+2026_13_PHI_ARI,13,ARI,def,Neutral Zone Infraction,5,False,56,00-0039854,DL,Darius Robinson,FRONT
+2026_13_PHI_ARI,13,PHI,def,Unnecessary Roughness,15,False,24,00-0040749,S,Andrew Mukuba,DB
+2026_13_PHI_ARI,13,ARI,st,Offensive Holding,9,False,36,00-0040230,S,Kitan Crawford,ST
+2026_13_SF_NYG,13,NYG,off,False Start,5,False,72,00-0033290,OL,Jermaine Eluemunor,OL
+2026_13_SF_NYG,13,NYG,def,Defensive Pass Interference,33,True,21,00-0036937,CB,Paulson Adebo,DB
+2026_13_SF_NYG,13,SF,def,Defensive Pass Interference,12,True,57,00-0034982,LB,Dre Greenlaw,FRONT
+2026_13_SF_NYG,13,SF,def,Defensive Too Many Men on Field,0,False,,,,,TEAM
+2026_13_SF_NYG,13,NYG,off,Illegal Shift,5,False,9,00-0037838,TE,Isaiah Likely,WR
+2026_13_SF_NYG,13,SF,def,Defensive Holding,5,True,36,00-0040185,S,Marques Sigle,DB
+2026_13_SF_NYG,13,SF,def,Defensive Too Many Men on Field,5,False,,,,,TEAM
+2026_13_SF_NYG,13,SF,off,Offensive Pass Interference,10,False,5,00-0031408,WR,Mike Evans,WR
+2026_13_SF_NYG,13,NYG,def,Defensive Pass Interference,15,True,2,00-0039000,CB,Deonte Banks,DB
+2026_13_SF_NYG,13,SF,off,False Start,5,False,71,00-0027857,OL,Trent Williams,OL
+2026_13_SF_NYG,13,NYG,def,Defensive Holding,5,True,22,00-0039821,CB,Andru Phillips,DB
+2026_13_SF_NYG,13,NYG,off,Offensive Pass Interference,10,False,17,00-0036309,WR,Darnell Mooney,WR
+2026_13_SF_NYG,13,NYG,st,False Start,5,False,46,00-0038399,LB,Zaire Barnes,ST
+2026_13_SF_NYG,13,SF,off,Delay of Game,5,False,,,,,TEAM
+2026_13_SF_NYG,13,SF,def,Defensive Holding,5,True,57,00-0034982,LB,Dre Greenlaw,FRONT
+2026_13_WAS_TEN,13,TEN,st,Offensive Holding,10,False,41,00-0038620,CB,Erick Hallett,ST
+2026_13_WAS_TEN,13,WAS,off,False Start,5,False,87,00-0036628,TE,John Bates,WR
+2026_13_WAS_TEN,13,TEN,off,False Start,5,False,55,00-0039731,OL,JC Latham,OL
+2026_13_WAS_TEN,13,WAS,def,Tripping,14,True,91,00-0033947,DL,Deatrich Wise,FRONT
+2026_13_WAS_TEN,13,TEN,off,False Start,5,False,55,00-0039731,OL,JC Latham,OL
+2026_13_WAS_TEN,13,WAS,def,Defensive Offside,5,False,90,00-0035279,DL,Charles Omenihu,FRONT
+2026_13_WAS_TEN,13,TEN,st,Unnecessary Roughness,15,False,59,00-0036866,OL,James Hudson,ST
+2026_13_WAS_TEN,13,WAS,st,Offensive Holding,10,False,56,00-0040216,LB,Kain Medrano,ST
