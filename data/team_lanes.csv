@@ -1,253 +1,254 @@
 team,lane,n,epa,ypc,sr
 ARI,? ?,2,-3.974,0.0,0.0
-ARI,left end,49,0.19,6.286,0.449
-ARI,left guard,18,0.034,3.5,0.5
-ARI,left tackle,51,-0.002,4.765,0.471
-ARI,middle,133,-0.117,3.278,0.383
-ARI,right end,33,-0.06,3.879,0.424
-ARI,right guard,19,-0.141,2.895,0.421
-ARI,right tackle,31,0.047,3.839,0.516
+ARI,left end,51,0.192,6.275,0.451
+ARI,left guard,21,0.027,3.714,0.524
+ARI,left tackle,52,0.044,4.981,0.481
+ARI,middle,140,-0.102,3.357,0.393
+ARI,right end,37,-0.047,4.135,0.432
+ARI,right guard,22,-0.135,2.955,0.409
+ARI,right tackle,35,-0.025,4.343,0.486
 ATL,? ?,4,-0.745,0.0,0.0
-ATL,left end,59,-0.003,6.339,0.407
-ATL,left guard,64,0.007,4.359,0.438
+ATL,left end,60,-0.016,6.183,0.4
+ATL,left guard,67,-0.008,4.224,0.418
 ATL,left tackle,61,-0.014,4.049,0.344
-ATL,middle,78,-0.059,3.244,0.436
+ATL,middle,81,-0.079,3.296,0.432
 ATL,right end,30,0.154,5.933,0.6
-ATL,right guard,30,0.107,4.233,0.433
+ATL,right guard,33,0.108,4.394,0.455
 ATL,right tackle,29,0.027,3.69,0.517
 BAL,? ?,5,-1.668,0.0,0.0
-BAL,left end,57,0.084,4.719,0.421
-BAL,left guard,43,-0.2,2.907,0.419
-BAL,left tackle,47,-0.143,4.532,0.362
-BAL,middle,48,-0.154,4.583,0.354
-BAL,right end,60,0.067,4.067,0.533
-BAL,right guard,42,0.073,5.167,0.476
-BAL,right tackle,46,0.164,5.848,0.413
+BAL,left end,66,0.134,4.924,0.455
+BAL,left guard,50,-0.203,2.84,0.42
+BAL,left tackle,48,-0.154,4.417,0.354
+BAL,middle,49,-0.311,4.49,0.347
+BAL,right end,64,0.061,4.094,0.531
+BAL,right guard,49,0.058,5.122,0.449
+BAL,right tackle,50,0.123,5.42,0.4
 BUF,? ?,3,-0.896,0.0,0.0
-BUF,left end,28,-0.35,4.536,0.5
-BUF,left guard,69,0.279,4.768,0.623
+BUF,left end,29,-0.314,4.448,0.517
+BUF,left guard,72,0.258,4.667,0.597
 BUF,left tackle,37,-0.113,3.541,0.27
-BUF,middle,118,0.017,4.28,0.5
-BUF,right end,19,0.186,4.316,0.421
-BUF,right guard,62,-0.012,4.145,0.403
-BUF,right tackle,54,0.146,5.167,0.444
-CAR,left end,42,0.17,4.619,0.524
-CAR,left guard,46,-0.005,3.957,0.391
-CAR,left tackle,54,0.109,5.241,0.426
-CAR,middle,87,-0.082,3.644,0.437
-CAR,right end,36,0.011,4.528,0.389
-CAR,right guard,48,0.194,5.5,0.417
-CAR,right tackle,35,0.253,5.0,0.4
+BUF,middle,120,0.024,4.358,0.5
+BUF,right end,22,0.102,4.227,0.409
+BUF,right guard,66,0.007,4.076,0.409
+BUF,right tackle,59,0.106,4.847,0.407
+CAR,left end,46,0.106,4.261,0.5
+CAR,left guard,48,0.004,4.0,0.396
+CAR,left tackle,56,0.071,5.071,0.411
+CAR,middle,98,-0.087,3.612,0.439
+CAR,right end,40,-0.007,4.35,0.375
+CAR,right guard,52,0.143,6.481,0.404
+CAR,right tackle,42,0.142,4.5,0.357
 CHI,? ?,2,-0.227,8.5,0.5
-CHI,left end,37,-0.052,4.622,0.459
-CHI,left guard,55,-0.158,3.036,0.382
-CHI,left tackle,32,0.141,5.281,0.438
-CHI,middle,52,-0.097,3.923,0.365
-CHI,right end,55,0.086,5.327,0.527
-CHI,right guard,90,0.128,3.967,0.411
-CHI,right tackle,69,-0.07,4.174,0.348
+CHI,left end,39,-0.044,4.231,0.462
+CHI,left guard,61,-0.118,3.131,0.393
+CHI,left tackle,37,0.15,4.838,0.459
+CHI,middle,54,-0.1,3.907,0.352
+CHI,right end,60,0.122,5.55,0.533
+CHI,right guard,99,0.104,3.879,0.404
+CHI,right tackle,74,-0.075,4.135,0.351
 CIN,? ?,1,-0.638,0.0,0.0
 CIN,left end,19,-0.359,3.842,0.368
-CIN,left guard,51,0.0,4.0,0.431
-CIN,left tackle,38,-0.037,4.368,0.395
-CIN,middle,85,-0.087,3.718,0.412
-CIN,right end,15,-0.004,4.2,0.467
-CIN,right guard,45,0.032,3.6,0.422
-CIN,right tackle,31,-0.048,3.839,0.387
+CIN,left guard,55,-0.017,3.873,0.436
+CIN,left tackle,45,0.099,5.822,0.467
+CIN,middle,93,-0.08,3.785,0.419
+CIN,right end,16,-0.003,4.125,0.5
+CIN,right guard,51,0.03,3.725,0.431
+CIN,right tackle,35,-0.086,3.543,0.343
 CLE,? ?,4,-2.371,1.0,0.0
-CLE,left end,40,-0.056,3.975,0.4
-CLE,left guard,50,-0.082,3.36,0.44
-CLE,left tackle,35,-0.203,3.171,0.286
-CLE,middle,78,-0.107,3.218,0.462
-CLE,right end,30,0.073,4.667,0.433
-CLE,right guard,50,-0.044,4.14,0.4
-CLE,right tackle,28,-0.011,3.893,0.357
+CLE,left end,41,-0.062,3.902,0.39
+CLE,left guard,54,-0.067,3.611,0.481
+CLE,left tackle,37,-0.173,3.405,0.324
+CLE,middle,79,-0.095,3.19,0.468
+CLE,right end,34,0.046,4.441,0.412
+CLE,right guard,52,-0.056,4.058,0.385
+CLE,right tackle,33,-0.042,3.576,0.333
 DAL,? ?,1,-0.677,0.0,0.0
-DAL,left end,22,0.173,5.091,0.591
-DAL,left guard,39,-0.018,3.615,0.333
-DAL,left tackle,63,0.148,5.683,0.571
-DAL,middle,136,0.025,3.5,0.5
-DAL,right end,17,-0.146,3.706,0.353
+DAL,left end,23,0.148,4.87,0.565
+DAL,left guard,40,-0.008,3.75,0.35
+DAL,left tackle,67,0.129,5.463,0.567
+DAL,middle,143,0.037,3.657,0.51
+DAL,right end,22,-0.201,3.182,0.318
 DAL,right guard,36,-0.027,3.722,0.361
-DAL,right tackle,24,-0.151,2.125,0.417
+DAL,right tackle,26,-0.167,2.077,0.385
 DEN,? ?,3,-1.224,0.0,0.0
-DEN,left end,39,-0.127,3.718,0.385
-DEN,left guard,38,-0.033,3.947,0.421
-DEN,left tackle,30,-0.167,3.0,0.233
-DEN,middle,105,0.064,3.838,0.476
-DEN,right end,43,-0.134,2.93,0.326
-DEN,right guard,41,0.065,4.024,0.512
-DEN,right tackle,37,0.004,3.378,0.432
+DEN,left end,41,-0.14,3.756,0.39
+DEN,left guard,40,-0.029,3.925,0.425
+DEN,left tackle,32,-0.147,3.062,0.25
+DEN,middle,112,0.061,3.795,0.464
+DEN,right end,45,-0.132,3.022,0.333
+DEN,right guard,42,0.099,4.0,0.524
+DEN,right tackle,41,-0.041,3.22,0.39
 DET,? ?,3,-2.124,0.0,0.0
-DET,left end,30,-0.17,2.367,0.3
-DET,left guard,29,0.144,5.138,0.379
-DET,left tackle,71,0.07,6.352,0.549
-DET,middle,123,0.074,4.244,0.569
-DET,right end,30,0.54,6.533,0.667
-DET,right guard,27,-0.213,3.0,0.296
-DET,right tackle,74,0.018,5.243,0.392
+DET,left end,34,-0.153,2.618,0.324
+DET,left guard,31,0.099,4.806,0.355
+DET,left tackle,78,0.097,6.346,0.538
+DET,middle,129,0.059,4.116,0.558
+DET,right end,32,0.487,6.312,0.625
+DET,right guard,30,-0.238,2.733,0.267
+DET,right tackle,80,-0.031,5.288,0.4
 GB,? ?,2,-2.833,0.0,0.0
-GB,left end,35,0.007,4.771,0.429
-GB,left guard,45,-0.125,3.356,0.356
-GB,left tackle,46,-0.149,3.609,0.37
-GB,middle,81,-0.153,3.074,0.432
+GB,left end,38,-0.022,4.447,0.421
+GB,left guard,49,-0.134,3.306,0.327
+GB,left tackle,48,-0.158,3.479,0.354
+GB,middle,82,-0.15,3.098,0.439
 GB,right end,28,0.026,4.571,0.321
-GB,right guard,30,-0.123,3.7,0.433
-GB,right tackle,40,-0.064,2.8,0.375
-HOU,left end,23,-0.194,2.522,0.261
-HOU,left guard,51,-0.233,2.941,0.314
-HOU,left tackle,33,0.065,4.333,0.424
-HOU,middle,70,-0.033,3.629,0.371
-HOU,right end,32,-0.189,3.219,0.375
-HOU,right guard,53,-0.173,2.887,0.321
-HOU,right tackle,47,-0.182,3.128,0.319
+GB,right guard,36,-0.136,3.444,0.417
+GB,right tackle,41,-0.07,2.756,0.366
+HOU,left end,26,-0.147,2.885,0.346
+HOU,left guard,60,-0.24,2.9,0.3
+HOU,left tackle,36,0.078,4.444,0.444
+HOU,middle,74,-0.043,3.473,0.365
+HOU,right end,33,-0.161,3.394,0.394
+HOU,right guard,60,-0.169,2.967,0.317
+HOU,right tackle,53,-0.157,3.415,0.34
 IND,? ?,6,-0.697,3.667,0.167
-IND,left end,38,0.041,3.579,0.447
-IND,left guard,47,0.048,3.936,0.532
-IND,left tackle,47,0.048,5.362,0.383
-IND,middle,92,-0.016,3.196,0.489
-IND,right end,52,0.181,6.269,0.481
-IND,right guard,33,-0.173,3.485,0.273
-IND,right tackle,61,0.052,4.492,0.459
+IND,left end,41,0.098,4.195,0.488
+IND,left guard,52,-0.005,4.288,0.558
+IND,left tackle,54,0.012,5.093,0.389
+IND,middle,95,0.0,3.158,0.495
+IND,right end,56,0.158,5.929,0.464
+IND,right guard,35,-0.141,3.829,0.314
+IND,right tackle,63,0.073,4.571,0.476
 JAX,? ?,5,-1.84,-2.6,0.0
-JAX,left end,49,0.102,5.061,0.449
+JAX,left end,52,0.101,5.019,0.462
 JAX,left guard,45,0.053,4.267,0.4
-JAX,left tackle,43,0.049,3.884,0.465
-JAX,middle,97,-0.006,3.557,0.454
-JAX,right end,43,0.058,4.628,0.465
-JAX,right guard,49,-0.108,3.0,0.347
-JAX,right tackle,52,-0.012,4.25,0.404
+JAX,left tackle,47,0.022,3.745,0.468
+JAX,middle,107,0.042,3.738,0.486
+JAX,right end,47,0.096,4.872,0.489
+JAX,right guard,50,-0.119,2.94,0.34
+JAX,right tackle,61,0.017,4.443,0.426
 KC,? ?,4,-0.454,0.25,0.0
-KC,left end,40,0.222,6.7,0.55
-KC,left guard,37,-0.132,3.838,0.459
+KC,left end,43,0.216,6.535,0.535
+KC,left guard,40,-0.121,3.725,0.45
 KC,left tackle,28,0.201,5.571,0.536
-KC,middle,131,-0.002,4.053,0.45
-KC,right end,37,0.037,4.027,0.378
-KC,right guard,36,0.183,6.639,0.556
+KC,middle,141,-0.017,3.986,0.447
+KC,right end,39,0.048,3.923,0.385
+KC,right guard,44,0.186,6.545,0.545
 KC,right tackle,30,0.052,3.933,0.467
 LA,? ?,1,-1.278,0.0,0.0
-LA,left end,38,0.178,6.289,0.5
-LA,left guard,38,0.108,4.053,0.526
-LA,left tackle,31,0.025,4.806,0.516
-LA,middle,191,0.031,5.094,0.492
+LA,left end,39,0.176,6.256,0.513
+LA,left guard,39,0.107,4.077,0.538
+LA,left tackle,33,0.032,4.848,0.545
+LA,middle,198,0.032,5.02,0.5
 LA,right end,20,0.137,6.5,0.6
-LA,right guard,42,-0.101,4.214,0.452
-LA,right tackle,35,0.237,4.743,0.6
+LA,right guard,47,-0.087,4.255,0.447
+LA,right tackle,37,0.214,4.622,0.568
 LAC,? ?,4,-1.981,0.0,0.0
-LAC,left end,58,-0.114,4.276,0.431
-LAC,left guard,25,-0.038,2.76,0.4
+LAC,left end,60,-0.105,4.317,0.433
+LAC,left guard,32,-0.058,2.75,0.438
 LAC,left tackle,34,0.006,4.088,0.382
-LAC,middle,101,-0.156,3.584,0.436
-LAC,right end,58,-0.187,3.414,0.328
-LAC,right guard,36,-0.031,4.667,0.417
-LAC,right tackle,19,0.09,5.474,0.421
+LAC,middle,106,-0.158,3.509,0.425
+LAC,right end,62,-0.2,3.226,0.306
+LAC,right guard,44,-0.033,4.409,0.409
+LAC,right tackle,21,0.116,5.667,0.429
 LV,? ?,1,-0.984,0.0,0.0
-LV,left end,26,-0.077,4.538,0.462
-LV,left guard,36,-0.16,2.917,0.361
+LV,left end,29,-0.168,4.448,0.448
+LV,left guard,41,-0.162,2.976,0.341
 LV,left tackle,30,-0.074,4.0,0.4
-LV,middle,127,-0.08,3.606,0.417
-LV,right end,33,-0.334,2.182,0.273
-LV,right guard,45,-0.166,3.444,0.267
-LV,right tackle,29,-0.086,2.828,0.241
+LV,middle,137,-0.061,3.664,0.416
+LV,right end,36,-0.315,2.25,0.278
+LV,right guard,46,-0.145,3.739,0.283
+LV,right tackle,34,-0.061,3.353,0.265
 MIA,? ?,3,-1.64,0.0,0.0
-MIA,left end,41,-0.008,4.317,0.39
-MIA,left guard,38,-0.127,3.763,0.263
-MIA,left tackle,27,-0.002,4.333,0.333
-MIA,middle,126,-0.071,3.437,0.373
-MIA,right end,20,-0.199,4.1,0.3
-MIA,right guard,37,-0.089,3.486,0.405
-MIA,right tackle,23,-0.28,2.826,0.13
+MIA,left end,44,0.033,4.545,0.386
+MIA,left guard,45,-0.128,3.756,0.267
+MIA,left tackle,30,-0.02,4.4,0.333
+MIA,middle,127,-0.059,3.472,0.378
+MIA,right end,25,-0.088,5.44,0.36
+MIA,right guard,43,-0.149,3.349,0.372
+MIA,right tackle,24,-0.385,2.708,0.125
 MIN,? ?,4,-1.908,-2.75,0.0
-MIN,left end,44,0.045,4.568,0.523
-MIN,left guard,29,-0.145,2.966,0.345
-MIN,left tackle,41,-0.095,4.659,0.415
-MIN,middle,81,-0.063,3.444,0.42
+MIN,left end,48,0.023,4.604,0.542
+MIN,left guard,30,-0.134,3.067,0.367
+MIN,left tackle,43,-0.092,4.674,0.419
+MIN,middle,89,-0.04,3.551,0.438
 MIN,right ?,1,-4.505,0.0,0.0
-MIN,right end,37,0.129,5.541,0.459
-MIN,right guard,50,-0.179,2.9,0.34
-MIN,right tackle,36,-0.026,5.167,0.389
+MIN,right end,40,0.139,5.675,0.475
+MIN,right guard,55,-0.176,2.891,0.327
+MIN,right tackle,39,-0.029,5.154,0.385
 NE,? ?,4,-1.846,0.25,0.0
-NE,left end,39,0.155,5.821,0.487
-NE,left guard,40,-0.005,4.525,0.425
-NE,left tackle,35,-0.113,3.029,0.371
-NE,middle,141,-0.096,3.61,0.397
+NE,left end,40,0.142,5.675,0.475
+NE,left guard,41,-0.016,4.463,0.415
+NE,left tackle,37,-0.087,3.405,0.378
+NE,middle,145,-0.092,3.621,0.393
 NE,right end,9,-0.061,3.222,0.333
-NE,right guard,40,-0.21,3.3,0.325
-NE,right tackle,33,0.028,4.485,0.455
+NE,right guard,43,-0.237,3.279,0.326
+NE,right tackle,39,0.028,4.41,0.487
 NO,? ?,6,-2.08,-0.167,0.167
-NO,left end,30,0.018,4.367,0.367
-NO,left guard,53,-0.246,2.981,0.302
-NO,left tackle,36,-0.186,2.778,0.25
-NO,middle,110,-0.01,3.945,0.445
-NO,right end,17,-0.191,2.235,0.294
-NO,right guard,50,0.03,4.0,0.48
-NO,right tackle,22,-0.023,4.773,0.273
-NYG,left end,38,0.043,5.316,0.447
+NO,left end,32,0.077,4.906,0.406
+NO,left guard,58,-0.21,3.086,0.328
+NO,left tackle,37,-0.186,2.784,0.243
+NO,middle,118,0.013,4.093,0.466
+NO,right end,19,-0.156,2.368,0.316
+NO,right guard,59,0.039,3.932,0.508
+NO,right tackle,26,-0.104,4.231,0.231
+NYG,left end,41,0.039,5.22,0.439
 NYG,left guard,59,-0.099,3.237,0.424
-NYG,left tackle,51,-0.15,3.392,0.412
-NYG,middle,106,-0.093,3.472,0.406
-NYG,right end,29,-0.088,3.621,0.31
+NYG,left tackle,52,-0.153,3.365,0.404
+NYG,middle,115,-0.107,3.391,0.4
+NYG,right end,31,-0.074,3.71,0.323
 NYG,right guard,43,0.201,4.814,0.442
-NYG,right tackle,28,-0.088,3.929,0.464
+NYG,right tackle,31,-0.067,4.065,0.516
 NYJ,? ?,3,-2.744,0.0,0.0
-NYJ,left end,34,0.044,4.471,0.5
-NYJ,left guard,42,0.021,4.214,0.429
-NYJ,left tackle,44,-0.07,3.864,0.341
-NYJ,middle,115,-0.084,3.687,0.435
-NYJ,right end,23,-0.004,4.826,0.522
-NYJ,right guard,60,-0.024,4.233,0.583
-NYJ,right tackle,41,-0.112,3.976,0.39
+NYJ,left end,36,0.063,4.806,0.5
+NYJ,left guard,47,0.06,4.34,0.468
+NYJ,left tackle,49,-0.041,3.776,0.347
+NYJ,middle,126,-0.067,3.683,0.437
+NYJ,right end,24,-0.181,4.75,0.5
+NYJ,right guard,66,-0.034,4.212,0.561
+NYJ,right tackle,54,-0.101,3.833,0.389
 PHI,? ?,3,-1.001,0.0,0.0
-PHI,left end,40,-0.185,4.9,0.425
-PHI,left guard,33,-0.05,4.636,0.273
-PHI,left tackle,36,0.058,4.417,0.444
-PHI,middle,76,-0.12,2.987,0.434
-PHI,right end,29,-0.01,3.379,0.483
-PHI,right guard,33,-0.231,3.273,0.242
-PHI,right tackle,36,-0.179,2.778,0.278
+PHI,left end,43,-0.122,5.349,0.442
+PHI,left guard,37,-0.113,4.27,0.27
+PHI,left tackle,41,0.025,4.22,0.415
+PHI,middle,84,-0.132,2.964,0.405
+PHI,right end,30,-0.007,3.433,0.5
+PHI,right guard,36,-0.207,3.472,0.25
+PHI,right tackle,39,-0.159,2.923,0.308
 PIT,? ?,3,-0.543,2.333,0.333
-PIT,left end,38,-0.138,4.263,0.342
-PIT,left guard,56,-0.026,4.571,0.411
-PIT,left tackle,44,-0.124,3.25,0.273
-PIT,middle,96,0.063,4.625,0.49
-PIT,right end,22,0.031,5.045,0.5
-PIT,right guard,33,-0.114,3.788,0.424
-PIT,right tackle,30,-0.008,3.733,0.367
-SEA,left end,56,-0.142,4.25,0.429
-SEA,left guard,41,-0.072,3.902,0.39
+PIT,left end,39,-0.152,4.0,0.333
+PIT,left guard,59,-0.053,4.424,0.407
+PIT,left tackle,46,-0.145,3.109,0.261
+PIT,middle,103,0.053,4.524,0.485
+PIT,right end,24,0.053,5.125,0.5
+PIT,right guard,37,-0.122,3.649,0.432
+PIT,right tackle,33,-0.041,3.545,0.333
+SEA,left end,60,-0.13,4.25,0.433
+SEA,left guard,44,-0.047,4.227,0.409
 SEA,left tackle,34,0.007,3.794,0.412
-SEA,middle,118,-0.088,4.068,0.424
-SEA,right end,64,-0.045,4.891,0.359
-SEA,right guard,52,-0.139,3.212,0.404
-SEA,right tackle,25,-0.015,4.32,0.48
-SF,left end,47,0.13,7.191,0.489
+SEA,middle,134,-0.095,3.873,0.41
+SEA,right end,68,-0.027,4.926,0.382
+SEA,right guard,54,-0.134,3.222,0.407
+SEA,right tackle,31,-0.022,4.323,0.452
+SF,? ?,1,-0.495,-2.0,0.0
+SF,left end,48,0.123,7.104,0.479
 SF,left guard,35,-0.016,2.914,0.371
 SF,left tackle,39,-0.016,3.846,0.333
-SF,middle,129,0.033,4.078,0.504
-SF,right end,42,0.149,5.905,0.548
-SF,right guard,48,-0.048,4.375,0.375
+SF,middle,137,0.008,3.912,0.489
+SF,right end,44,0.14,5.818,0.545
+SF,right guard,51,-0.051,4.353,0.373
 SF,right tackle,21,-0.027,4.143,0.524
 TB,? ?,4,-1.572,5.0,0.0
-TB,left end,40,0.27,7.1,0.55
-TB,left guard,66,-0.035,3.758,0.379
+TB,left end,44,0.202,6.455,0.5
+TB,left guard,75,-0.014,3.787,0.373
 TB,left tackle,49,-0.038,5.49,0.408
-TB,middle,71,0.046,3.803,0.493
+TB,middle,86,0.026,3.977,0.477
 TB,right end,34,0.013,4.441,0.382
-TB,right guard,53,0.035,5.321,0.434
-TB,right tackle,60,0.005,4.283,0.4
+TB,right guard,59,0.029,5.271,0.407
+TB,right tackle,61,0.004,4.295,0.393
 TEN,? ?,1,-1.33,0.0,0.0
-TEN,left end,31,0.083,5.194,0.419
-TEN,left guard,36,-0.15,3.528,0.5
-TEN,left tackle,49,-0.177,3.673,0.367
-TEN,middle,103,-0.103,3.456,0.466
-TEN,right end,32,-0.016,3.25,0.5
-TEN,right guard,36,0.053,4.25,0.5
+TEN,left end,33,0.087,4.909,0.424
+TEN,left guard,37,-0.151,3.514,0.486
+TEN,left tackle,51,-0.235,3.49,0.353
+TEN,middle,111,-0.103,3.495,0.468
+TEN,right end,35,-0.04,3.2,0.457
+TEN,right guard,39,0.03,4.154,0.462
 TEN,right tackle,35,0.259,6.571,0.514
 WAS,? ?,2,-1.521,0.0,0.0
-WAS,left end,24,0.226,7.292,0.5
-WAS,left guard,29,-0.06,3.0,0.379
-WAS,left tackle,44,-0.08,3.932,0.364
-WAS,middle,95,0.025,4.168,0.484
-WAS,right end,33,-0.143,4.121,0.364
-WAS,right guard,47,-0.087,3.106,0.362
-WAS,right tackle,35,-0.068,3.286,0.4
+WAS,left end,25,0.185,6.84,0.48
+WAS,left guard,33,-0.079,2.848,0.394
+WAS,left tackle,47,-0.062,4.064,0.383
+WAS,middle,102,0.007,4.069,0.49
+WAS,right end,36,-0.116,4.306,0.389
+WAS,right guard,54,-0.041,3.833,0.37
+WAS,right tackle,39,-0.049,3.385,0.436

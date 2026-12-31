@@ -37,6 +37,8 @@ ARI,13,PHI,3,2.0,1,Kedon Slovis,-12.0,4.0,0.0,True,False,-1.88,Extended play,15
 ARI,13,PHI,4,3.0,4,Kedon Slovis,-9.0,6.0,2.0,True,False,-1.056,Extended play,15
 ARI,15,NYJ,1,2.0,6,Kedon Slovis,-4.0,5.0,1.0,False,False,-0.94,Blitz,15
 ARI,15,NYJ,2,1.0,10,Kedon Slovis,-1.0,4.0,0.0,True,False,-0.369,Extended play,15
+ARI,16,NO,2,2.0,8,Carson Beck,-8.0,4.0,0.0,True,False,-1.548,Extended play,19
+ARI,16,NO,4,1.0,10,Carson Beck,-7.0,5.0,1.0,False,False,-1.064,Blitz,19
 ATL,1,PIT,1,3.0,4,Cooper Rush,-7.0,4.0,0.0,False,True,-1.573,QB fault (FTN),13
 ATL,1,PIT,2,1.0,10,Cooper Rush,-2.0,4.0,0.0,True,False,-0.572,Extended play,13
 ATL,1,PIT,3,2.0,11,Cooper Rush,-7.0,4.0,0.0,False,False,-1.426,Standard rush won,13
@@ -63,6 +65,10 @@ ATL,13,DET,1,1.0,10,Michael Penix Jr.,0.0,4.0,0.0,True,False,-0.456,Extended pla
 ATL,14,CLE,2,2.0,15,Andy Dalton,-10.0,4.0,0.0,False,False,-1.176,Standard rush won,13
 ATL,15,WAS,4,4.0,4,Andy Dalton,-7.0,4.0,0.0,True,False,-2.028,Extended play,13
 ATL,15,WAS,4,1.0,10,Andy Dalton,-5.0,5.0,1.0,True,False,-0.773,Extended play,13
+ATL,16,TB,2,3.0,9,Daniel Jones,-8.0,5.0,1.0,False,False,-1.414,Blitz,6
+ATL,16,TB,4,2.0,5,Daniel Jones,-9.0,5.0,1.0,False,False,-1.592,Blitz,6
+ATL,16,TB,4,3.0,14,Daniel Jones,-13.0,5.0,1.0,False,False,-0.959,Blitz,6
+ATL,16,TB,4,1.0,10,Daniel Jones,0.0,4.0,0.0,True,False,-0.433,Extended play,6
 BAL,1,IND,2,1.0,10,Lamar Jackson,-15.0,5.0,1.0,False,False,-4.847,Blitz,8
 BAL,1,IND,3,1.0,10,Lamar Jackson,-5.0,4.0,0.0,True,False,-0.923,Extended play,8
 BAL,2,NO,2,2.0,10,Lamar Jackson,-11.0,4.0,0.0,False,False,-1.682,Standard rush won,8
@@ -94,6 +100,13 @@ BAL,14,TB,3,1.0,10,Jacoby Brissett,-5.0,6.0,2.0,False,False,-0.908,Blitz,11
 BAL,15,PIT,1,3.0,15,Jacoby Brissett,-10.0,4.0,0.0,False,False,-1.088,Standard rush won,11
 BAL,15,PIT,3,3.0,15,Jacoby Brissett,-2.0,4.0,0.0,True,False,-0.945,Extended play,11
 BAL,15,PIT,4,2.0,8,Jacoby Brissett,-6.0,4.0,0.0,False,False,-1.092,Standard rush won,11
+BAL,16,CLE,1,2.0,13,Jacoby Brissett,-4.0,4.0,0.0,False,True,-1.009,QB fault (FTN),11
+BAL,16,CLE,2,3.0,6,Jacoby Brissett,-7.0,4.0,0.0,False,False,-1.525,Standard rush won,11
+BAL,16,CLE,3,3.0,8,Jacoby Brissett,-5.0,5.0,1.0,False,False,-1.378,Blitz,11
+BAL,16,CLE,4,2.0,12,Jacoby Brissett,-8.0,4.0,0.0,False,False,-1.311,Standard rush won,11
+BAL,16,CLE,4,3.0,9,Jacoby Brissett,-6.0,6.0,2.0,False,False,-1.492,Blitz,11
+BAL,16,CLE,4,3.0,1,Jacoby Brissett,-5.0,4.0,0.0,False,True,-1.181,QB fault (FTN),11
+BAL,16,CLE,5,2.0,4,Jacoby Brissett,-8.0,5.0,1.0,False,True,-1.37,QB fault (FTN),11
 BUF,1,HOU,1,2.0,6,Josh Allen,-6.0,4.0,0.0,False,False,-1.328,Standard rush won,17
 BUF,1,HOU,3,2.0,7,Josh Allen,-5.0,4.0,0.0,False,False,-1.222,Standard rush won,17
 BUF,2,DET,1,1.0,10,Josh Allen,-5.0,5.0,1.0,False,True,-0.835,QB fault (FTN),17
@@ -120,6 +133,10 @@ BUF,12,KC,4,3.0,9,Josh Allen,-7.0,6.0,2.0,False,False,-1.237,Blitz,17
 BUF,15,CHI,1,2.0,7,Josh Allen,-4.0,4.0,0.0,False,False,-0.877,Standard rush won,17
 BUF,15,CHI,2,3.0,5,Josh Allen,-14.0,4.0,0.0,False,False,-1.841,Standard rush won,17
 BUF,15,CHI,2,2.0,7,Josh Allen,-3.0,4.0,0.0,True,False,-0.833,Extended play,17
+BUF,16,DEN,1,1.0,10,Josh Allen,0.0,4.0,0.0,True,False,-0.418,Extended play,17
+BUF,16,DEN,2,3.0,4,Josh Allen,0.0,4.0,0.0,True,False,-0.616,Extended play,17
+BUF,16,DEN,3,2.0,13,Josh Allen,0.0,4.0,0.0,True,False,-0.773,Extended play,17
+BUF,16,DEN,4,3.0,7,Josh Allen,-11.0,3.0,0.0,False,False,-1.504,Standard rush won,17
 CAR,1,CHI,1,3.0,7,Bryce Young,-6.0,4.0,0.0,False,False,-1.321,Standard rush won,9
 CAR,1,CHI,3,3.0,3,Bryce Young,-2.0,4.0,0.0,False,False,-1.375,Standard rush won,9
 CAR,2,ATL,2,2.0,12,Bryce Young,-9.0,4.0,0.0,False,False,-1.261,Standard rush won,9
@@ -160,6 +177,9 @@ CAR,13,MIN,4,4.0,17,Bryce Young,-10.0,5.0,1.0,False,False,-1.673,Blitz,9
 CAR,14,NO,2,1.0,10,Bryce Young,-10.0,4.0,0.0,False,False,-0.961,Standard rush won,9
 CAR,14,NO,3,3.0,17,Bryce Young,-9.0,4.0,0.0,False,False,-1.047,Standard rush won,9
 CAR,15,CIN,4,3.0,5,Kenny Pickett,-10.0,5.0,1.0,False,False,-1.688,Blitz,12
+CAR,16,PIT,1,3.0,8,Bryce Young,-6.0,5.0,1.0,False,False,-1.34,Blitz,9
+CAR,16,PIT,2,2.0,9,Bryce Young,-9.0,6.0,2.0,False,False,-1.277,Blitz,9
+CAR,16,PIT,2,1.0,10,Bryce Young,-6.0,4.0,0.0,False,False,-0.284,Standard rush won,9
 CHI,1,CAR,2,1.0,10,Caleb Williams,-6.0,5.0,1.0,True,False,-0.741,Extended play,18
 CHI,1,CAR,3,3.0,7,Caleb Williams,-2.0,5.0,1.0,False,False,-1.126,Blitz,18
 CHI,2,MIN,2,2.0,3,Caleb Williams,-17.0,4.0,0.0,False,False,-0.469,Standard rush won,18
@@ -193,6 +213,9 @@ CHI,15,BUF,2,1.0,10,Caleb Williams,-12.0,5.0,1.0,False,False,-1.254,Blitz,18
 CHI,15,BUF,3,1.0,5,Caleb Williams,-8.0,5.0,1.0,False,False,-1.209,Blitz,18
 CHI,15,BUF,4,2.0,16,Caleb Williams,-8.0,4.0,0.0,False,False,-1.019,Standard rush won,18
 CHI,15,BUF,4,1.0,10,Caleb Williams,-8.0,4.0,0.0,False,False,-1.357,Standard rush won,18
+CHI,16,GB,2,2.0,20,Caleb Williams,0.0,4.0,0.0,True,False,-3.369,Extended play,18
+CHI,16,GB,2,1.0,10,Caleb Williams,-5.0,4.0,0.0,True,False,-0.923,Extended play,18
+CHI,16,GB,2,3.0,9,Caleb Williams,-8.0,5.0,1.0,True,False,-1.076,Extended play,18
 CIN,1,TB,3,3.0,7,Joe Burrow,-9.0,5.0,1.0,False,True,-1.833,QB fault (FTN),9
 CIN,2,HOU,1,3.0,11,Joe Burrow,-6.0,4.0,0.0,False,False,-1.182,Standard rush won,9
 CIN,2,HOU,2,2.0,15,Joe Burrow,-6.0,4.0,0.0,False,False,-0.921,Standard rush won,9
@@ -222,6 +245,7 @@ CIN,13,CLE,4,3.0,10,Joe Burrow,-8.0,5.0,1.0,True,False,-1.338,Extended play,9
 CIN,14,KC,2,1.0,10,Joe Burrow,-10.0,6.0,2.0,False,False,-4.497,Blitz,9
 CIN,14,KC,4,3.0,9,Joe Burrow,-7.0,4.0,0.0,False,False,-1.456,Standard rush won,9
 CIN,15,CAR,1,3.0,7,Joe Burrow,-6.0,4.0,0.0,True,False,-1.422,Extended play,9
+CIN,16,IND,2,3.0,3,Joe Burrow,-14.0,4.0,0.0,False,False,-2.049,Standard rush won,9
 CLE,1,JAX,1,1.0,10,Deshaun Watson,-1.0,4.0,0.0,True,True,-0.491,QB fault (FTN),4
 CLE,1,JAX,1,3.0,10,Deshaun Watson,-8.0,5.0,1.0,False,False,-1.296,Blitz,4
 CLE,1,JAX,3,1.0,10,Deshaun Watson,-4.0,5.0,1.0,False,True,-0.802,QB fault (FTN),4
@@ -272,6 +296,13 @@ CLE,13,CIN,1,3.0,9,Shedeur Sanders,-6.0,4.0,0.0,False,False,-1.348,Standard rush
 CLE,14,ATL,4,3.0,10,Shedeur Sanders,-9.0,6.0,2.0,True,True,-0.449,QB fault (FTN),2
 CLE,15,NYG,1,3.0,1,Shedeur Sanders,-8.0,6.0,0.0,True,False,-2.692,Extended play,2
 CLE,15,NYG,1,2.0,12,Shedeur Sanders,-7.0,4.0,0.0,False,False,-1.296,Standard rush won,2
+CLE,16,BAL,1,2.0,7,Shedeur Sanders,-10.0,4.0,0.0,False,False,-1.687,Standard rush won,2
+CLE,16,BAL,2,3.0,10,Shedeur Sanders,-1.0,5.0,1.0,False,False,-0.978,Blitz,2
+CLE,16,BAL,3,2.0,8,Shedeur Sanders,-4.0,4.0,0.0,False,False,-0.946,Standard rush won,2
+CLE,16,BAL,3,3.0,12,Shedeur Sanders,-12.0,4.0,0.0,False,False,-1.458,Standard rush won,2
+CLE,16,BAL,3,2.0,11,Shedeur Sanders,-12.0,4.0,0.0,False,False,-1.479,Standard rush won,2
+CLE,16,BAL,4,3.0,11,Shedeur Sanders,-10.0,5.0,1.0,True,False,-1.97,Extended play,2
+CLE,16,BAL,4,1.0,10,Shedeur Sanders,-8.0,4.0,0.0,False,False,-1.055,Standard rush won,2
 DAL,2,WAS,2,1.0,10,Dak Prescott,-9.0,5.0,1.0,True,True,-1.048,QB fault (FTN),4
 DAL,2,WAS,3,3.0,3,Dak Prescott,-4.0,4.0,0.0,True,True,-1.658,QB fault (FTN),4
 DAL,3,BAL,1,3.0,1,Dak Prescott,-9.0,5.0,1.0,False,True,-2.758,QB fault (FTN),4
@@ -295,6 +326,8 @@ DAL,13,SEA,4,2.0,5,Dak Prescott,-5.0,4.0,0.0,False,False,-1.52,Standard rush won
 DAL,15,LA,2,3.0,10,Dak Prescott,-4.0,5.0,1.0,True,False,1.541,Extended play,4
 DAL,15,LA,3,3.0,5,Dak Prescott,-2.0,4.0,0.0,True,False,-3.677,Extended play,4
 DAL,15,LA,3,2.0,10,Dak Prescott,-14.0,5.0,1.0,False,False,-1.633,Blitz,4
+DAL,16,JAX,1,2.0,11,Dak Prescott,-4.0,4.0,0.0,False,True,-1.127,QB fault (FTN),4
+DAL,16,JAX,4,1.0,10,Dak Prescott,-6.0,4.0,0.0,False,False,-1.045,Standard rush won,4
 DEN,1,KC,1,1.0,10,Bo Nix,-3.0,6.0,2.0,False,False,-0.672,Blitz,10
 DEN,1,KC,2,1.0,10,Bo Nix,-5.0,3.0,0.0,False,True,-0.524,QB fault (FTN),10
 DEN,1,KC,3,2.0,9,Bo Nix,-7.0,4.0,0.0,True,False,-1.38,Extended play,10
@@ -371,6 +404,8 @@ GB,13,NO,3,3.0,4,Jordan Love,-6.0,4.0,0.0,False,False,-1.631,Standard rush won,1
 GB,13,NO,4,4.0,7,Jordan Love,-13.0,4.0,0.0,False,False,-2.357,Standard rush won,10
 GB,15,MIA,1,1.0,10,Jordan Love,-5.0,4.0,0.0,True,False,-0.885,Extended play,10
 GB,15,MIA,2,3.0,15,Jordan Love,-4.0,3.0,0.0,True,False,-0.844,Extended play,10
+GB,16,CHI,4,2.0,12,Jordan Love,-7.0,4.0,0.0,False,False,-1.274,Standard rush won,10
+GB,16,CHI,4,3.0,19,Jordan Love,-8.0,4.0,0.0,False,False,-0.832,Standard rush won,10
 HOU,1,BUF,1,3.0,12,C.J. Stroud,-2.0,4.0,0.0,False,False,-3.378,Standard rush won,7
 HOU,1,BUF,4,1.0,9,C.J. Stroud,-9.0,4.0,0.0,False,False,-1.534,Standard rush won,7
 HOU,1,BUF,4,3.0,18,C.J. Stroud,-6.0,3.0,0.0,False,False,-2.51,Standard rush won,7
@@ -432,6 +467,7 @@ IND,11,HOU,3,3.0,8,Daniel Jones,-7.0,4.0,0.0,False,False,-2.479,Standard rush wo
 IND,14,PHI,1,2.0,10,Anthony Richardson,-1.0,4.0,0.0,False,False,-0.685,Standard rush won,5
 IND,14,PHI,1,3.0,6,Anthony Richardson,-12.0,4.0,0.0,False,False,-1.552,Standard rush won,5
 IND,15,TEN,4,3.0,9,Anthony Richardson,-9.0,7.0,3.0,False,False,-0.941,Blitz,5
+IND,16,CIN,1,2.0,8,Anthony Richardson,-5.0,5.0,1.0,False,False,-1.173,Blitz,5
 JAX,1,CLE,2,3.0,1,Trevor Lawrence,-11.0,5.0,1.0,True,False,-1.582,Extended play,16
 JAX,2,DEN,1,2.0,7,Trevor Lawrence,-11.0,4.0,0.0,False,False,-1.74,Standard rush won,16
 JAX,2,DEN,2,3.0,9,Trevor Lawrence,-5.0,4.0,0.0,False,False,-1.22,Standard rush won,16
@@ -453,6 +489,8 @@ JAX,12,TEN,3,2.0,10,Trevor Lawrence,-6.0,4.0,0.0,False,False,-1.161,Standard rus
 JAX,13,CHI,4,1.0,10,Trevor Lawrence,-12.0,5.0,1.0,True,False,-1.257,Extended play,16
 JAX,13,CHI,4,4.0,6,Trevor Lawrence,-6.0,4.0,0.0,False,False,-1.653,Standard rush won,16
 JAX,15,HOU,1,1.0,10,Quinn Ewers,-8.0,6.0,2.0,False,False,-1.273,Blitz,10
+JAX,16,DAL,3,1.0,10,Trevor Lawrence,-9.0,4.0,0.0,False,False,-1.207,Standard rush won,16
+JAX,16,DAL,3,3.0,10,Trevor Lawrence,-9.0,5.0,1.0,False,False,-1.27,Blitz,16
 KC,1,DEN,3,3.0,5,Patrick Mahomes,-4.0,4.0,0.0,False,False,-1.685,Standard rush won,15
 KC,1,DEN,4,3.0,4,Patrick Mahomes,-8.0,4.0,0.0,False,False,-1.632,Standard rush won,15
 KC,2,IND,2,3.0,2,Patrick Mahomes,-8.0,4.0,0.0,False,False,-0.941,Standard rush won,15
@@ -471,6 +509,7 @@ KC,14,CIN,3,2.0,9,Patrick Mahomes,-4.0,4.0,0.0,True,True,-0.954,QB fault (FTN),1
 KC,14,CIN,4,1.0,10,Patrick Mahomes,-5.0,2.0,0.0,True,False,-6.711,Extended play,15
 KC,15,NE,2,1.0,10,Patrick Mahomes,0.0,4.0,0.0,True,False,-0.432,Extended play,15
 KC,15,NE,4,2.0,6,Patrick Mahomes,-5.0,4.0,0.0,False,False,-1.099,Standard rush won,15
+KC,16,SF,1,3.0,2,Patrick Mahomes,-1.0,4.0,0.0,True,False,-1.496,Extended play,15
 LA,2,NYG,3,1.0,10,Matthew Stafford,-9.0,4.0,0.0,False,False,-1.039,Standard rush won,9
 LA,3,DEN,1,3.0,5,Matthew Stafford,-4.0,4.0,0.0,False,False,-1.512,Standard rush won,9
 LA,3,DEN,3,1.0,10,Matthew Stafford,-9.0,5.0,1.0,False,False,-1.151,Blitz,9
@@ -544,6 +583,9 @@ LAC,15,SF,2,3.0,8,Justin Herbert,-5.0,6.0,2.0,False,False,-1.893,Blitz,10
 LAC,15,SF,2,1.0,10,Justin Herbert,-9.0,4.0,0.0,False,False,-0.926,Standard rush won,10
 LAC,15,SF,3,2.0,10,Justin Herbert,-8.0,4.0,0.0,False,False,-1.306,Standard rush won,10
 LAC,15,SF,4,1.0,10,Justin Herbert,-8.0,4.0,0.0,True,False,-1.115,Extended play,10
+LAC,16,MIA,2,1.0,10,Justin Herbert,-7.0,5.0,1.0,False,False,-0.515,Blitz,10
+LAC,16,MIA,3,2.0,5,Justin Herbert,-5.0,5.0,1.0,True,False,-1.3,Extended play,10
+LAC,16,MIA,4,1.0,10,Justin Herbert,-10.0,4.0,0.0,False,False,-1.091,Standard rush won,10
 LV,2,LAC,1,1.0,10,Kirk Cousins,-1.0,4.0,0.0,False,False,-0.544,Standard rush won,8
 LV,2,LAC,2,3.0,9,Kirk Cousins,-4.0,4.0,0.0,False,False,-1.106,Standard rush won,8
 LV,3,NO,1,3.0,13,Kirk Cousins,-3.0,4.0,0.0,False,True,-0.77,QB fault (FTN),8
@@ -584,6 +626,8 @@ LV,15,DEN,3,3.0,9,Fernando Mendoza,-3.0,4.0,0.0,False,False,-1.227,Standard rush
 LV,15,DEN,3,2.0,5,Fernando Mendoza,-7.0,5.0,1.0,True,False,-1.338,Extended play,15
 LV,15,DEN,4,2.0,10,Fernando Mendoza,-6.0,5.0,1.0,False,False,-1.25,Blitz,15
 LV,15,DEN,4,3.0,3,Fernando Mendoza,0.0,5.0,1.0,False,False,-1.286,Blitz,15
+LV,16,TEN,2,3.0,5,Fernando Mendoza,-5.0,6.0,2.0,True,False,-1.401,Extended play,15
+LV,16,TEN,3,1.0,10,Fernando Mendoza,-6.0,5.0,1.0,True,False,-1.104,Extended play,15
 MIA,1,LV,1,2.0,8,Malik Willis,-7.0,4.0,0.0,False,True,-1.246,QB fault (FTN),2
 MIA,1,LV,3,3.0,5,Malik Willis,-10.0,5.0,1.0,True,True,-1.653,QB fault (FTN),2
 MIA,1,LV,4,3.0,6,Malik Willis,-4.0,4.0,0.0,False,False,-1.296,Standard rush won,2
@@ -628,6 +672,10 @@ MIA,15,GB,2,2.0,9,Malik Willis,0.0,4.0,0.0,True,False,-0.552,Extended play,2
 MIA,15,GB,2,3.0,5,Malik Willis,-15.0,5.0,1.0,False,False,-0.556,Blitz,2
 MIA,15,GB,4,3.0,7,Malik Willis,-13.0,5.0,1.0,False,False,-1.53,Blitz,2
 MIA,15,GB,4,4.0,4,Malik Willis,-2.0,5.0,1.0,True,False,-2.121,Extended play,2
+MIA,16,LAC,2,1.0,10,Malik Willis,-11.0,5.0,1.0,False,False,-0.739,Blitz,2
+MIA,16,LAC,3,2.0,4,Malik Willis,-5.0,5.0,1.0,False,False,-1.203,Blitz,2
+MIA,16,LAC,4,1.0,10,Malik Willis,-9.0,5.0,1.0,False,False,-1.232,Blitz,2
+MIA,16,LAC,4,2.0,10,Malik Willis,-2.0,4.0,0.0,True,False,-0.306,Extended play,2
 MIN,1,GB,2,3.0,4,Carson Wentz,-5.0,4.0,0.0,False,False,-1.459,Standard rush won,11
 MIN,1,GB,2,1.0,10,Carson Wentz,-8.0,5.0,1.0,True,False,-1.141,Extended play,11
 MIN,1,GB,4,2.0,5,Carson Wentz,-6.0,5.0,1.0,False,False,-1.158,Blitz,11
@@ -667,6 +715,8 @@ MIN,15,DET,4,2.0,5,Kirk Cousins,-9.0,5.0,1.0,True,False,-1.563,Extended play,8
 MIN,15,DET,4,2.0,7,Kirk Cousins,-11.0,4.0,0.0,False,False,-1.532,Standard rush won,8
 MIN,15,DET,4,3.0,18,Kirk Cousins,-9.0,4.0,0.0,False,False,-0.745,Standard rush won,8
 MIN,15,DET,4,1.0,10,Kirk Cousins,-6.0,4.0,0.0,False,False,-0.938,Standard rush won,8
+MIN,16,WAS,3,2.0,8,Kirk Cousins,-9.0,4.0,0.0,False,False,-1.262,Standard rush won,8
+MIN,16,WAS,4,1.0,10,Kirk Cousins,-11.0,5.0,1.0,True,False,-1.389,Extended play,8
 NE,1,SEA,4,1.0,20,Drake Maye,-1.0,4.0,0.0,False,False,-0.474,Standard rush won,10
 NE,1,SEA,4,2.0,17,Drake Maye,-2.0,5.0,1.0,True,False,-0.582,Extended play,10
 NE,1,SEA,4,1.0,10,Drake Maye,-7.0,4.0,0.0,True,False,-0.701,Extended play,10
@@ -706,6 +756,9 @@ NE,14,MIN,4,3.0,8,Tommy DeVito,-7.0,6.0,2.0,False,False,-0.944,Blitz,16
 NE,15,KC,2,2.0,14,Tommy DeVito,-3.0,4.0,0.0,False,False,-0.842,Standard rush won,16
 NE,15,KC,3,3.0,7,Tommy DeVito,-8.0,5.0,1.0,True,False,-1.387,Extended play,16
 NE,15,KC,4,2.0,5,Tommy DeVito,-12.0,6.0,2.0,False,False,-1.668,Blitz,16
+NE,16,NYJ,1,3.0,3,Tommy DeVito,-5.0,4.0,0.0,False,False,-1.759,Standard rush won,16
+NE,16,NYJ,1,3.0,3,Tommy DeVito,-9.0,4.0,0.0,True,False,-1.913,Extended play,16
+NE,16,NYJ,2,3.0,7,Tommy DeVito,-9.0,4.0,0.0,False,False,-1.044,Standard rush won,16
 NO,1,DET,2,3.0,6,Tyler Shough,-8.0,4.0,0.0,False,False,-1.32,Standard rush won,6
 NO,1,DET,3,2.0,8,Tyler Shough,-6.0,6.0,2.0,False,False,-1.093,Blitz,6
 NO,1,DET,3,3.0,14,Tyler Shough,-6.0,4.0,0.0,False,False,-3.273,Standard rush won,6
@@ -746,6 +799,9 @@ NO,14,CAR,2,2.0,11,Spencer Rattler,-5.0,5.0,1.0,False,False,-1.05,Blitz,2
 NO,14,CAR,2,3.0,6,Spencer Rattler,-11.0,5.0,1.0,True,False,-1.629,Extended play,2
 NO,15,TB,4,3.0,11,Spencer Rattler,-4.0,4.0,0.0,False,False,-1.08,Standard rush won,2
 NO,15,TB,4,2.0,10,Spencer Rattler,-8.0,4.0,0.0,True,False,-1.087,Extended play,2
+NO,16,ARI,1,3.0,14,Spencer Rattler,-15.0,4.0,0.0,True,True,-0.859,QB fault (FTN),2
+NO,16,ARI,2,2.0,12,Spencer Rattler,-5.0,5.0,1.0,False,False,-1.146,Blitz,2
+NO,16,ARI,2,2.0,13,Spencer Rattler,-7.0,4.0,0.0,False,False,-1.1,Standard rush won,2
 NYG,1,DAL,2,1.0,10,Jaxson Dart,0.0,4.0,0.0,True,False,-0.461,Extended play,6
 NYG,1,DAL,2,1.0,10,Jaxson Dart,-1.0,5.0,1.0,False,False,-0.422,Blitz,6
 NYG,2,LA,2,1.0,10,Jameis Winston,0.0,4.0,0.0,False,False,-0.507,Standard rush won,19
@@ -825,6 +881,8 @@ NYJ,12,MIA,3,1.0,15,Geno Smith,-6.0,4.0,0.0,False,True,-0.801,QB fault (FTN),7
 NYJ,14,DEN,1,3.0,9,Geno Smith,-1.0,4.0,0.0,False,False,-1.105,Standard rush won,7
 NYJ,15,ARI,2,1.0,10,Geno Smith,-8.0,6.0,2.0,True,False,-4.762,Extended play,7
 NYJ,15,ARI,4,3.0,13,Geno Smith,-7.0,4.0,0.0,True,False,-1.196,Extended play,7
+NYJ,16,NE,2,3.0,7,Cade Klubnik,-19.0,7.0,3.0,True,False,-1.011,Extended play,10
+NYJ,16,NE,4,3.0,10,Cade Klubnik,-7.0,5.0,1.0,False,False,-1.085,Blitz,10
 PHI,1,WAS,1,3.0,12,Jalen Hurts,-9.0,5.0,1.0,False,True,-1.121,QB fault (FTN),1
 PHI,1,WAS,3,1.0,10,Jalen Hurts,-6.0,5.0,1.0,False,True,-1.04,QB fault (FTN),1
 PHI,1,WAS,3,3.0,10,Jalen Hurts,-6.0,5.0,1.0,True,True,-1.184,QB fault (FTN),1
@@ -872,6 +930,9 @@ PHI,15,SEA,1,2.0,9,Joe Milton III,-4.0,4.0,0.0,False,False,-1.02,Standard rush w
 PHI,15,SEA,2,2.0,13,Joe Milton III,0.0,4.0,0.0,True,False,-0.579,Extended play,14
 PHI,15,SEA,2,3.0,10,Joe Milton III,-16.0,5.0,1.0,True,False,-0.23,Extended play,14
 PHI,15,SEA,4,4.0,2,Joe Milton III,-3.0,4.0,0.0,True,False,-2.761,Extended play,14
+PHI,16,HOU,2,3.0,3,Tanner McKee,-7.0,4.0,0.0,False,False,-1.759,Standard rush won,16
+PHI,16,HOU,3,3.0,8,Tanner McKee,-3.0,4.0,0.0,False,False,-1.217,Standard rush won,16
+PHI,16,HOU,4,3.0,7,Tanner McKee,-8.0,4.0,0.0,False,False,-1.479,Standard rush won,16
 PIT,1,ATL,2,1.0,10,Aaron Rodgers,-7.0,4.0,0.0,True,False,-0.44,Extended play,8
 PIT,1,ATL,4,3.0,5,Aaron Rodgers,-8.0,3.0,0.0,False,False,-1.872,Standard rush won,8
 PIT,2,NE,2,3.0,7,Aaron Rodgers,-8.0,6.0,2.0,False,False,-2.438,Blitz,8
@@ -908,6 +969,7 @@ PIT,14,JAX,1,3.0,4,Mason Rudolph,-2.0,4.0,0.0,True,True,-1.327,QB fault (FTN),2
 PIT,14,JAX,2,3.0,1,Mason Rudolph,-7.0,5.0,1.0,True,False,-2.176,Extended play,2
 PIT,14,JAX,2,2.0,10,Mason Rudolph,-8.0,4.0,0.0,False,False,-0.924,Standard rush won,2
 PIT,15,BAL,3,1.0,10,Mason Rudolph,-9.0,5.0,1.0,False,False,-1.131,Blitz,2
+PIT,16,CAR,2,3.0,19,Will Howard,-4.0,4.0,0.0,False,False,-0.745,Standard rush won,18
 SEA,1,NE,1,3.0,6,Sam Darnold,-5.0,6.0,2.0,True,False,-1.352,Extended play,14
 SEA,1,NE,2,1.0,10,Drew Lock,-7.0,4.0,0.0,False,False,-0.994,Standard rush won,2
 SEA,2,ARI,2,4.0,1,Drew Lock,-16.0,6.0,2.0,True,False,-0.488,Extended play,2
@@ -944,6 +1006,7 @@ SEA,14,NYG,3,3.0,4,Sam Darnold,-10.0,5.0,1.0,False,False,-1.728,Blitz,14
 SEA,14,NYG,3,1.0,10,Sam Darnold,-2.0,6.0,2.0,False,False,-0.567,Blitz,14
 SEA,15,PHI,3,2.0,6,Sam Darnold,-9.0,4.0,0.0,True,False,-1.551,Extended play,14
 SEA,15,PHI,4,2.0,5,Sam Darnold,-8.0,5.0,1.0,False,False,-1.767,Blitz,14
+SEA,16,LA,3,1.0,10,Sam Darnold,-1.0,5.0,1.0,True,False,-0.547,Extended play,14
 SF,5,SEA,1,3.0,1,Brock Purdy,-4.0,4.0,0.0,False,True,-1.975,QB fault (FTN),13
 SF,5,SEA,2,1.0,10,Brock Purdy,-8.0,5.0,1.0,False,True,-1.086,QB fault (FTN),13
 SF,5,SEA,2,3.0,12,Brock Purdy,-2.0,3.0,0.0,True,False,-1.115,Extended play,13
@@ -965,6 +1028,9 @@ SF,13,NYG,3,1.0,10,Brock Purdy,-8.0,4.0,0.0,False,False,-1.151,Standard rush won
 SF,14,LA,4,3.0,8,Brock Purdy,-8.0,7.0,3.0,False,False,-1.394,Blitz,13
 SF,15,LAC,3,2.0,2,Brock Purdy,-7.0,6.0,2.0,False,False,-5.093,Blitz,13
 SF,15,LAC,4,3.0,6,Brock Purdy,-7.0,4.0,0.0,False,False,-1.416,Standard rush won,13
+SF,16,KC,3,1.0,10,Brock Purdy,-7.0,4.0,0.0,False,True,-1.08,QB fault (FTN),13
+SF,16,KC,4,2.0,15,Brock Purdy,-10.0,5.0,1.0,False,False,-0.788,Blitz,13
+SF,16,KC,4,3.0,35,Brock Purdy,-5.0,3.0,0.0,False,False,-4.099,Standard rush won,13
 TB,1,CIN,1,3.0,9,Baker Mayfield,-7.0,5.0,1.0,True,True,-5.731,QB fault (FTN),6
 TB,1,CIN,1,1.0,10,Baker Mayfield,-4.0,4.0,0.0,True,True,-0.863,QB fault (FTN),6
 TB,1,CIN,3,3.0,6,Baker Mayfield,-9.0,4.0,0.0,False,True,-1.624,QB fault (FTN),6
@@ -1009,6 +1075,7 @@ TB,14,BAL,3,4.0,3,Baker Mayfield,-8.0,5.0,1.0,False,False,-2.488,Blitz,6
 TB,14,BAL,4,1.0,10,Baker Mayfield,-6.0,4.0,0.0,False,True,-0.966,QB fault (FTN),6
 TB,14,BAL,4,2.0,16,Baker Mayfield,-8.0,5.0,1.0,False,False,-1.044,Blitz,6
 TB,15,NO,4,3.0,11,Baker Mayfield,-8.0,4.0,0.0,False,False,-2.828,Standard rush won,6
+TB,16,ATL,4,2.0,15,Baker Mayfield,-10.0,4.0,0.0,False,False,0.864,Standard rush won,6
 TEN,1,NYJ,1,1.0,10,Cam Ward,-1.0,5.0,1.0,False,True,-0.533,QB fault (FTN),1
 TEN,1,NYJ,3,3.0,8,Cam Ward,-1.0,4.0,0.0,True,True,-1.302,QB fault (FTN),1
 TEN,1,NYJ,4,2.0,14,Cam Ward,-11.0,4.0,0.0,True,False,-1.8,Extended play,1
@@ -1040,6 +1107,10 @@ TEN,15,IND,1,1.0,10,Cam Ward,-8.0,4.0,0.0,False,False,-1.076,Standard rush won,1
 TEN,15,IND,2,1.0,10,Cam Ward,-7.0,4.0,0.0,False,False,-0.977,Standard rush won,1
 TEN,15,IND,2,1.0,10,Cam Ward,-9.0,4.0,0.0,False,False,-0.85,Standard rush won,1
 TEN,15,IND,3,3.0,12,Cam Ward,-11.0,5.0,1.0,False,False,-1.387,Blitz,1
+TEN,16,LV,2,3.0,6,Cam Ward,-7.0,6.0,2.0,False,False,-1.532,Blitz,1
+TEN,16,LV,3,4.0,1,Cam Ward,-8.0,4.0,0.0,True,False,-2.979,Extended play,1
+TEN,16,LV,3,1.0,10,Cam Ward,-4.0,4.0,0.0,True,False,-0.93,Extended play,1
+TEN,16,LV,4,1.0,10,Cam Ward,-3.0,4.0,0.0,True,False,-0.79,Extended play,1
 WAS,1,PHI,4,2.0,8,Jayden Daniels,-1.0,5.0,1.0,True,False,-0.735,Extended play,5
 WAS,3,SEA,2,3.0,8,Marcus Mariota,-2.0,4.0,0.0,False,False,-0.977,Standard rush won,8
 WAS,3,SEA,4,2.0,8,Marcus Mariota,-5.0,4.0,0.0,False,False,-1.052,Standard rush won,8
@@ -1073,3 +1144,7 @@ WAS,14,HOU,3,3.0,5,Jayden Daniels,-4.0,4.0,0.0,False,False,-1.379,Standard rush 
 WAS,14,HOU,4,3.0,2,Jayden Daniels,-7.0,4.0,0.0,False,False,-1.865,Standard rush won,5
 WAS,15,ATL,3,1.0,10,Jayden Daniels,-6.0,4.0,0.0,True,False,-1.051,Extended play,5
 WAS,15,ATL,4,3.0,16,Jayden Daniels,-12.0,4.0,0.0,False,False,-1.101,Standard rush won,5
+WAS,16,MIN,1,2.0,11,Jayden Daniels,-10.0,5.0,1.0,False,False,-1.408,Blitz,5
+WAS,16,MIN,2,2.0,16,Jayden Daniels,-9.0,5.0,1.0,False,False,-1.09,Blitz,5
+WAS,16,MIN,3,1.0,10,Jayden Daniels,-5.0,5.0,1.0,False,False,-0.967,Blitz,5
+WAS,16,MIN,3,2.0,15,Jayden Daniels,-2.0,4.0,0.0,False,False,-0.698,Standard rush won,5
